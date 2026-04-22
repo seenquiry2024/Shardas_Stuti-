@@ -10,26 +10,26 @@
   --accent-orange: #E67E22;
   --ivory: #FDFCF8;
   --ivory-dark: #F5F2E8;
+  --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @layer base {
   html {
     @apply scroll-smooth antialiased;
-    cursor: none;
   }
 
   body {
-    @apply bg-ivory text-primary font-sans overflow-x-hidden selection:bg-secondary/20 selection:text-primary;
+    @apply bg-ivory text-primary font-sans overflow-x-hidden selection:bg-secondary/10 selection:text-primary;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-serif;
+    @apply font-serif tracking-tight;
   }
 }
 
-/* Grainy Texture Overlay */
+/* Grainy Texture Overlay - Ultra Subtle */
 .grainy-overlay::after {
   content: "";
   position: fixed;
@@ -38,14 +38,14 @@
   width: 100%;
   height: 100%;
   background-image: url("https://grainy-gradients.vercel.app/noise.svg");
-  opacity: 0.05;
+  opacity: 0.035;
   pointer-events: none;
   z-index: 9999;
 }
 
-/* Custom Scrollbar for a Premium Look */
+/* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 4px;
 }
 
 ::-webkit-scrollbar-track {
@@ -53,27 +53,33 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-primary/20 rounded-full hover:bg-primary/40 transition-colors;
+  @apply bg-primary/10 rounded-full hover:bg-primary/30 transition-all duration-700;
 }
 
 @layer components {
   .max-width {
-    @apply max-w-[1400px] mx-auto w-full;
+    @apply max-w-[1500px] mx-auto w-full px-6 md:px-16;
   }
   
-  .btn-primary {
-    @apply px-10 py-4 bg-primary text-white uppercase tracking-[0.2em] text-xs font-bold transition-all duration-500 hover:bg-secondary hover:tracking-[0.3em] shadow-lg;
+  .btn-premium {
+    @apply relative px-12 py-5 bg-primary text-white uppercase tracking-[0.3em] text-[10px] font-bold overflow-hidden transition-all duration-700 shadow-2xl hover:tracking-[0.4em] hover:shadow-secondary/20;
   }
 
-  .btn-outline {
-    @apply px-10 py-4 border border-primary text-primary uppercase tracking-[0.2em] text-xs font-bold transition-all duration-500 hover:bg-primary hover:text-white;
+  .luxury-glass {
+    @apply bg-white/20 backdrop-blur-2xl border border-white/30 shadow-[0_8px_32px_0_rgba(74,4,4,0.05)];
   }
 
-  .glass-card {
-    @apply bg-white/40 backdrop-blur-md border border-white/20 shadow-xl;
+  .text-reveal {
+    @apply inline-block overflow-hidden align-bottom;
   }
 
-  .nav-link {
-    @apply text-sm uppercase tracking-widest text-primary/70 hover:text-primary transition-colors duration-300 relative;
+  .ethnic-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0c16.568 0 30 13.432 30 30S46.568 60 30 60 0 46.568 0 30 13.432 0 30 0zm0 4c-14.36 0-26 11.64-26 26s11.64 26 26 26 26-11.64 26-26S44.36 4 30 4zm0 6c11.046 0 20 8.954 20 20s-8.954 20-20 20-20-8.954-20-20 8.954-20 20-20zm0 4c-8.837 0-16 7.163-16 16s7.163 16 16 16 16-7.163 16-16-7.163-16-16-16zm0 4c6.627 0 12 5.373 12 12s-5.373 12-12 12-12-5.373-12-12 5.373-12 12-12zm0 4c-4.418 0-8 3.582-8 8s3.582 8 8 8 8-3.582 8-8-3.582-8-8-8z' fill='%23B8860B' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+  }
+
+  .gold-gradient {
+    background: linear-gradient(135deg, #B8860B 0%, #FFD700 50%, #B8860B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
   }
 }

@@ -12,7 +12,6 @@ import InstagramGallery from './components/InstagramGallery'
 import FAQ from './components/FAQ'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
-import CustomCursor from './components/CustomCursor'
 import 'lenis/dist/lenis.css'
 import './App.css'
 
@@ -44,14 +43,14 @@ function App() {
 
   return (
     <main className="bg-ivory selection:bg-secondary/30 selection:text-primary relative grainy-overlay">
-      <CustomCursor />
       <Navbar />
       
       <Hero />
       
+      <Collections />
+      
       <section className="relative z-10">
         <WhyChooseUs />
-        <Collections />
       </section>
 
       <BrandStory />

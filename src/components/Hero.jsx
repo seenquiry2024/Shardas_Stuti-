@@ -1,109 +1,126 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { ArrowDown } from 'lucide-react';
 
 const Hero = () => {
     const containerRef = useRef(null);
     const { scrollY } = useScroll();
     
-    const y1 = useTransform(scrollY, [0, 500], [0, 150]);
-    const y2 = useTransform(scrollY, [0, 500], [0, -100]);
-    const opacity = useTransform(scrollY, [0, 300], [1, 0]);
-
-    const titleWords = "Crafting Heritage, Wearing Art".split(" ");
+    // Smooth Parallax Transformations
+    const imageY = useTransform(scrollY, [0, 1000], [0, 200]);
+    const opacity = useTransform(scrollY, [0, 500], [1, 0]);
 
     return (
-        <section ref={containerRef} className="relative h-[110vh] flex items-center overflow-hidden bg-ivory">
-            {/* Background Decorative Element */}
-            <motion.div 
-                style={{ y: y1 }}
-                className="absolute top-20 right-[5%] w-[40%] aspect-[3/4] z-0 opacity-80"
-            >
-                <img 
-                    src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1200&auto=format&fit=crop" 
-                    alt="Heritage Saree" 
-                    className="w-full h-full object-cover rounded-sm shadow-2xl"
-                />
-            </motion.div>
+        <section ref={containerRef} className="relative min-h-[110vh] flex items-center overflow-hidden bg-ivory pt-32 pb-20 ethnic-pattern">
+            {/* Ethnic Decorative Motif - Subtle Background */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] opacity-[0.02] pointer-events-none select-none">
+                <svg viewBox="0 0 100 100" className="w-full h-full">
+                    <path d="M50 0 L100 50 L50 100 L0 50 Z" fill="currentColor" />
+                </svg>
+            </div>
 
-            <div className="max-width px-6 md:px-12 relative z-10">
-                <div className="max-w-4xl">
+            {/* Background Decorative Elements */}
+            <div className="absolute top-0 left-0 w-full h-full pointer-events-none overflow-hidden">
+                <div className="absolute top-[-10%] right-[-10%] w-[60%] aspect-square border border-secondary/10 rounded-full" />
+                <div className="absolute bottom-[-20%] left-[-10%] w-[50%] aspect-square border border-secondary/10 rounded-full" />
+            </div>
+
+            <div className="max-width relative z-10 flex flex-col lg:flex-row items-center gap-20 lg:gap-0">
+                {/* Left Side: Editorial Copy */}
+                <div className="flex-1 text-center lg:text-left">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.8 }}
-                        className="mb-8"
+                        transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
+                        className="mb-10 flex items-center justify-center lg:justify-start gap-6"
                     >
-                        <span className="text-secondary uppercase tracking-[0.5em] text-xs font-bold">The House of Sharada Stuti</span>
+                        <span className="text-orange-accent uppercase tracking-[0.6em] text-[10px] font-bold">Est. 1989</span>
+                        <div className="w-12 h-[1px] bg-primary/20" />
+                        <span className="text-primary/40 uppercase tracking-[0.4em] text-[9px] font-medium italic">Welcome to Shardas’ Stuti</span>
+                        <div className="w-4 h-4 text-orange-accent opacity-40">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3.09 6.26L22 7.27l-5 4.87 1.18 6.88L12 15.77l-6.18 3.25L7 12.14 2 7.27l6.91-1.01L12 0z"/></svg>
+                        </div>
                     </motion.div>
 
-                    <h1 className="text-7xl md:text-9xl text-primary font-serif leading-[0.9] mb-12 flex flex-wrap gap-x-6">
-                        {titleWords.map((word, i) => (
-                            <motion.span
-                                key={i}
-                                initial={{ opacity: 0, y: 100 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                transition={{ 
-                                    duration: 1, 
-                                    delay: i * 0.1, 
-                                    ease: [0.16, 1, 0.3, 1] 
-                                }}
-                                className="overflow-hidden inline-block py-2"
+                    <h1 className="text-7xl md:text-8xl lg:text-[10rem] text-primary font-serif leading-[0.8] mb-14">
+                        <span className="block overflow-hidden pb-4">
+                            <motion.span 
+                                initial={{ y: "100%" }}
+                                animate={{ y: 0 }}
+                                transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+                                className="block"
                             >
-                                {word === "Art" ? <span className="italic font-display text-orange-accent">{word}</span> : word}
+                                Tradition
                             </motion.span>
-                        ))}
+                        </span>
+                        <span className="block overflow-hidden">
+                            <motion.span 
+                                initial={{ y: "100%" }}
+                                animate={{ y: 0 }}
+                                transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
+                                className="block font-display italic gold-gradient"
+                            >
+                                Meets Elegance
+                            </motion.span>
+                        </span>
                     </h1>
 
                     <motion.p 
-                        initial={{ opacity: 0, x: -20 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 1, delay: 0.8 }}
-                        className="text-lg md:text-xl text-primary/60 font-light max-w-xl leading-relaxed mb-12"
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        transition={{ duration: 2, delay: 0.8 }}
+                        className="text-lg md:text-xl text-primary/50 font-light max-w-2xl leading-relaxed mb-16 mx-auto lg:mx-0 border-l lg:border-l border-orange-accent/30 lg:pl-10 text-center lg:text-left"
                     >
-                        Step into a realm where every thread tells a thousand-year story. We curate the finest hand-woven masterpieces for the woman who carries tradition with grace.
+                        Step into a world woven with heritage, artistry, and timeless grace. We celebrate the soul of India through its most iconic attire—the saree. Our boutique is a sanctuary for connoisseurs of tradition.
                     </motion.p>
 
                     <motion.div
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1 }}
-                        transition={{ duration: 1, delay: 1.2 }}
-                        className="flex items-center gap-10"
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 1.2, delay: 1.2, ease: [0.16, 1, 0.3, 1] }}
+                        className="flex flex-wrap justify-center lg:justify-start gap-10 items-center"
                     >
-                        <button className="btn-primary group relative overflow-hidden">
-                            <span className="relative z-10">Explore Collection</span>
-                            <motion.div 
-                                className="absolute inset-0 bg-white/20 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000"
-                            />
+                        <button className="btn-premium group">
+                            Explore Collection
+                            <span className="absolute bottom-0 left-0 w-full h-[1px] bg-white scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left" />
                         </button>
-                        
-                        <motion.button 
-                            whileHover={{ scale: 1.1 }}
-                            className="text-primary/40 hover:text-primary transition-colors flex flex-col items-center gap-4"
-                        >
-                            <span className="uppercase tracking-[0.3em] text-[10px] font-bold">Discover</span>
-                            <ArrowDown size={16} strokeWidth={1} className="animate-bounce" />
-                        </motion.button>
+                    </motion.div>
+                </div>
+
+                {/* Right Side: Parallax Image Composition */}
+                <div className="flex-1 relative w-full lg:w-auto">
+                    <motion.div 
+                        initial={{ opacity: 0, scale: 0.9 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        transition={{ duration: 2, ease: [0.16, 1, 0.3, 1] }}
+                        className="relative z-10 w-[85%] mx-auto lg:ml-auto lg:mr-0"
+                    >
+                        <div className="aspect-[3/4] overflow-hidden rounded-sm shadow-[0_50px_100px_-20px_rgba(74,4,4,0.15)] bg-white">
+                            <motion.img 
+                                style={{ y: imageY }}
+                                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1200&auto=format&fit=crop" 
+                                alt="Heritage Silk Saree" 
+                                className="w-full h-full object-cover scale-125"
+                            />
+                        </div>
                     </motion.div>
                 </div>
             </div>
 
-            {/* Floating Detail Image */}
+            {/* Scroll Indicator */}
             <motion.div 
-                style={{ y: y2 }}
-                className="absolute bottom-20 left-[10%] w-64 h-80 z-20 hidden lg:block"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 2.5 }}
+                className="absolute bottom-16 left-1/2 -translate-x-1/2 flex flex-col items-center gap-6"
             >
-                <img 
-                    src="https://images.unsplash.com/photo-1610030469617-3f96d036136a?q=80&w=800&auto=format&fit=crop" 
-                    alt="Saree Detail" 
-                    className="w-full h-full object-cover rounded-sm shadow-xl border-[12px] border-white"
-                />
+                <span className="text-[7px] uppercase tracking-[0.8em] text-primary/30 font-bold rotate-90 mb-10">Scroll</span>
+                <div className="w-[1px] h-24 bg-gradient-to-b from-primary/20 via-orange-accent to-transparent" />
             </motion.div>
 
-            {/* Bottom Gradient for Smooth Scroll Transition */}
+            {/* Bottom Fade */}
             <motion.div 
                 style={{ opacity }}
-                className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-ivory to-transparent pointer-events-none"
+                className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-ivory via-ivory/50 to-transparent pointer-events-none" 
             />
         </section>
     );

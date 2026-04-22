@@ -5,115 +5,115 @@ import { Eye, ShoppingCart, ArrowRight } from 'lucide-react';
 const products = [
     {
         id: 1,
-        name: "Artisan Crimson Banarasi",
-        subtitle: "Pure Mulberry Silk • Real Zari",
+        name: "Silk Masterpiece",
+        subtitle: "Luxury in Every Thread • Pure Silk",
         price: "₹45,999",
         image: "https://images.unsplash.com/photo-1583391733975-6a2e4fe59367?q=80&w=800&auto=format&fit=crop",
     },
     {
         id: 2,
-        name: "Antique Gold Kanchipuram",
-        subtitle: "Heritage Temple Border",
+        name: "Heritage Kanchipuram",
+        subtitle: "Woven for Queens • Regal Silk",
         price: "₹38,500",
         image: "https://images.unsplash.com/photo-1610030469668-93510ec67d9e?q=80&w=800&auto=format&fit=crop",
     },
     {
         id: 3,
-        name: "Ethereal Pearl Organza",
-        subtitle: "Hand-painted Floral Motifs",
-        price: "₹24,999",
+        name: "Maheshwari Grace",
+        subtitle: "Light as Air • Heritage Weave",
+        price: "₹12,400",
         image: "https://images.unsplash.com/photo-1590736952148-bf1ac3d027cc?q=80&w=800&auto=format&fit=crop",
     },
     {
         id: 4,
-        name: "Celestial Indigo Zari",
-        subtitle: "Deep Indigo • Silver Weave",
-        price: "₹32,000",
+        name: "Kalamkari Story",
+        subtitle: "Painted with Myth • Artisan Crafted",
+        price: "₹18,900",
         image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800&auto=format&fit=crop",
     }
 ];
 
 const Bestsellers = () => {
     return (
-        <section id="products" className="py-32 bg-ivory/50">
+        <section id="products" className="py-48 bg-ivory/30 relative overflow-hidden">
             <div className="max-width px-6 md:px-12">
-                <div className="flex flex-col md:flex-row justify-between items-end mb-20">
-                    <div className="text-left max-w-xl">
-                        <motion.span 
+                <div className="flex flex-col lg:flex-row justify-between items-start mb-32 gap-16">
+                    <div className="max-w-2xl">
+                        <motion.div
                             initial={{ opacity: 0, x: -20 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
-                            className="text-secondary uppercase tracking-[0.4em] text-xs font-semibold mb-6 block"
+                            className="flex items-center gap-4 mb-8"
                         >
-                            The Masterpieces
-                        </motion.span>
+                            <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold">The Masterpieces</span>
+                            <div className="w-12 h-[1px] bg-secondary/20" />
+                        </motion.div>
                         <motion.h2 
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: 0.1 }}
-                            className="text-5xl md:text-6xl text-primary font-serif leading-tight"
-                        >
-                            Current <span className="font-display italic text-orange-accent">Bestsellers</span>
-                        </motion.h2>
-                    </div>
-                    <motion.button 
-                        whileHover={{ gap: "20px" }}
-                        className="flex items-center gap-4 text-primary uppercase tracking-widest text-[11px] font-bold border-b border-primary/10 pb-4 mt-8 md:mt-0 transition-all"
-                    >
-                        Explore All Artisan Works <ArrowRight size={16} strokeWidth={1} />
-                    </motion.button>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                    {products.map((product, index) => (
-                        <motion.div
-                            key={product.id}
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: index * 0.1 }}
+                            transition={{ delay: 0.1 }}
+                            className="text-6xl md:text-8xl text-primary font-serif leading-[1.1]"
+                        >
+                            Artisan <span className="font-display italic text-orange-accent">Catalogue</span>
+                        </motion.h2>
+                    </div>
+                    <motion.div
+                        initial={{ opacity: 0 }}
+                        whileInView={{ opacity: 1 }}
+                        viewport={{ once: true }}
+                        className="lg:pt-10"
+                    >
+                        <button className="group flex items-center gap-6 text-primary uppercase tracking-[0.4em] text-[9px] font-bold">
+                            View Full Collection
+                            <div className="w-12 h-[1px] bg-primary/20 group-hover:w-24 group-hover:bg-orange-accent transition-all duration-1000" />
+                        </button>
+                    </motion.div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-24">
+                    {products.map((product, index) => (
+                        <motion.div
+                            key={product.id}
+                            initial={{ opacity: 0, y: 40 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: index * 0.1, duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
                             className="group"
                         >
                             {/* Product Image Wrapper */}
-                            <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-white mb-8 shadow-sm">
+                            <div className="relative aspect-[3/4] overflow-hidden rounded-sm bg-white mb-10 shadow-[0_30px_60px_-15px_rgba(74,4,4,0.1)]">
                                 <img 
                                     src={product.image} 
                                     alt={product.name} 
-                                    className="w-full h-full object-cover transition-transform duration-[2s] group-hover:scale-110"
+                                    className="w-full h-full object-cover transition-transform duration-[2.5s] ease-out group-hover:scale-110"
                                 />
                                 
-                                {/* Absolute Badges */}
-                                <div className="absolute top-6 left-6 mix-blend-difference">
-                                    <span className="text-white text-[10px] uppercase tracking-widest font-light">
-                                        <span className="text-orange-accent mr-2">✦</span> Limited Edition
-                                    </span>
+                                {/* Catalog Serial */}
+                                <div className="absolute top-8 left-8 mix-blend-difference">
+                                    <span className="text-white/40 text-[9px] font-bold tracking-tighter uppercase">0{index + 1} / 04</span>
                                 </div>
 
-                                {/* Floating Quick Add */}
-                                <div className="absolute inset-x-6 bottom-6 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
-                                    <button className="w-full bg-primary/95 text-white py-4 flex justify-center items-center gap-3 text-[10px] uppercase tracking-[0.2em] font-medium backdrop-blur-sm hover:bg-secondary transition-colors">
-                                        <ShoppingCart size={14} strokeWidth={1.5} /> Quick Addition
+                                {/* Floating Quick Add - Luxury Glass */}
+                                <div className="absolute inset-x-8 bottom-8 translate-y-6 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700 ease-out">
+                                    <button className="w-full luxury-glass text-primary py-5 flex justify-center items-center gap-4 text-[9px] uppercase tracking-[0.3em] font-bold hover:bg-primary hover:text-white transition-all duration-500">
+                                        <ShoppingCart size={14} strokeWidth={1.5} /> Buy Masterpiece
                                     </button>
                                 </div>
-                                
-                                {/* Overlay Detail View */}
-                                <button className="absolute top-6 right-6 p-3 bg-white/10 backdrop-blur-md rounded-full text-white opacity-0 group-hover:opacity-100 transition-all duration-500 scale-75 group-hover:scale-100 border border-white/20">
-                                    <Eye size={16} strokeWidth={1.2} />
-                                </button>
                             </div>
 
                             {/* Product Info */}
-                            <div className="space-y-3 px-1">
-                                <span className="text-secondary/60 text-[10px] uppercase tracking-[0.2em] font-medium">
+                            <div className="space-y-4 text-center">
+                                <span className="text-secondary text-[9px] uppercase tracking-[0.4em] font-bold block opacity-40 group-hover:opacity-100 transition-opacity">
                                     {product.subtitle}
                                 </span>
-                                <h3 className="text-xl text-primary font-serif leading-snug group-hover:text-secondary transition-colors duration-500">
+                                <h3 className="text-2xl md:text-3xl text-primary font-serif leading-snug">
                                     {product.name}
                                 </h3>
-                                <div className="flex items-center gap-4 pt-2">
-                                    <span className="text-primary font-semibold tracking-wide">{product.price}</span>
-                                    <div className="h-[1px] flex-1 bg-primary/5"></div>
+                                <div className="flex items-center justify-center gap-4 pt-4">
+                                    <div className="w-6 h-[1px] bg-primary/10" />
+                                    <span className="text-primary font-bold tracking-widest text-sm">{product.price}</span>
+                                    <div className="w-6 h-[1px] bg-primary/10" />
                                 </div>
                             </div>
                         </motion.div>

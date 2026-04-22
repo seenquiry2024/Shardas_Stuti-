@@ -1,90 +1,84 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Gem, Snowflake, ShieldCheck, Heart, Scroll, Globe } from 'lucide-react';
+import { Gem, ShieldCheck, Heart, Scroll } from 'lucide-react';
 
 const values = [
     { 
         icon: Gem, 
-        title: "Purity of Material", 
-        desc: "Exclusively using the finest Mulberry and Muga silks, authenticated with the Silk Mark." 
-    },
-    { 
-        icon: Snowflake, 
-        title: "Artisan Weaving", 
-        desc: "Each masterpiece is hand-loomed by national award-winning weavers across India." 
-    },
-    { 
-        icon: ShieldCheck, 
-        title: "Heritage Assurance", 
-        desc: "A rigorous 4-step quality appraisal ensures your heirloom arrives in pristine condition." 
-    },
-    { 
-        icon: Heart, 
-        title: "Bespoke Styling", 
-        desc: "Personalized styling consultations to help you find the perfect drape for your legacy." 
+        title: "35 Years of Expertise", 
+        desc: "35 years of expertise and trust, building a legacy that celebrates the soul of Indian textiles." 
     },
     { 
         icon: Scroll, 
-        title: "Authentic Zari", 
-        desc: "We use only real gold and silver-dipped zari, preserving the shine for generations." 
+        title: "Direct Artisan Ties", 
+        desc: "Direct relationships with artisans and weavers across India, ensuring authenticity in every weave." 
     },
     { 
-        icon: Globe, 
-        title: "Global Presence", 
-        desc: "White-glove express delivery to over 50 countries with carbon-neutral logistics." 
+        icon: Heart, 
+        title: "Personalized Service", 
+        desc: "Personalized service and styling guidance to help you find the drape that speaks to your personality." 
+    },
+    { 
+        icon: ShieldCheck, 
+        title: "Ethical & Quality", 
+        desc: "Ethical sourcing and uncompromising quality assurance for every masterpiece in our boutique." 
     },
 ];
 
 const WhyChooseUs = () => {
     return (
-        <section className="py-40 bg-white relative overflow-hidden">
-            {/* Background Accent */}
-            <div className="absolute right-0 top-1/4 w-[500px] h-[500px] bg-secondary/5 rounded-full blur-[120px] pointer-events-none"></div>
-            
-            <div className="max-width px-6 md:px-12">
-                <div className="text-center mb-24">
-                    <motion.span 
-                        initial={{ opacity: 0, y: 10 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        className="text-secondary uppercase tracking-[0.6em] text-[10px] font-bold mb-6 block"
-                    >
-                        Our Promise
-                    </motion.span>
-                    <motion.h2 
+        <section className="py-56 bg-white relative overflow-hidden">
+            {/* Watermark */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30vw] font-serif text-primary/[0.01] pointer-events-none select-none uppercase tracking-tighter">
+                Aesthete
+            </div>
+
+            <div className="max-width relative z-10">
+                <div className="text-center mb-32">
+                    <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        transition={{ delay: 0.1 }}
-                        className="text-5xl md:text-7xl text-primary font-serif"
+                        className="flex flex-col items-center"
                     >
-                        The Pillars of <span className="font-display italic text-orange-accent">Heritage</span>
-                    </motion.h2>
+                        <span className="text-orange-accent uppercase tracking-[0.6em] text-[10px] font-bold mb-8">
+                            🤝 Why Choose Us
+                        </span>
+                        <h2 className="text-6xl md:text-8xl text-primary font-serif leading-tight">
+                            The Pillars of <br />
+                            <span className="font-display italic text-secondary">Trust & Heritage</span>
+                        </h2>
+                        <div className="w-16 h-[1px] bg-primary/10 mt-12" />
+                    </motion.div>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-24 gap-x-16">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-primary/5 border border-primary/5">
                     {values.map((value, index) => (
                         <motion.div
                             key={value.title}
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: index * 0.1, duration: 1 }}
-                            className="group flex flex-col items-center text-center"
+                            transition={{ duration: 1, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
+                            className="bg-white p-16 group hover:bg-ivory transition-all duration-1000 relative overflow-hidden"
                         >
-                            <div className="relative mb-10">
-                                <div className="w-20 h-20 bg-ivory rounded-full flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all duration-700 shadow-sm border border-primary/5">
-                                    <value.icon size={28} strokeWidth={1} />
-                                </div>
-                                <div className="absolute inset-0 w-20 h-20 bg-primary/5 rounded-full scale-0 group-hover:scale-150 transition-transform duration-1000 -z-10"></div>
+                            <div className="absolute top-0 left-0 w-full h-[2px] bg-orange-accent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left" />
+                            
+                            <div className="mb-12 text-primary/30 group-hover:text-orange-accent transition-colors duration-700">
+                                <value.icon size={48} strokeWidth={0.75} />
                             </div>
                             
-                            <h3 className="text-2xl font-serif text-primary mb-4 group-hover:text-secondary transition-colors duration-500">
+                            <h3 className="text-3xl font-serif text-primary mb-8 group-hover:translate-x-2 transition-transform duration-700">
                                 {value.title}
                             </h3>
-                            <p className="text-primary/50 text-sm font-light leading-relaxed max-w-[280px]">
+                            
+                            <p className="text-primary/50 font-light leading-relaxed text-lg">
                                 {value.desc}
                             </p>
+
+                            <div className="mt-12 pt-12 border-t border-primary/5 opacity-0 group-hover:opacity-100 transition-all duration-700 translate-y-4 group-hover:translate-y-0">
+                                <span className="text-[9px] uppercase tracking-[0.5em] text-secondary font-bold">Uncompromising Quality</span>
+                            </div>
                         </motion.div>
                     ))}
                 </div>

@@ -13,14 +13,14 @@ const Footer = () => {
                     <div className="space-y-10">
                         <a href="#" className="group flex flex-col">
                             <span className="font-serif text-3xl md:text-4xl tracking-tighter text-white group-hover:text-secondary transition-colors duration-500">
-                                SHARADA
+                                SHARDAS’
                             </span>
                             <span className="font-light tracking-[0.5em] text-xs text-secondary mt-1 uppercase">
                                 STUTI
                             </span>
                         </a>
                         <p className="text-ivory/50 font-light text-sm leading-relaxed max-w-xs">
-                            Honoring the divine craftsmanship of Indian textiles. Sharada Stuti brings you the finest hand-woven sarees, blending spiritual heritage with contemporary grace.
+                            Step into a world woven with heritage and timeless grace. Shardas’ Stuti celebrates the soul of India through curated handloom masterpieces.
                         </p>
                         <div className="flex gap-5">
                             {[Instagram, Facebook, Twitter].map((Icon, i) => (
@@ -87,7 +87,7 @@ const Footer = () => {
 
                 <div className="border-t border-ivory/5 pt-12 flex flex-col md:flex-row justify-between items-center gap-8">
                     <p className="text-ivory/30 text-[10px] uppercase tracking-[0.3em]">
-                        © 2026 SHARADA STUTI. ALL RIGHTS RESERVED.
+                        © 2026 SHARDAS’ STUTI. ALL RIGHTS RESERVED.
                     </p>
                     <div className="flex gap-10 text-[10px] uppercase tracking-[0.3em] text-ivory/30">
                         <a href="#" className="hover:text-secondary transition-colors">Privacy Policy</a>
