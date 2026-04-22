@@ -1,16 +1,40 @@
-# React + Vite
+# Sharada Stuti • Heritage Silk Atelier
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-end, premium digital boutique for **Sharada Stuti**, specializing in hand-loomed heritage sarees. This platform combines traditional Indian craftsmanship with a state-of-the-art digital experience.
 
-Currently, two official plugins are available:
+## ✨ Premium Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Buttery Smooth Scroll**: Integrated `Lenis` for a luxurious, inertial scrolling experience.
+- **Interactive Custom Cursor**: A spring-physics based cursor that reacts to interactive elements.
+- **Editorial Design**: A minimalist, high-fashion aesthetic featuring high-resolution textures and premium typography.
+- **Luxury Animations**:
+  - **Split-Text Reveals**: Headlines that animate character-by-character.
+  - **Mask Image Reveal**: Immersive mask transitions for the collection gallery.
+  - **Parallax Depth**: Multilayered visual compositions for a sense of depth.
+- **Modern Tech Stack**: Built with React, Tailwind CSS, Framer Motion, and GSAP.
 
-## React Compiler
+## 🎨 Design System
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Primary**: Heritage Maroon (#4A0404)
+- **Secondary**: Antique Gold (#B8860B)
+- **Accent**: Saffron Orange (#E67E22)
+- **Base**: Ivory (#FDFCF8)
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1.  **Clone the repository**:
+    ```bash
+    git clone https://github.com/Shreyas0011/sharadha_stuti.git
+    ```
+2.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+3.  **Run locally**:
+    ```bash
+    npm run dev
+    ```
+
+## 📜 License
+
+© 2026 Sharada Stuti. All rights reserved.
