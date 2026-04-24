@@ -10,7 +10,16 @@ const Hero = () => {
     const opacity = useTransform(scrollY, [0, 500], [1, 0]);
 
     return (
-        <section ref={containerRef} className="relative min-h-screen lg:min-h-[110vh] flex items-center overflow-hidden bg-ivory pt-24 pb-12 lg:pt-32 lg:pb-20 ethnic-pattern">
+        <section ref={containerRef} className="relative min-screen lg:min-h-[110vh] flex items-center overflow-hidden bg-ivory pt-24 pb-12 lg:pt-32 lg:pb-20 ethnic-pattern">
+            {/* Background Saree Texture - Ultra Subtle */}
+            <div className="absolute inset-0 z-0 opacity-[0.02] pointer-events-none scale-110">
+                <img 
+                    src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=2000&auto=format&fit=crop" 
+                    className="w-full h-full object-cover"
+                    alt="Saree Texture Background"
+                />
+            </div>
+
             {/* Ethnic Decorative Motif - Subtle Background */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] opacity-[0.02] pointer-events-none select-none">
                 <svg viewBox="0 0 100 100" className="w-full h-full">

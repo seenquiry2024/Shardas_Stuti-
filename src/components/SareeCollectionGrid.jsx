@@ -21,9 +21,18 @@ const sarees = Array.from({ length: 25 }, (_, i) => ({
 const SareeCollectionGrid = () => {
     return (
         <section id="full-collection" className="py-20 lg:py-32 bg-white relative overflow-hidden">
+            {/* Background Saree Texture - Subtle */}
+            <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none grayscale contrast-125">
+                <img 
+                    src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=2000&auto=format&fit=crop" 
+                    className="w-full h-full object-cover"
+                    alt="Saree Texture Background"
+                />
+            </div>
+
             {/* Background decorative elements */}
-            <div className="absolute top-0 left-0 w-full h-20 bg-gradient-to-b from-ivory to-transparent" />
-            <div className="absolute -left-20 top-1/4 text-[10rem] lg:text-[20rem] font-serif text-primary/[0.02] -rotate-90 select-none pointer-events-none">
+            <div className="absolute top-0 left-0 w-full h-20 bg-gradient-to-b from-ivory to-transparent z-1" />
+            <div className="absolute -left-20 top-1/4 text-[10rem] lg:text-[20rem] font-serif text-primary/[0.02] -rotate-90 select-none pointer-events-none z-1">
                 ATELIER
             </div>
 
