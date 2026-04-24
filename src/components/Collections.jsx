@@ -166,7 +166,7 @@ const Collections = () => {
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 relative z-10">
+                    <div className="flex flex-wrap justify-center gap-10 relative z-10">
                         {specializedTypes.map((type, index) => (
                             <motion.div
                                 key={type.name}
@@ -174,7 +174,7 @@ const Collections = () => {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: index * 0.05, duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-                                className="bg-white p-14 group relative transition-all duration-1000 hover:-translate-y-4 shadow-[0_30px_60px_-15px_rgba(74,4,4,0.05)] hover:shadow-[0_50px_100px_-20px_rgba(74,4,4,0.1)] overflow-hidden"
+                                className="bg-white p-14 group relative transition-all duration-1000 hover:-translate-y-4 shadow-[0_30px_60px_-15px_rgba(74,4,4,0.05)] hover:shadow-[0_50px_100px_-20px_rgba(74,4,4,0.1)] overflow-hidden w-full md:w-[calc(50%-20px)] lg:w-[calc(33.333%-27px)] xl:w-[calc(25%-30px)]"
                             >
                                 {/* Gold Border Reveal */}
                                 <div className="absolute inset-0 border border-orange-accent/0 group-hover:border-orange-accent/30 transition-all duration-1000 pointer-events-none" />
