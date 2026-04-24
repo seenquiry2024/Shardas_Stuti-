@@ -184,8 +184,8 @@ const Collections = () => {
                                     {type.name.charAt(0)}
                                 </div>
 
-                                <div className="relative z-10">
-                                    <div className="flex items-center gap-4 mb-10">
+                                <div className="relative z-10 text-center flex flex-col items-center">
+                                    <div className="flex flex-col items-center gap-4 mb-10">
                                         <div className="w-10 h-[1px] bg-orange-accent/20 group-hover:w-16 group-hover:bg-orange-accent transition-all duration-700" />
                                         <span className="text-secondary text-[9px] uppercase tracking-[0.5em] font-bold">Heritage Weave</span>
                                     </div>
@@ -203,7 +203,7 @@ const Collections = () => {
                                     </p>
 
                                     {/* Hover Action */}
-                                    <div className="pt-8 border-t border-primary/5 flex items-center justify-between">
+                                    <div className="pt-8 border-t border-primary/5 flex items-center justify-center gap-4 w-full">
                                         <span className="text-[8px] uppercase tracking-[0.4em] font-bold text-primary/30 group-hover:text-secondary transition-colors">Catalogue 2024</span>
                                         <div className="w-2 h-2 rounded-full bg-orange-accent scale-0 group-hover:scale-100 transition-transform duration-700 shadow-[0_0_15px_rgba(230,126,34,0.5)]" />
                                     </div>
