@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Collections from './components/Collections'
 import Bestsellers from './components/Bestsellers'
+import SareeCollectionGrid from './components/SareeCollectionGrid'
 import WhyChooseUs from './components/WhyChooseUs'
 import BrandStory from './components/BrandStory'
 import PromoBanner from './components/PromoBanner'
@@ -56,6 +57,8 @@ function App() {
       <BrandStory />
       
       <Bestsellers />
+      
+      <SareeCollectionGrid />
       
       <PromoBanner />
       
