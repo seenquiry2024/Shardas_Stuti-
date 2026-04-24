@@ -67,7 +67,7 @@ const SareeCollectionGrid = () => {
                     </motion.div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-x-8 gap-y-20">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-8">
                     {sarees.map((saree, index) => (
                         <motion.div
                             key={saree.id}
@@ -79,48 +79,51 @@ const SareeCollectionGrid = () => {
                                 duration: 1.2, 
                                 ease: [0.16, 1, 0.3, 1] 
                             }}
-                            className="group"
+                            className="group relative aspect-[3/4] overflow-hidden rounded-sm shadow-xl cursor-pointer"
                         >
-                            <div className="relative aspect-[3/4] overflow-hidden bg-ivory/50 rounded-sm mb-8 shadow-[0_20px_50px_rgba(74,4,4,0.03)] group-hover:shadow-[0_40px_80px_rgba(74,4,4,0.1)] transition-all duration-1000">
-                                <img
-                                    src={saree.image}
-                                    alt={saree.name}
-                                    className="w-full h-full object-cover transition-transform duration-[3s] ease-out group-hover:scale-110"
-                                />
-                                
-                                {/* Serial Number */}
-                                <div className="absolute top-6 left-6 mix-blend-difference">
-                                    <span className="text-white/40 text-[9px] font-bold tracking-tighter uppercase">
-                                        Collection / {String(saree.id).padStart(2, '0')}
-                                    </span>
-                                </div>
+                            {/* Background Image */}
+                            <img
+                                src={saree.image}
+                                alt={saree.name}
+                                className="absolute inset-0 w-full h-full object-cover transition-transform duration-[3s] ease-out group-hover:scale-110"
+                            />
+                            
+                            {/* Base Gradient for Name Visibility */}
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-80" />
 
-                                {/* Hover Actions */}
-                                <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-                                
-                                <div className="absolute inset-x-6 bottom-6 flex flex-col gap-2 translate-y-8 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700 ease-out">
-                                    <button className="w-full luxury-glass text-primary py-4 flex justify-center items-center gap-3 text-[9px] uppercase tracking-[0.3em] font-bold hover:bg-primary hover:text-white transition-all duration-500">
-                                        <Eye size={14} strokeWidth={1.5} /> View Details
-                                    </button>
-                                </div>
-                                
-                                <button className="absolute top-6 right-6 w-10 h-10 rounded-full luxury-glass flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity duration-700 hover:bg-white">
-                                    <Heart size={16} strokeWidth={1.5} />
-                                </button>
+                            {/* Serial Number */}
+                            <div className="absolute top-6 left-6 mix-blend-difference">
+                                <span className="text-white/40 text-[9px] font-bold tracking-tighter uppercase">
+                                    {String(saree.id).padStart(2, '0')}
+                                </span>
                             </div>
 
-                            <div className="space-y-4 text-center px-2">
-                                <span className="text-secondary text-[9px] uppercase tracking-[0.4em] font-bold block opacity-40 group-hover:opacity-100 transition-all duration-700">
-                                    {saree.category}
-                                </span>
-                                <h3 className="text-2xl text-primary font-serif leading-tight">
+                            {/* Normal State: Saree Name */}
+                            <div className="absolute bottom-8 left-0 w-full text-center px-6 transition-all duration-700 group-hover:translate-y-[-160px]">
+                                <h3 className="text-2xl text-white font-serif leading-tight drop-shadow-lg">
                                     {saree.name}
                                 </h3>
-                                <div className="flex items-center justify-center gap-4 pt-2">
-                                    <div className="w-4 h-[1px] bg-primary/10" />
-                                    <span className="text-primary font-bold tracking-widest text-xs">{saree.price}</span>
-                                    <div className="w-4 h-[1px] bg-primary/10" />
+                            </div>
+
+                            {/* Hover State: Details Overlay */}
+                            <div className="absolute inset-0 bg-primary/40 backdrop-blur-[2px] opacity-0 group-hover:opacity-100 transition-all duration-700 flex flex-col items-center justify-center p-8 text-center">
+                                <span className="text-secondary text-[9px] uppercase tracking-[0.5em] font-bold mb-4">
+                                    {saree.category}
+                                </span>
+                                
+                                <div className="flex items-center gap-4 mb-8">
+                                    <div className="w-4 h-[1px] bg-white/30" />
+                                    <span className="text-white font-bold tracking-widest text-sm">{saree.price}</span>
+                                    <div className="w-4 h-[1px] bg-white/30" />
                                 </div>
+
+                                <button className="luxury-glass text-white py-4 px-8 flex justify-center items-center gap-3 text-[9px] uppercase tracking-[0.3em] font-bold hover:bg-white hover:text-primary transition-all duration-500 w-full">
+                                    <Eye size={14} strokeWidth={1.5} /> View Masterpiece
+                                </button>
+                                
+                                <button className="absolute top-6 right-6 text-white hover:text-secondary transition-colors">
+                                    <Heart size={18} strokeWidth={1.5} />
+                                </button>
                             </div>
                         </motion.div>
                     ))}
