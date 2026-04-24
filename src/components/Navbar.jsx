@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Search, ShoppingBag, User } from 'lucide-react';
+import { Menu, X, Search, User } from 'lucide-react';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -69,10 +69,6 @@ const Navbar = () => {
                         <div className="flex items-center gap-6">
                             <button className="text-primary hover:text-orange-accent transition-colors hidden sm:block">
                                 <User size={18} strokeWidth={1.2} />
-                            </button>
-                            <button className="relative text-primary hover:text-orange-accent transition-colors">
-                                <ShoppingBag size={18} strokeWidth={1.2} />
-                                <span className="absolute -top-1 -right-2 w-3 h-3 bg-orange-accent rounded-full text-[6px] text-white flex items-center justify-center font-bold">0</span>
                             </button>
                             <button className="md:hidden text-primary" onClick={() => setIsOpen(!isOpen)}>
                                 {isOpen ? <X size={20} /> : <Menu size={20} />}

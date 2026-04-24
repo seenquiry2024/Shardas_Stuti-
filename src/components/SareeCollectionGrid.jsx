@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ShoppingBag, Heart, ExternalLink } from 'lucide-react';
+import { Heart, ExternalLink, Eye } from 'lucide-react';
 
 const sarees = Array.from({ length: 25 }, (_, i) => ({
     id: i + 1,
@@ -100,7 +100,7 @@ const SareeCollectionGrid = () => {
                                 
                                 <div className="absolute inset-x-6 bottom-6 flex flex-col gap-2 translate-y-8 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700 ease-out">
                                     <button className="w-full luxury-glass text-primary py-4 flex justify-center items-center gap-3 text-[9px] uppercase tracking-[0.3em] font-bold hover:bg-primary hover:text-white transition-all duration-500">
-                                        <ShoppingBag size={14} strokeWidth={1.5} /> Enquire Now
+                                        <Eye size={14} strokeWidth={1.5} /> View Details
                                     </button>
                                 </div>
                                 

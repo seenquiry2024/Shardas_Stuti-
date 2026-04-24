@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Eye, ShoppingCart, ArrowRight } from 'lucide-react';
+import { Eye, ArrowRight } from 'lucide-react';
 
 const products = [
     {
@@ -94,10 +94,10 @@ const Bestsellers = () => {
                                     <span className="text-white/40 text-[9px] font-bold tracking-tighter uppercase">0{index + 1} / 04</span>
                                 </div>
 
-                                {/* Floating Quick Add - Luxury Glass */}
+                                {/* Floating Action - Luxury Glass */}
                                 <div className="absolute inset-x-8 bottom-8 translate-y-6 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700 ease-out">
                                     <button className="w-full luxury-glass text-primary py-5 flex justify-center items-center gap-4 text-[9px] uppercase tracking-[0.3em] font-bold hover:bg-primary hover:text-white transition-all duration-500">
-                                        <ShoppingCart size={14} strokeWidth={1.5} /> Buy Masterpiece
+                                        <Eye size={14} strokeWidth={1.5} /> View Masterpiece
                                     </button>
                                 </div>
                             </div>

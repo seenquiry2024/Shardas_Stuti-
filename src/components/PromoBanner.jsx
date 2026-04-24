@@ -41,7 +41,7 @@ const PromoBanner = () => {
                     transition={{ delay: 0.4 }}
                 >
                     <button className="bg-secondary text-primary px-12 py-4 font-semibold uppercase tracking-widest hover:bg-white transition-all duration-300 shadow-xl">
-                        Shop Bridal Collection
+                        Explore Bridal Collection
                     </button>
                 </motion.div>
             </div>
