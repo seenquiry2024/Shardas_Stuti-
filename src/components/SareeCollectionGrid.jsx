@@ -20,33 +20,33 @@ const sarees = Array.from({ length: 25 }, (_, i) => ({
 
 const SareeCollectionGrid = () => {
     return (
-        <section id="full-collection" className="py-32 bg-white relative overflow-hidden">
+        <section id="full-collection" className="py-20 lg:py-32 bg-white relative overflow-hidden">
             {/* Background decorative elements */}
             <div className="absolute top-0 left-0 w-full h-20 bg-gradient-to-b from-ivory to-transparent" />
-            <div className="absolute -left-20 top-1/4 text-[20rem] font-serif text-primary/[0.02] -rotate-90 select-none pointer-events-none">
+            <div className="absolute -left-20 top-1/4 text-[10rem] lg:text-[20rem] font-serif text-primary/[0.02] -rotate-90 select-none pointer-events-none">
                 ATELIER
             </div>
 
             <div className="max-width px-6 md:px-12">
-                <div className="mb-24 flex flex-col md:flex-row items-end justify-between gap-12">
+                <div className="mb-16 lg:mb-24 flex flex-col lg:flex-row items-center lg:items-end justify-between gap-10 lg:gap-12 text-center lg:text-left">
                     <div className="max-w-2xl">
                         <motion.div
                             initial={{ opacity: 0, x: -20 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
-                            className="flex items-center gap-4 mb-6"
+                            className="flex items-center justify-center lg:justify-start gap-4 mb-6"
                         >
-                            <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold">
+                            <span className="text-secondary uppercase tracking-[0.5em] text-[8px] lg:text-[10px] font-bold">
                                 The Signature Catalog
                             </span>
-                            <div className="w-12 h-[1px] bg-secondary/30" />
+                            <div className="w-8 lg:w-12 h-[1px] bg-secondary/30" />
                         </motion.div>
                         <motion.h2
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.1 }}
-                            className="text-5xl md:text-8xl text-primary font-serif leading-[0.9]"
+                            className="text-4xl md:text-6xl lg:text-8xl text-primary font-serif leading-[1.1] lg:leading-[0.9]"
                         >
                             Curated <span className="font-display italic text-secondary">Masterpieces</span>
                         </motion.h2>
@@ -57,7 +57,7 @@ const SareeCollectionGrid = () => {
                         initial={{ opacity: 0 }}
                         whileInView={{ opacity: 1 }}
                         viewport={{ once: true }}
-                        className="flex flex-wrap gap-8 border-b border-primary/5 pb-4 w-full md:w-auto"
+                        className="flex flex-wrap justify-center lg:justify-start gap-6 lg:gap-8 border-b border-primary/5 pb-4 w-full md:w-auto"
                     >
                         {["All Weaves", "Pure Silk", "Heritage Cotton", "Artisan Blends"].map((filter, i) => (
                             <button key={filter} className={`text-[9px] uppercase tracking-[0.3em] font-bold ${i === 0 ? 'text-primary' : 'text-primary/30 hover:text-primary transition-colors'}`}>

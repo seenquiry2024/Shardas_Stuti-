@@ -6,7 +6,7 @@ const Contact = () => {
     return (
         <section id="contact" className="py-40 bg-white relative overflow-hidden">
             {/* Background Text */}
-            <div className="absolute top-20 left-0 w-full text-[20vw] font-serif text-primary/[0.02] select-none pointer-events-none whitespace-nowrap leading-none">
+            <div className="absolute top-10 lg:top-20 left-0 w-full text-[15vw] lg:text-[20vw] font-serif text-primary/[0.02] select-none pointer-events-none whitespace-nowrap leading-none">
                 STUTI • SHARADA • STUTI
             </div>
 
@@ -26,7 +26,7 @@ const Contact = () => {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="text-5xl md:text-7xl text-primary font-serif mb-12 leading-[1.1]"
+                            className="text-4xl md:text-6xl lg:text-7xl text-primary font-serif mb-10 lg:mb-12 leading-[1.1]"
                         >
                             Connect <br />
                             <span className="font-display italic text-secondary">With Us</span>

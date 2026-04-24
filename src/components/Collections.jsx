@@ -80,27 +80,27 @@ const occasionCategories = [
 
 const Collections = () => {
     return (
-        <section id="collections" className="py-56 bg-white relative overflow-hidden ethnic-pattern">
+        <section id="collections" className="py-24 lg:py-56 bg-white relative overflow-hidden ethnic-pattern">
             {/* Background Visuals */}
             <div className="absolute top-0 right-0 w-1/2 h-full bg-ivory/20 -z-10" />
             
-            <div className="max-width">
+            <div className="max-width px-6 md:px-0">
                 {/* Section Header */}
-                <div className="mb-40">
+                <div className="mb-20 lg:mb-40">
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         className="max-w-4xl"
                     >
-                        <span className="text-orange-accent uppercase tracking-[0.8em] text-[10px] font-bold mb-10 block">
+                        <span className="text-orange-accent uppercase tracking-[0.8em] text-[8px] lg:text-[10px] font-bold mb-6 lg:mb-10 block">
                             🎨 WHAT WE OFFER
                         </span>
-                        <h2 className="text-7xl md:text-9xl text-primary font-serif leading-[0.9] mb-12">
+                        <h2 className="text-5xl md:text-7xl lg:text-9xl text-primary font-serif leading-[0.9] mb-8 lg:mb-12">
                             A Masterpiece <br />
                             <span className="gold-gradient font-display italic">for Every Chapter</span>
                         </h2>
-                        <p className="text-primary/50 font-light text-2xl leading-relaxed border-l-4 border-orange-accent pl-12 max-w-3xl">
+                        <p className="text-primary/50 font-light text-lg lg:text-2xl leading-relaxed border-l-4 border-orange-accent pl-8 lg:pl-12 max-w-3xl">
                             Step into a world woven with heritage. At Shardas’ Stuti, we curate sarees that honour the rich tapestry of Indian culture—from regal silks to earthy cottons.
                         </p>
                     </motion.div>

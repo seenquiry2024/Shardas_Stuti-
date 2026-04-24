@@ -29,23 +29,23 @@ const FAQ = () => {
     const [openIndex, setOpenIndex] = useState(0);
 
     return (
-        <section className="py-40 bg-ivory/30">
+        <section className="py-24 lg:py-40 bg-ivory/30">
             <div className="max-width px-6 md:px-12">
-                <div className="flex flex-col lg:flex-row gap-20 lg:gap-32">
+                <div className="flex flex-col lg:flex-row gap-16 lg:gap-32">
                     <div className="lg:w-2/5">
                         <motion.span 
                             initial={{ opacity: 0, x: -20 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
-                            className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold mb-8 block"
+                            className="text-secondary uppercase tracking-[0.5em] text-[8px] lg:text-[10px] font-bold mb-6 lg:mb-8 block"
                         >
                             Client Care
                         </motion.span>
-                        <h2 className="text-5xl md:text-6xl text-primary font-serif mb-10 leading-tight">
+                        <h2 className="text-4xl md:text-6xl text-primary font-serif mb-8 lg:mb-10 leading-tight">
                             Heritage <br />
                             <span className="font-display italic text-secondary">Assistance</span>
                         </h2>
-                        <p className="text-primary/60 font-light leading-[1.8] mb-12 max-w-sm">
+                        <p className="text-primary/60 font-light leading-[1.8] mb-10 lg:mb-12 max-w-sm text-base lg:text-lg">
                             Our concierge team is dedicated to ensuring your experience with Sharada Stuti is as seamless as our silk.
                         </p>
                         <motion.button 

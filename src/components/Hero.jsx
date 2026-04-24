@@ -10,7 +10,7 @@ const Hero = () => {
     const opacity = useTransform(scrollY, [0, 500], [1, 0]);
 
     return (
-        <section ref={containerRef} className="relative min-h-[110vh] flex items-center overflow-hidden bg-ivory pt-32 pb-20 ethnic-pattern">
+        <section ref={containerRef} className="relative min-h-screen lg:min-h-[110vh] flex items-center overflow-hidden bg-ivory pt-24 pb-12 lg:pt-32 lg:pb-20 ethnic-pattern">
             {/* Ethnic Decorative Motif - Subtle Background */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] opacity-[0.02] pointer-events-none select-none">
                 <svg viewBox="0 0 100 100" className="w-full h-full">
@@ -24,25 +24,22 @@ const Hero = () => {
                 <div className="absolute bottom-[-20%] left-[-10%] w-[50%] aspect-square border border-secondary/10 rounded-full" />
             </div>
 
-            <div className="max-width relative z-10 flex flex-col lg:flex-row items-center gap-20 lg:gap-0">
+            <div className="max-width relative z-10 flex flex-col lg:flex-row items-center gap-12 lg:gap-0">
                 {/* Left Side: Editorial Copy */}
-                <div className="flex-1 text-center lg:text-left">
+                <div className="flex-1 text-center lg:text-left px-4 md:px-0">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-                        className="mb-10 flex items-center justify-center lg:justify-start gap-6"
+                        className="mb-6 lg:mb-10 flex items-center justify-center lg:justify-start gap-4 lg:gap-6"
                     >
-                        <span className="text-orange-accent uppercase tracking-[0.6em] text-[10px] font-bold">Est. 1989</span>
-                        <div className="w-12 h-[1px] bg-primary/20" />
-                        <span className="text-primary/40 uppercase tracking-[0.4em] text-[9px] font-medium italic">Welcome to Shardas’ Stuti</span>
-                        <div className="w-4 h-4 text-orange-accent opacity-40">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3.09 6.26L22 7.27l-5 4.87 1.18 6.88L12 15.77l-6.18 3.25L7 12.14 2 7.27l6.91-1.01L12 0z"/></svg>
-                        </div>
+                        <span className="text-orange-accent uppercase tracking-[0.6em] text-[8px] lg:text-[10px] font-bold">Est. 1989</span>
+                        <div className="w-8 lg:w-12 h-[1px] bg-primary/20" />
+                        <span className="text-primary/40 uppercase tracking-[0.4em] text-[7px] lg:text-[9px] font-medium italic text-nowrap">Welcome to Shardas’ Stuti</span>
                     </motion.div>
 
-                    <h1 className="text-7xl md:text-8xl lg:text-[10rem] text-primary font-serif leading-[0.8] mb-14">
-                        <span className="block overflow-hidden pb-4">
+                    <h1 className="text-5xl md:text-7xl lg:text-8xl xl:text-[10rem] text-primary font-serif leading-[0.9] mb-8 lg:mb-14">
+                        <span className="block overflow-hidden pb-2 lg:pb-4">
                             <motion.span 
                                 initial={{ y: "100%" }}
                                 animate={{ y: 0 }}
@@ -68,7 +65,7 @@ const Hero = () => {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ duration: 2, delay: 0.8 }}
-                        className="text-lg md:text-xl text-primary/50 font-light max-w-2xl leading-relaxed mb-16 mx-auto lg:mx-0 border-l lg:border-l border-orange-accent/30 lg:pl-10 text-center lg:text-left"
+                        className="text-base lg:text-xl text-primary/50 font-light max-w-2xl leading-relaxed mb-10 lg:mb-16 mx-auto lg:mx-0 border-l-2 lg:border-l border-orange-accent/30 pl-6 lg:pl-10"
                     >
                         Step into a world woven with heritage, artistry, and timeless grace. We celebrate the soul of India through its most iconic attire—the saree. Our boutique is a sanctuary for connoisseurs of tradition.
                     </motion.p>

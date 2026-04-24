@@ -27,28 +27,28 @@ const values = [
 
 const WhyChooseUs = () => {
     return (
-        <section className="py-56 bg-white relative overflow-hidden">
+        <section className="py-24 lg:py-56 bg-white relative overflow-hidden">
             {/* Watermark */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30vw] font-serif text-primary/[0.01] pointer-events-none select-none uppercase tracking-tighter">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30vw] lg:text-[20vw] font-serif text-primary/[0.01] pointer-events-none select-none uppercase tracking-tighter">
                 Aesthete
             </div>
 
-            <div className="max-width relative z-10">
-                <div className="text-center mb-32">
+            <div className="max-width relative z-10 px-6 md:px-0">
+                <div className="text-center mb-20 lg:mb-32">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         className="flex flex-col items-center"
                     >
-                        <span className="text-orange-accent uppercase tracking-[0.6em] text-[10px] font-bold mb-8">
+                        <span className="text-orange-accent uppercase tracking-[0.6em] text-[8px] lg:text-[10px] font-bold mb-6 lg:mb-8">
                             🤝 Why Choose Us
                         </span>
-                        <h2 className="text-6xl md:text-8xl text-primary font-serif leading-tight">
+                        <h2 className="text-4xl md:text-6xl lg:text-8xl text-primary font-serif leading-tight">
                             The Pillars of <br />
                             <span className="font-display italic text-secondary">Trust & Heritage</span>
                         </h2>
-                        <div className="w-16 h-[1px] bg-primary/10 mt-12" />
+                        <div className="w-12 lg:w-16 h-[1px] bg-primary/10 mt-8 lg:mt-12" />
                     </motion.div>
                 </div>
 

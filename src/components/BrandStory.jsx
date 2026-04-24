@@ -13,7 +13,7 @@ const BrandStory = () => {
             </div>
 
             {/* Background Accent Text */}
-            <div className="absolute top-1/2 left-0 -translate-y-1/2 text-[15vw] font-serif text-primary/[0.02] pointer-events-none select-none -rotate-90 origin-left">
+            <div className="absolute top-1/2 left-0 -translate-y-1/2 text-[10vw] lg:text-[15vw] font-serif text-primary/[0.02] pointer-events-none select-none -rotate-90 origin-left">
                 ABOUT US
             </div>
 
@@ -73,7 +73,7 @@ const BrandStory = () => {
                                 </span>
                             </div>
                             
-                            <h2 className="text-7xl md:text-8xl text-primary font-serif mb-14 leading-[0.85] tracking-tight">
+                            <h2 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif mb-10 lg:mb-14 leading-[0.9] lg:leading-[0.85] tracking-tight">
                                 Woven with <br />
                                 <span className="font-display italic gold-gradient">Tradition & Passion</span>
                             </h2>
