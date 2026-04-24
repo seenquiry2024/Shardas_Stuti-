@@ -1,5 +1,6 @@
 import React from 'react';
 import { Instagram, Facebook, Twitter, Mail, MapPin, Phone, MessageCircle } from 'lucide-react';
+import Magnetic from './Magnetic';
 
 const Footer = () => {
     return (
@@ -31,10 +32,12 @@ const Footer = () => {
                         
                         <div className="flex gap-4">
                             {[Instagram, Facebook, Twitter].map((Icon, i) => (
-                                <a key={i} href="#" className="w-12 h-12 border border-white/5 flex items-center justify-center rounded-sm hover:border-secondary/50 hover:bg-secondary/5 transition-all duration-700 group relative overflow-hidden">
-                                    <div className="absolute inset-0 bg-secondary translate-y-full group-hover:translate-y-0 transition-transform duration-500 opacity-10" />
-                                    <Icon size={18} strokeWidth={1} className="group-hover:text-secondary transition-colors" />
-                                </a>
+                                <Magnetic key={i}>
+                                    <a href="#" className="w-12 h-12 border border-white/5 flex items-center justify-center rounded-sm hover:border-secondary/50 hover:bg-secondary/5 transition-all duration-700 group relative overflow-hidden">
+                                        <div className="absolute inset-0 bg-secondary translate-y-full group-hover:translate-y-0 transition-transform duration-500 opacity-10" />
+                                        <Icon size={18} strokeWidth={1} className="group-hover:text-secondary transition-colors" />
+                                    </a>
+                                </Magnetic>
                             ))}
                         </div>
                     </div>

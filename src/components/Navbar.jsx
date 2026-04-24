@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Search, User } from 'lucide-react';
+import Magnetic from './Magnetic';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -26,9 +27,11 @@ const Navbar = () => {
                     
                     {/* Left: Search & Menu */}
                     <div className="flex items-center gap-8 flex-1">
-                        <button className="text-primary hover:text-orange-accent transition-colors">
-                            <Search size={18} strokeWidth={1.2} />
-                        </button>
+                        <Magnetic>
+                            <button className="text-primary hover:text-orange-accent transition-colors p-2">
+                                <Search size={18} strokeWidth={1.2} />
+                            </button>
+                        </Magnetic>
                         <div className="hidden md:flex gap-10">
                             {navLinks.slice(0, 2).map((link) => (
                                 <a 
@@ -67,9 +70,11 @@ const Navbar = () => {
                             ))}
                         </div>
                         <div className="flex items-center gap-6">
-                            <button className="text-primary hover:text-orange-accent transition-colors hidden sm:block">
-                                <User size={18} strokeWidth={1.2} />
-                            </button>
+                            <Magnetic>
+                                <button className="text-primary hover:text-orange-accent transition-colors hidden sm:block p-2">
+                                    <User size={18} strokeWidth={1.2} />
+                                </button>
+                            </Magnetic>
                             <button className="md:hidden text-primary" onClick={() => setIsOpen(!isOpen)}>
                                 {isOpen ? <X size={20} /> : <Menu size={20} />}
                             </button>

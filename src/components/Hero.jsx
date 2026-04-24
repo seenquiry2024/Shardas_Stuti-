@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import Magnetic from './Magnetic';
 
 const Hero = () => {
     const containerRef = useRef(null);
@@ -85,10 +86,12 @@ const Hero = () => {
                         transition={{ duration: 1.2, delay: 1.2, ease: [0.16, 1, 0.3, 1] }}
                         className="flex flex-wrap justify-center lg:justify-start gap-10 items-center"
                     >
-                        <button className="btn-premium group">
-                            Explore Collection
-                            <span className="absolute bottom-0 left-0 w-full h-[1px] bg-white scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left" />
-                        </button>
+                        <Magnetic>
+                            <button className="btn-premium group">
+                                Explore Collection
+                                <span className="absolute bottom-0 left-0 w-full h-[1px] bg-white scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left" />
+                            </button>
+                        </Magnetic>
                     </motion.div>
                 </div>
 
