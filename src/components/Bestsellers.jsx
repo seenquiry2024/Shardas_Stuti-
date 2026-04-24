@@ -110,11 +110,6 @@ const Bestsellers = () => {
                                 <h3 className="text-2xl md:text-3xl text-primary font-serif leading-snug">
                                     {product.name}
                                 </h3>
-                                <div className="flex items-center justify-center gap-4 pt-4">
-                                    <div className="w-6 h-[1px] bg-primary/10" />
-                                    <span className="text-primary font-bold tracking-widest text-sm">{product.price}</span>
-                                    <div className="w-6 h-[1px] bg-primary/10" />
-                                </div>
                             </div>
                         </motion.div>
                     ))}

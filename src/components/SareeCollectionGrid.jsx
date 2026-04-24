@@ -116,15 +116,9 @@ const SareeCollectionGrid = () => {
 
                             {/* Hover State: Details Overlay */}
                             <div className="absolute inset-0 bg-primary/40 backdrop-blur-[2px] opacity-0 group-hover:opacity-100 transition-all duration-700 flex flex-col items-center justify-center p-8 text-center">
-                                <span className="text-secondary text-[9px] uppercase tracking-[0.5em] font-bold mb-4">
+                                <span className="text-secondary text-[9px] uppercase tracking-[0.5em] font-bold mb-8">
                                     {saree.category}
                                 </span>
-                                
-                                <div className="flex items-center gap-4 mb-8">
-                                    <div className="w-4 h-[1px] bg-white/30" />
-                                    <span className="text-white font-bold tracking-widest text-sm">{saree.price}</span>
-                                    <div className="w-4 h-[1px] bg-white/30" />
-                                </div>
 
                                 <button className="luxury-glass text-white py-4 px-8 flex justify-center items-center gap-3 text-[9px] uppercase tracking-[0.3em] font-bold hover:bg-white hover:text-primary transition-all duration-500 w-full">
                                     <Eye size={14} strokeWidth={1.5} /> View Masterpiece
