@@ -1,21 +1,14 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Heart, ExternalLink, Eye } from 'lucide-react';
+import { PLACEHOLDER_IMAGE, PLACEHOLDER_TEXTURE } from '../constants/images';
 
 const sarees = Array.from({ length: 25 }, (_, i) => ({
     id: i + 1,
     name: `Exquisite Saree ${String(i + 1).padStart(2, '0')}`,
     category: i % 2 === 0 ? "Silk Heritage" : "Artisan Cotton",
     price: `₹${(15000 + (i * 1250)).toLocaleString()}`,
-    image: `https://images.unsplash.com/photo-${[
-        '1610030469983-98e550d6193c',
-        '1583391733975-6a2e4fe59367',
-        '1610030469668-93510ec67d9e',
-        '1590736952148-bf1ac3d027cc',
-        '1610030469617-3f96d036136a',
-        '1583391733956-6c78276477e2',
-        '1595914149670-6bcba6947ed0'
-    ][i % 7]}?q=80&w=800&auto=format&fit=crop`
+    image: PLACEHOLDER_IMAGE
 }));
 
 const SareeCollectionGrid = () => {
@@ -24,7 +17,7 @@ const SareeCollectionGrid = () => {
             {/* Background Saree Texture - Subtle */}
             <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none grayscale contrast-125">
                 <img 
-                    src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=2000&auto=format&fit=crop" 
+                    src={PLACEHOLDER_TEXTURE} 
                     className="w-full h-full object-cover"
                     alt="Saree Texture Background"
                 />

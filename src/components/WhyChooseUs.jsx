@@ -45,8 +45,28 @@ const WhyChooseUs = () => {
                             🤝 Why Choose Us
                         </span>
                         <h2 className="text-4xl md:text-6xl lg:text-8xl text-primary font-serif leading-tight">
-                            The Pillars of <br />
-                            <span className="font-display italic text-secondary">Trust & Heritage</span>
+                            <span className="block overflow-hidden pb-2">
+                                <motion.span 
+                                    initial={{ y: "100%" }}
+                                    whileInView={{ y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+                                    className="block"
+                                >
+                                    The Pillars of
+                                </motion.span>
+                            </span>
+                            <span className="block overflow-hidden">
+                                <motion.span 
+                                    initial={{ y: "100%" }}
+                                    whileInView={{ y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+                                    className="font-display italic text-secondary block"
+                                >
+                                    Trust & Heritage
+                                </motion.span>
+                            </span>
                         </h2>
                         <div className="w-12 lg:w-16 h-[1px] bg-primary/10 mt-8 lg:mt-12" />
                     </motion.div>

@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Quote } from 'lucide-react';
+import { PLACEHOLDER_IMAGE } from '../constants/images';
 
 const BrandStory = () => {
     return (
@@ -30,7 +31,7 @@ const BrandStory = () => {
                             className="relative z-10 aspect-[3/4] rounded-sm overflow-hidden shadow-[0_50px_100px_-20px_rgba(74,4,4,0.2)]"
                         >
                             <img 
-                                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop" 
+                                src={PLACEHOLDER_IMAGE} 
                                 alt="Founder Ranjini Venkataraman" 
                                 className="w-full h-full object-cover grayscale brightness-90 hover:brightness-100 transition-all duration-[2s]"
                             />
@@ -46,7 +47,7 @@ const BrandStory = () => {
                             className="absolute -top-16 -right-16 w-56 h-72 border-[12px] border-white rounded-sm overflow-hidden z-20 hidden lg:block shadow-2xl"
                         >
                             <img 
-                                src="https://images.unsplash.com/photo-1610030469617-3f96d036136a?q=80&w=800&auto=format&fit=crop" 
+                                src={PLACEHOLDER_IMAGE} 
                                 alt="Saree Weaving Detail" 
                                 className="w-full h-full object-cover"
                             />
@@ -74,8 +75,28 @@ const BrandStory = () => {
                             </div>
                             
                             <h2 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif mb-10 lg:mb-14 leading-[0.9] lg:leading-[0.85] tracking-tight">
-                                Woven with <br />
-                                <span className="font-display italic gold-gradient">Tradition & Passion</span>
+                                <span className="block overflow-hidden pb-2 lg:pb-4">
+                                    <motion.span 
+                                        initial={{ y: "100%" }}
+                                        whileInView={{ y: 0 }}
+                                        viewport={{ once: true }}
+                                        transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+                                        className="block"
+                                    >
+                                        Woven with
+                                    </motion.span>
+                                </span>
+                                <span className="block overflow-hidden">
+                                    <motion.span 
+                                        initial={{ y: "100%" }}
+                                        whileInView={{ y: 0 }}
+                                        viewport={{ once: true }}
+                                        transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+                                        className="font-display italic gold-gradient block"
+                                    >
+                                        Tradition & Passion
+                                    </motion.span>
+                                </span>
                             </h2>
                             
                             <div className="space-y-12 text-primary/60 font-light leading-[1.9] text-xl font-sans mb-20">
@@ -110,16 +131,62 @@ const BrandStory = () => {
                                 </p>
                             </div>
 
-                            <motion.button 
-                                whileHover={{ gap: "32px" }}
-                                className="flex items-center gap-6 text-primary uppercase tracking-[0.5em] text-[10px] font-bold border-b border-orange-accent/30 pb-6 transition-all duration-700 hover:border-orange-accent"
-                            >
-                                Explore Our Legacy
-                                <ArrowRight size={18} strokeWidth={1} />
-                            </motion.button>
+
                         </motion.div>
                     </div>
                 </div>
+
+                {/* Articles Section */}
+                <motion.div 
+                    initial={{ opacity: 0, y: 60 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+                    className="mt-56 pt-40 border-t border-primary/5"
+                >
+                    <div className="flex flex-col md:flex-row items-end justify-between mb-24 gap-10">
+                        <div className="max-w-2xl">
+                            <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold mb-6 block">Press & Media</span>
+                            <h3 className="text-5xl md:text-7xl text-primary font-serif">Articles that Speak <br /><span className="italic gold-gradient font-display">About Me</span></h3>
+                        </div>
+                        <p className="text-primary/40 text-[10px] uppercase tracking-[0.3em] font-bold pb-4">Featured Publications</p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                        {[1, 2, 3].map((item) => (
+                            <motion.div 
+                                key={item}
+                                initial={{ opacity: 0, y: 30 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ delay: item * 0.1 }}
+                                className="group cursor-pointer"
+                            >
+                                <div className="relative aspect-[16/10] bg-ivory-dark overflow-hidden rounded-sm mb-8 border border-primary/5">
+                                    {/* Image Placeholder */}
+                                    <div className="absolute inset-0 flex items-center justify-center opacity-20 group-hover:opacity-40 transition-opacity">
+                                        <div className="w-16 h-16 border border-primary flex items-center justify-center rounded-full">
+                                            <ArrowRight className="text-primary" size={24} />
+                                        </div>
+                                    </div>
+                                    <img 
+                                        src={PLACEHOLDER_IMAGE} 
+                                        className="w-full h-full object-cover grayscale opacity-10 group-hover:opacity-20 transition-all duration-700 group-hover:scale-105"
+                                        alt={`Article ${item}`}
+                                    />
+                                    
+                                    {/* Glass Overlay on Hover */}
+                                    <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/5 transition-colors duration-700" />
+                                </div>
+                                <span className="text-orange-accent text-[9px] uppercase tracking-[0.4em] font-bold mb-4 block">Vogue Heritage • 2023</span>
+                                <h4 className="text-2xl text-primary font-serif group-hover:text-orange-accent transition-colors duration-500 mb-4 leading-snug">
+                                    Ranjini Venkataraman: The Woman Weaving Bangalore's Heritage
+                                </h4>
+                                <div className="w-8 h-[1px] bg-primary/20 group-hover:w-full group-hover:bg-orange-accent transition-all duration-700" />
+                            </motion.div>
+                        ))}
+                    </div>
+                </motion.div>
             </div>
         </section>
     );

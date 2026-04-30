@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Eye, ArrowRight } from 'lucide-react';
+import { PLACEHOLDER_IMAGE } from '../constants/images';
 
 const products = [
     {
@@ -8,28 +9,28 @@ const products = [
         name: "Silk Masterpiece",
         subtitle: "Luxury in Every Thread • Pure Silk",
         price: "₹45,999",
-        image: "https://images.unsplash.com/photo-1583391733975-6a2e4fe59367?q=80&w=800&auto=format&fit=crop",
+        image: PLACEHOLDER_IMAGE,
     },
     {
         id: 2,
         name: "Heritage Kanchipuram",
         subtitle: "Woven for Queens • Regal Silk",
         price: "₹38,500",
-        image: "https://images.unsplash.com/photo-1610030469668-93510ec67d9e?q=80&w=800&auto=format&fit=crop",
+        image: PLACEHOLDER_IMAGE,
     },
     {
         id: 3,
         name: "Maheshwari Grace",
         subtitle: "Light as Air • Heritage Weave",
         price: "₹12,400",
-        image: "https://images.unsplash.com/photo-1590736952148-bf1ac3d027cc?q=80&w=800&auto=format&fit=crop",
+        image: PLACEHOLDER_IMAGE,
     },
     {
         id: 4,
         name: "Kalamkari Story",
         subtitle: "Painted with Myth • Artisan Crafted",
         price: "₹18,900",
-        image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800&auto=format&fit=crop",
+        image: PLACEHOLDER_IMAGE,
     }
 ];
 
@@ -48,27 +49,32 @@ const Bestsellers = () => {
                             <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold">The Masterpieces</span>
                             <div className="w-12 h-[1px] bg-secondary/20" />
                         </motion.div>
-                        <motion.h2 
-                            initial={{ opacity: 0, y: 30 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: 0.1 }}
-                            className="text-6xl md:text-8xl text-primary font-serif leading-[1.1]"
-                        >
-                            Artisan <span className="font-display italic text-orange-accent">Catalogue</span>
-                        </motion.h2>
+                        <h2 className="text-6xl md:text-8xl text-primary font-serif leading-[1.1]">
+                            <span className="block overflow-hidden pb-2 lg:pb-4">
+                                <motion.span 
+                                    initial={{ y: "100%" }}
+                                    whileInView={{ y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+                                    className="block"
+                                >
+                                    Artisan
+                                </motion.span>
+                            </span>
+                            <span className="block overflow-hidden">
+                                <motion.span 
+                                    initial={{ y: "100%" }}
+                                    whileInView={{ y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+                                    className="font-display italic text-orange-accent block"
+                                >
+                                    Catalogue
+                                </motion.span>
+                            </span>
+                        </h2>
                     </div>
-                    <motion.div
-                        initial={{ opacity: 0 }}
-                        whileInView={{ opacity: 1 }}
-                        viewport={{ once: true }}
-                        className="lg:pt-10"
-                    >
-                        <button className="group flex items-center gap-6 text-primary uppercase tracking-[0.4em] text-[9px] font-bold">
-                            View Full Collection
-                            <div className="w-12 h-[1px] bg-primary/20 group-hover:w-24 group-hover:bg-orange-accent transition-all duration-1000" />
-                        </button>
-                    </motion.div>
+
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-24">
@@ -94,12 +100,7 @@ const Bestsellers = () => {
                                     <span className="text-white/40 text-[9px] font-bold tracking-tighter uppercase">0{index + 1} / 04</span>
                                 </div>
 
-                                {/* Floating Action - Luxury Glass */}
-                                <div className="absolute inset-x-8 bottom-8 translate-y-6 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700 ease-out">
-                                    <button className="w-full luxury-glass text-primary py-5 flex justify-center items-center gap-4 text-[9px] uppercase tracking-[0.3em] font-bold hover:bg-primary hover:text-white transition-all duration-500">
-                                        <Eye size={14} strokeWidth={1.5} /> View Masterpiece
-                                    </button>
-                                </div>
+
                             </div>
 
                             {/* Product Info */}

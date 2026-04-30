@@ -1,13 +1,22 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles, Briefcase, Heart, Gift, ArrowRight } from 'lucide-react';
+import { PLACEHOLDER_IMAGE, SWARNAM_IMAGE } from '../constants/images';
 
 const offeringCategories = [
+    {
+        title: "Swarnam",
+        tagline: "The Gold Standard",
+        desc: "A masterpiece of heritage luxury, meticulously woven with real gold zari. Designed for the most regal occasions where only the zenith of elegance suffices.",
+        image: SWARNAM_IMAGE,
+        icon: Sparkles,
+        price: "80k - 90k Above"
+    },
     {
         title: "Silk Sarees",
         tagline: "Luxury in Every Thread",
         desc: "Rich textures and regal designs that turn every occasion into a celebration. Opulent Kanjeevarams and intricate Banarasis.",
-        image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1200&auto=format&fit=crop",
+        image: PLACEHOLDER_IMAGE,
         icon: Sparkles,
         price: "Exquisite Silk"
     },
@@ -15,7 +24,7 @@ const offeringCategories = [
         title: "Cotton Sarees",
         tagline: "Rooted in Comfort, Styled for Life",
         desc: "Pure, breathable elegance for those who cherish simplicity with soul. Perfect for everyday grace.",
-        image: "https://images.unsplash.com/photo-1590736952148-bf1ac3d027cc?q=80&w=1200&auto=format&fit=crop",
+        image: PLACEHOLDER_IMAGE,
         icon: Heart,
         price: "Pure Cotton"
     },
@@ -23,7 +32,7 @@ const offeringCategories = [
         title: "Silk-Cotton Sarees",
         tagline: "Where Tradition Meets Ease",
         desc: "The perfect balance of sheen and softness—crafted for versatility and grace. A rhythmic blend of two worlds.",
-        image: "https://images.unsplash.com/photo-1610030469617-3f96d036136a?q=80&w=1200&auto=format&fit=crop",
+        image: PLACEHOLDER_IMAGE,
         icon: Sparkles,
         price: "Elegant Blend"
     },
@@ -31,7 +40,7 @@ const offeringCategories = [
         title: "Kalamkari Sarees",
         tagline: "Stories Painted in Every Drape",
         desc: "Handcrafted with myth, art, and soul—where every motif speaks a tale of ancient heritage.",
-        image: "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1200&auto=format&fit=crop",
+        image: PLACEHOLDER_IMAGE,
         icon: Sparkles,
         price: "Hand-Painted Art"
     }
@@ -49,32 +58,33 @@ const specializedTypes = [
 
 const occasionCategories = [
     {
-        title: "Bridal Wear",
+        title: "Bridal Collection",
         tagline: "Woven for the Moment She Becomes a Queen",
-        desc: "Celebrate your big day in grandeur with our luxurious silk sarees—think opulent Kanjeevarams, intricate Banarasis, and radiant Paithanis. Each piece is crafted to make you feel regal, cherished, and unforgettable.",
+        desc: "Celebrate your big day in grandeur with our luxurious silk sarees—think opulent Kanjeevarams and radiant Paithanis. Each piece is crafted to make you feel regal, cherished, and unforgettable.",
         icon: Sparkles,
-        image: "https://images.unsplash.com/photo-1595914149670-6bcba6947ed0?q=80&w=1200&auto=format&fit=crop"
+        image: PLACEHOLDER_IMAGE
     },
     {
-        title: "Work Wear",
-        tagline: "Grace That Means Business",
-        desc: "Empowering silhouettes for the modern woman who leads with style and substance. Elevate your everyday elegance with crisp cottons and breezy silk-cottons, perfect for boardrooms and beyond.",
+        title: "Lalitha",
+        subtitle: "Kacche Saree",
+        tagline: "Rooted in Earth, Woven with Heart",
+        desc: "Pure, breathable elegance for those who cherish simplicity with soul. Hand-loomed with natural fibers and traditional techniques for a timeless, organic grace.",
         icon: Briefcase,
-        image: "https://images.unsplash.com/photo-1590736952148-bf1ac3d027cc?q=80&w=1200&auto=format&fit=crop"
+        image: PLACEHOLDER_IMAGE
     },
     {
         title: "Casual Wear",
         tagline: "Effortless Charm, Everyday Grace",
         desc: "Light, breathable, and full of personality—sarees that move with your rhythm. Lightweight cottons and soft silk-cottons offer effortless charm for relaxed days and spontaneous outings.",
         icon: Heart,
-        image: "https://images.unsplash.com/photo-1610030469617-3f96d036136a?q=80&w=1200&auto=format&fit=crop"
+        image: PLACEHOLDER_IMAGE
     },
     {
         title: "Gifting",
         tagline: "Wrap Your Love in Tradition",
         desc: "Timeless gifts that speak from the heart and celebrate every bond. Share the joy of tradition with sarees that make memorable gifts for milestone celebrations or heartfelt gestures.",
         icon: Gift,
-        image: "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1200&auto=format&fit=crop"
+        image: PLACEHOLDER_IMAGE
     }
 ];
 
@@ -97,8 +107,28 @@ const Collections = () => {
                             🎨 WHAT WE OFFER
                         </span>
                         <h2 className="text-5xl md:text-7xl lg:text-9xl text-primary font-serif leading-[0.9] mb-8 lg:mb-12">
-                            A Masterpiece <br />
-                            <span className="gold-gradient font-display italic">for Every Chapter</span>
+                            <span className="block overflow-hidden pb-2 lg:pb-4">
+                                <motion.span 
+                                    initial={{ y: "100%" }}
+                                    whileInView={{ y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+                                    className="block"
+                                >
+                                    A Masterpiece
+                                </motion.span>
+                            </span>
+                            <span className="block overflow-hidden">
+                                <motion.span 
+                                    initial={{ y: "100%" }}
+                                    whileInView={{ y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+                                    className="gold-gradient font-display italic block"
+                                >
+                                    for Every Chapter
+                                </motion.span>
+                            </span>
                         </h2>
                         <p className="text-primary/50 font-light text-lg lg:text-2xl leading-relaxed border-l-4 border-orange-accent pl-8 lg:pl-12 max-w-3xl">
                             Step into a world woven with heritage. At Shardas’ Stuti, we curate sarees that honour the rich tapestry of Indian culture—from regal silks to earthy cottons.
@@ -135,15 +165,33 @@ const Collections = () => {
                                 <div className="inline-block p-4 bg-orange-accent/5 rounded-full mb-8 text-orange-accent">
                                     <item.icon size={32} strokeWidth={1} />
                                 </div>
-                                <h3 className="text-5xl md:text-7xl text-primary font-serif mb-6">{item.title}</h3>
-                                <p className="text-secondary text-[11px] uppercase tracking-[0.5em] font-bold mb-8 block">{item.tagline}</p>
-                                <p className="text-primary/60 font-light text-xl leading-relaxed mb-12 max-w-xl mx-auto lg:mx-0">
+                                <motion.h3 
+                                    initial={{ opacity: 0, x: -20 }}
+                                    whileInView={{ opacity: 1, x: 0 }}
+                                    viewport={{ once: true }}
+                                    className="text-5xl md:text-7xl text-primary font-serif mb-6"
+                                >
+                                    {item.title}
+                                </motion.h3>
+                                <motion.p 
+                                    initial={{ opacity: 0, y: 10 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ delay: 0.2 }}
+                                    className="text-secondary text-[11px] uppercase tracking-[0.5em] font-bold mb-8 block"
+                                >
+                                    {item.tagline}
+                                </motion.p>
+                                <motion.p 
+                                    initial={{ opacity: 0, y: 20 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ delay: 0.3 }}
+                                    className="text-primary/60 font-light text-xl leading-relaxed mb-12 max-w-xl mx-auto lg:mx-0"
+                                >
                                     {item.desc}
-                                </p>
-                                <button className="group flex items-center gap-6 text-primary uppercase tracking-[0.4em] text-[10px] font-bold mx-auto lg:mx-0">
-                                    View Full Edit
-                                    <div className="w-12 h-[1px] bg-primary/20 group-hover:w-24 group-hover:bg-orange-accent transition-all duration-1000" />
-                                </button>
+                                </motion.p>
+
                             </div>
                         </motion.div>
                     ))}
@@ -213,31 +261,77 @@ const Collections = () => {
                     </div>
                 </div>
 
-                {/* Occasion Chapters - Big Impact */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                {/* Occasion Chapters - Premium Editorial Grid */}
+                {/* Occasion Chapters - Text-Only Premium Editorial Grid */}
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
                     {occasionCategories.map((category, index) => (
                         <motion.div
                             key={category.title}
-                            initial={{ opacity: 0 }}
-                            whileInView={{ opacity: 1 }}
+                            initial={{ opacity: 0, y: 40 }}
+                            whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="relative h-[600px] group overflow-hidden rounded-sm cursor-pointer"
+                            transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: index * 0.1 }}
+                            className="relative group overflow-visible"
                         >
-                            <img src={category.image} className="absolute inset-0 w-full h-full object-cover transition-transform duration-[3s] group-hover:scale-110" />
-                            <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
-                            
-                            <div className="absolute inset-0 p-16 flex flex-col justify-end text-white">
-                                <div className="w-16 h-16 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center mb-10 group-hover:scale-110 transition-transform duration-700">
-                                    <category.icon size={28} strokeWidth={1} />
+                            {/* Gold Border & Shimmer Wrapper */}
+                            <div className="relative group/panel">
+                                {/* Luxury Corner Tag - Floating outside the box */}
+                                <div className="absolute -top-6 -left-6 z-30">
+                                    <div className="flex items-center gap-4">
+                                        <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center text-secondary border border-secondary/20 shadow-xl">
+                                            <category.icon size={20} strokeWidth={1.5} />
+                                        </div>
+                                    </div>
                                 </div>
-                                <h3 className="text-5xl font-serif mb-4">{category.title}</h3>
-                                <p className="text-orange-accent text-xs uppercase tracking-[0.5em] font-bold mb-8 italic">{category.tagline}</p>
-                                <p className="text-white/70 font-light text-lg leading-relaxed max-w-xl group-hover:text-white transition-colors duration-500">
-                                    {category.desc}
-                                </p>
-                                <div className="mt-12 flex items-center gap-6">
-                                    <span className="text-[10px] uppercase tracking-[0.4em] font-bold">Explore Edition</span>
-                                    <div className="w-12 h-[1px] bg-white/30 group-hover:w-24 group-hover:bg-orange-accent transition-all duration-700" />
+
+                                {/* Gold Glow/Shimmer Effect */}
+                                <div className="absolute -inset-1 bg-gradient-to-r from-secondary/0 via-secondary/10 to-secondary/0 rounded-[2.5rem] blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
+                                
+                                <div className="relative bg-gradient-to-br from-white/90 via-white/70 to-ivory/50 backdrop-blur-3xl p-14 lg:p-20 rounded-[2.5rem] border border-secondary/30 transition-all duration-1000 group-hover:translate-y-[-15px] group-hover:border-secondary/60 group-hover:shadow-[0_50px_100px_-20px_rgba(74,4,4,0.1)]">
+                                    {/* Subtle Interior Pattern */}
+                                    <div className="absolute inset-0 opacity-[0.02] pointer-events-none ethnic-pattern mix-blend-multiply rounded-[2.5rem]" />
+                                    
+                                    {/* Heritage Corner Accents */}
+                                    <div className="absolute top-8 left-8 w-6 h-6 border-t border-l border-secondary/30" />
+                                    <div className="absolute bottom-8 right-8 w-6 h-6 border-b border-r border-secondary/30" />
+
+                                    <div className="flex flex-col gap-10 relative z-10">
+                                        <div className="flex items-center gap-8">
+                                            <div className="w-[1px] h-12 bg-secondary" />
+                                            <span className="text-secondary uppercase tracking-[0.7em] text-[10px] font-bold block opacity-90">
+                                                {category.tagline}
+                                            </span>
+                                        </div>
+                                        
+                                        <h3 className="text-5xl lg:text-9xl text-primary font-serif leading-[0.85] tracking-tighter">
+                                            {category.title}
+                                        </h3>
+
+                                        {category.subtitle && (
+                                            <motion.span 
+                                                initial={{ opacity: 0, y: 10 }}
+                                                whileInView={{ opacity: 1, y: 0 }}
+                                                viewport={{ once: true }}
+                                                transition={{ delay: 0.2 }}
+                                                className="text-secondary text-[11px] lg:text-[14px] uppercase tracking-[0.5em] font-bold -mt-4 lg:-mt-8 block"
+                                            >
+                                                {category.subtitle}
+                                            </motion.span>
+                                        )}
+                                        
+                                        <p className="text-primary/60 font-light text-lg lg:text-2xl leading-relaxed max-w-2xl group-hover:text-primary transition-colors duration-500">
+                                            {category.desc}
+                                        </p>
+                                    </div>
+                                    
+                                    {/* Subtle Detail Accent */}
+                                    <div className="mt-14 pt-10 border-t border-secondary/10 flex items-center justify-between">
+                                        <span className="text-[11px] uppercase tracking-[0.5em] text-secondary/60 font-bold italic">The Signature Edit</span>
+                                        <div className="flex gap-3">
+                                            <div className="w-2 h-2 rounded-full bg-secondary shadow-[0_0_15px_rgba(184,134,11,0.5)]" />
+                                            <div className="w-2 h-2 rounded-full bg-secondary/10" />
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </motion.div>

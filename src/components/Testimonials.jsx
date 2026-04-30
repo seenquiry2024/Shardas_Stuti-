@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Quote } from 'lucide-react';
+import { PLACEHOLDER_IMAGE } from '../constants/images';
 
 const testimonials = [
     {
@@ -43,7 +44,7 @@ const Testimonials = () => {
                         <div className="flex items-center gap-6">
                             <div className="w-16 h-16 rounded-full overflow-hidden bg-primary/10">
                                 <img 
-                                    src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" 
+                                    src={PLACEHOLDER_IMAGE} 
                                     alt="Ranjini Venkataraman" 
                                     className="w-full h-full object-cover grayscale"
                                 />

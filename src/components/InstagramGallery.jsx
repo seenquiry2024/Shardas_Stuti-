@@ -1,14 +1,15 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Instagram, ArrowUpRight } from 'lucide-react';
+import { PLACEHOLDER_IMAGE } from '../constants/images';
 
 const images = [
-    "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1595914149670-6bcba6947ed0?q=80&w=600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1610030469617-3f96d036136a?q=80&w=600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1590736952148-bf1ac3d027cc?q=80&w=600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1583391733975-6a2e4fe59367?q=80&w=600&auto=format&fit=crop",
+    PLACEHOLDER_IMAGE,
+    PLACEHOLDER_IMAGE,
+    PLACEHOLDER_IMAGE,
+    PLACEHOLDER_IMAGE,
+    PLACEHOLDER_IMAGE,
+    PLACEHOLDER_IMAGE,
 ];
 
 const InstagramGallery = () => {

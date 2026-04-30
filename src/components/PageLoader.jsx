@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { BRAND_LOGO } from '../constants/images';
 
 const PageLoader = () => {
     const [isLoading, setIsLoading] = useState(true);
@@ -22,16 +23,21 @@ const PageLoader = () => {
                     {/* Background Texture */}
                     <div className="absolute inset-0 opacity-[0.03] grainy-overlay pointer-events-none" />
                     
-                    <div className="relative overflow-hidden mb-8">
-                        <motion.h1 
-                            initial={{ y: "100%" }}
-                            animate={{ y: 0 }}
-                            transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-                            className="text-4xl md:text-6xl font-serif text-primary tracking-[0.2em]"
-                        >
-                            SHARDAS’ <span className="gold-gradient italic">STUTI</span>
-                        </motion.h1>
-                    </div>
+                    {/* Logo - cropped to show only the orange banner */}
+                    <motion.div
+                        initial={{ opacity: 0, scale: 0.9 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+                        className="overflow-hidden mb-10"
+                        style={{ height: '90px' }}
+                    >
+                        <img 
+                            src={BRAND_LOGO}
+                            alt="Shardas Stuti"
+                            className="w-auto"
+                            style={{ height: '450px', marginTop: '-155px' }}
+                        />
+                    </motion.div>
 
                     <div className="w-48 h-[1px] bg-primary/10 relative overflow-hidden">
                         <motion.div 

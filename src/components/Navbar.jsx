@@ -2,13 +2,22 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Search, User } from 'lucide-react';
 import Magnetic from './Magnetic';
+import { BRAND_LOGO } from '../constants/images';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
+    const [overHero, setOverHero] = useState(true);
 
     useEffect(() => {
-        const handleScroll = () => setScrolled(window.scrollY > 50);
+        const handleScroll = () => {
+            const isScrolled = window.scrollY > 50;
+            const isPastHero = window.scrollY >= window.innerHeight - 100;
+            
+            setScrolled(isScrolled);
+            setOverHero(!isPastHero);
+        };
+        
         window.addEventListener('scroll', handleScroll);
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
@@ -28,7 +37,7 @@ const Navbar = () => {
                     {/* Left: Search & Menu */}
                     <div className="flex items-center gap-8 flex-1">
                         <Magnetic>
-                            <button className="text-primary hover:text-orange-accent transition-colors p-2">
+                            <button className={`transition-colors p-2 ${overHero ? 'text-white/90 hover:text-secondary' : 'text-primary hover:text-orange-accent'}`}>
                                 <Search size={18} strokeWidth={1.2} />
                             </button>
                         </Magnetic>
@@ -37,7 +46,7 @@ const Navbar = () => {
                                 <a 
                                     key={link.name} 
                                     href={link.href} 
-                                    className="text-[9px] uppercase tracking-[0.4em] font-bold text-primary/60 hover:text-primary transition-colors"
+                                    className={`text-[9px] uppercase tracking-[0.4em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
                                 >
                                     {link.name}
                                 </a>
@@ -45,14 +54,22 @@ const Navbar = () => {
                         </div>
                     </div>
 
-                    {/* Center: Brand Signature */}
+                    {/* Center: Brand Logo */}
                     <div className="flex-shrink-0">
                         <a href="/" className="flex flex-col items-center group relative">
-                            <div className="absolute -top-6 left-1/2 -translate-x-1/2 text-orange-accent opacity-0 group-hover:opacity-100 transition-opacity duration-700">
-                                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3.09 6.26L22 7.27l-5 4.87 1.18 6.88L12 15.77l-6.18 3.25L7 12.14 2 7.27l6.91-1.01L12 0z"/></svg>
-                            </div>
-                            <span className="text-xl md:text-2xl font-serif tracking-[0.3em] gold-gradient group-hover:tracking-[0.4em] transition-all duration-700">SHARDAS’ STUTI</span>
-                            <span className="text-[6px] uppercase tracking-[0.6em] text-orange-accent font-bold mt-0.5 opacity-80">Heritage Atelier</span>
+                            <motion.div 
+                                initial={{ opacity: 0, y: -10 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                className="overflow-hidden"
+                                style={{ height: '90px' }}
+                            >
+                                <img 
+                                    src={BRAND_LOGO} 
+                                    alt="Shardas Stuti" 
+                                    className="w-auto transition-all duration-700 group-hover:scale-105"
+                                    style={{ height: '720px', marginTop: '-315px' }}
+                                />
+                            </motion.div>
                         </a>
                     </div>
 
@@ -63,7 +80,7 @@ const Navbar = () => {
                                 <a 
                                     key={link.name} 
                                     href={link.href} 
-                                    className="text-[9px] uppercase tracking-[0.4em] font-bold text-primary/60 hover:text-primary transition-colors"
+                                    className={`text-[9px] uppercase tracking-[0.4em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
                                 >
                                     {link.name}
                                 </a>
@@ -71,11 +88,11 @@ const Navbar = () => {
                         </div>
                         <div className="flex items-center gap-6">
                             <Magnetic>
-                                <button className="text-primary hover:text-orange-accent transition-colors hidden sm:block p-2">
+                                <button className={`transition-colors hidden sm:block p-2 ${overHero ? 'text-white/90 hover:text-secondary' : 'text-primary hover:text-orange-accent'}`}>
                                     <User size={18} strokeWidth={1.2} />
                                 </button>
                             </Magnetic>
-                            <button className="md:hidden text-primary" onClick={() => setIsOpen(!isOpen)}>
+                            <button className={`md:hidden transition-colors ${overHero ? 'text-white' : 'text-primary'}`} onClick={() => setIsOpen(!isOpen)}>
                                 {isOpen ? <X size={20} /> : <Menu size={20} />}
                             </button>
                         </div>

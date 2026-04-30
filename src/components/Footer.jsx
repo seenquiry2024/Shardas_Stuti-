@@ -1,6 +1,7 @@
 import React from 'react';
 import { Instagram, Facebook, Twitter, Mail, MapPin, Phone, MessageCircle } from 'lucide-react';
 import Magnetic from './Magnetic';
+import { BRAND_LOGO } from '../constants/images';
 
 const Footer = () => {
     return (
@@ -19,11 +20,17 @@ const Footer = () => {
                     {/* Brand Identity */}
                     <div className="space-y-12">
                         <div className="relative group inline-block">
-                            <a href="/" className="flex flex-col">
-                                <span className="font-serif text-4xl tracking-[0.1em] gold-gradient">SHARDAS’</span>
-                                <span className="text-[10px] uppercase tracking-[0.6em] text-orange-accent/80 font-bold mt-1">Heritage Atelier</span>
+                            <a href="/" className="flex flex-col group">
+                                <div className="overflow-hidden" style={{ height: '70px' }}>
+                                    <img 
+                                        src={BRAND_LOGO} 
+                                        alt="Shardas Stuti" 
+                                        className="w-auto transition-all duration-700 group-hover:scale-105 brightness-110"
+                                        style={{ height: '350px', marginTop: '-120px' }}
+                                    />
+                                </div>
+                                <span className="text-[8px] uppercase tracking-[0.6em] text-orange-accent/60 font-bold mt-4 block">Heritage Atelier</span>
                             </a>
-                            <div className="absolute -bottom-4 left-0 w-12 h-[1px] bg-secondary/30 group-hover:w-full transition-all duration-700" />
                         </div>
                         
                         <p className="text-ivory/40 font-light text-base leading-relaxed italic max-w-xs font-serif">
