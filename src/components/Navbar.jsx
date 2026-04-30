@@ -61,13 +61,14 @@ const Navbar = () => {
                                 initial={{ opacity: 0, y: -10 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 className="overflow-hidden"
-                                style={{ height: '90px' }}
+                                style={{ height: '38px' }}
                             >
+                                {/* Precise crop for smaller size */}
                                 <img 
                                     src={BRAND_LOGO} 
                                     alt="Shardas Stuti" 
                                     className="w-auto transition-all duration-700 group-hover:scale-105"
-                                    style={{ height: '720px', marginTop: '-315px' }}
+                                    style={{ height: '304px', marginTop: '-133px' }}
                                 />
                             </motion.div>
                         </a>

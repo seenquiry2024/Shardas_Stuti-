@@ -29,13 +29,13 @@ const PageLoader = () => {
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
                         className="overflow-hidden mb-10"
-                        style={{ height: '90px' }}
+                        style={{ height: '72px' }}
                     >
                         <img 
                             src={BRAND_LOGO}
                             alt="Shardas Stuti"
                             className="w-auto"
-                            style={{ height: '450px', marginTop: '-155px' }}
+                            style={{ height: '360px', marginTop: '-124px' }}
                         />
                     </motion.div>
 

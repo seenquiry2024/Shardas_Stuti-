@@ -44,6 +44,7 @@ const Hero = () => {
     const [currentSlide, setCurrentSlide] = useState(0);
     const [direction, setDirection] = useState(0);
     const [isLoaded, setIsLoaded] = useState(false);
+    const [isTransitioning, setIsTransitioning] = useState(false);
     const timerRef = useRef(null);
 
     // Preload ALL images immediately
@@ -66,8 +67,7 @@ const Hero = () => {
     const startTimer = () => {
         if (timerRef.current) clearInterval(timerRef.current);
         timerRef.current = setInterval(() => {
-            setDirection(1);
-            setCurrentSlide((prev) => (prev + 1) % slides.length);
+            goNext();
         }, 6000);
     };
 
@@ -77,50 +77,55 @@ const Hero = () => {
     }, []);
 
     const goTo = (index) => {
-        if (index === currentSlide) return;
+        if (index === currentSlide || isTransitioning) return;
+        setIsTransitioning(true);
         setDirection(index > currentSlide ? 1 : -1);
         setCurrentSlide(index);
         startTimer();
+        setTimeout(() => setIsTransitioning(false), 1200);
     };
 
     const goPrev = () => {
+        if (isTransitioning) return;
+        setIsTransitioning(true);
         const index = (currentSlide - 1 + slides.length) % slides.length;
         setDirection(-1);
         setCurrentSlide(index);
         startTimer();
+        setTimeout(() => setIsTransitioning(false), 1200);
     };
 
     const goNext = () => {
+        if (isTransitioning) return;
+        setIsTransitioning(true);
         const index = (currentSlide + 1) % slides.length;
         setDirection(1);
         setCurrentSlide(index);
         startTimer();
+        setTimeout(() => setIsTransitioning(false), 1200);
     };
 
     const variants = {
         enter: (dir) => ({
             x: dir > 0 ? '100%' : '-100%',
             opacity: 0,
-            scale: 1.1,
         }),
         center: {
             zIndex: 1,
             x: 0,
             opacity: 1,
-            scale: 1,
         },
         exit: (dir) => ({
             zIndex: 0,
             x: dir < 0 ? '100%' : '-100%',
             opacity: 0,
-            scale: 0.9,
         }),
     };
 
     const textVariants = {
-        initial: { opacity: 0, y: 20 },
-        animate: { opacity: 1, y: 0 },
-        exit: { opacity: 0, y: -20 }
+        initial: { opacity: 0 },
+        animate: { opacity: 1 },
+        exit: { opacity: 0 }
     };
 
     return (
@@ -130,15 +135,16 @@ const Hero = () => {
                 
                 {/* Cinematic Overlays */}
                 <div className="absolute inset-0 z-20 pointer-events-none">
-                    <div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-black/70 via-black/30 to-transparent" />
-                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(0,0,0,0.5)_100%)]" />
-                    <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/60 to-transparent" />
-                    <div className="absolute inset-0 opacity-[0.04] mix-blend-overlay pointer-events-none ethnic-pattern" />
+                    <div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
+                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(0,0,0,0.4)_100%)]" />
+                    <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                    {/* Pattern with lower opacity and no blend mode for performance */}
+                    <div className="absolute inset-0 opacity-[0.02] pointer-events-none ethnic-pattern" />
                 </div>
 
                 {/* Carousel Body */}
                 <div className="absolute inset-0 z-0">
-                    <AnimatePresence initial={false} custom={direction} mode="sync">
+                    <AnimatePresence initial={false} custom={direction}>
                         <motion.div
                             key={currentSlide}
                             custom={direction}
@@ -147,32 +153,29 @@ const Hero = () => {
                             animate="center"
                             exit="exit"
                             transition={{
-                                x: { duration: 1.2, ease: [0.19, 1, 0.22, 1] },
-                                opacity: { duration: 0.8 },
-                                scale: { duration: 1.5, ease: [0.19, 1, 0.22, 1] }
+                                x: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
+                                opacity: { duration: 0.3 }
                             }}
                             drag="x"
                             dragConstraints={{ left: 0, right: 0 }}
-                            dragElastic={0.2}
+                            dragElastic={0.05}
                             onDragEnd={(_e, { offset, velocity }) => {
                                 if (offset.x < -100 || velocity.x < -500) goNext();
                                 else if (offset.x > 100 || velocity.x > 500) goPrev();
                             }}
-                            className="absolute inset-0 w-full h-full will-change-transform cursor-grab active:cursor-grabbing"
+                            className="absolute inset-0 w-full h-full will-change-[transform,opacity] cursor-grab active:cursor-grabbing transform-gpu overflow-hidden"
                         >
-                            {/* Ken Burns subtle zoom */}
-                            <motion.div
-                                animate={{ scale: [1, 1.1] }}
-                                transition={{ duration: 10, repeat: Infinity, repeatType: "reverse", ease: "linear" }}
-                                className="w-full h-full"
-                            >
+                            {/* Static image container for maximum performance with large files */}
+                            <div className="w-full h-full transform-gpu overflow-hidden">
                                 <img
                                     src={slides[currentSlide].image}
-                                    className="w-full h-full object-cover"
+                                    className="w-full h-full object-cover transform-gpu"
                                     alt={slides[currentSlide].title}
                                     loading="eager"
+                                    decoding="async"
+                                    draggable="false"
                                 />
-                            </motion.div>
+                            </div>
 
                             {/* Text Content Overlay */}
                             <div className="absolute inset-0 z-30 flex flex-col items-center justify-center text-center p-6 mt-10">
@@ -182,7 +185,7 @@ const Hero = () => {
                                     initial="initial"
                                     animate="animate"
                                     exit="exit"
-                                    transition={{ duration: 0.6, delay: 0.3 }}
+                                    transition={{ duration: 0.4 }}
                                     className="text-secondary text-xs md:text-sm uppercase tracking-[0.4em] font-bold mb-4 drop-shadow-lg"
                                 >
                                     {slides[currentSlide].subtitle}
@@ -194,19 +197,19 @@ const Hero = () => {
                                     initial="initial"
                                     animate="animate"
                                     exit="exit"
-                                    transition={{ duration: 0.8, delay: 0.4 }}
+                                    transition={{ duration: 0.4 }}
                                     className="text-white font-serif text-5xl md:text-7xl lg:text-9xl mb-6 tracking-tight leading-tight"
                                 >
                                     {slides[currentSlide].title}
                                 </motion.h1>
-
+                                
                                 <motion.p
                                     key={`desc-${currentSlide}`}
                                     variants={textVariants}
                                     initial="initial"
                                     animate="animate"
                                     exit="exit"
-                                    transition={{ duration: 0.6, delay: 0.5 }}
+                                    transition={{ duration: 0.4 }}
                                     className="text-white/70 max-w-2xl text-sm md:text-lg font-light leading-relaxed px-4 mb-10 italic"
                                 >
                                     {slides[currentSlide].description}
