@@ -74,7 +74,7 @@ const BrandStory = () => {
                                 </span>
                             </div>
                             
-                            <h2 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif mb-10 lg:mb-14 leading-[0.9] lg:leading-[0.85] tracking-tight">
+                            <h2 className="text-4xl md:text-6xl lg:text-7xl text-primary font-serif mb-10 lg:mb-14 leading-[0.9] lg:leading-[0.85] tracking-tight">
                                 <span className="block overflow-hidden pb-2 lg:pb-4">
                                     <motion.span 
                                         initial={{ y: "100%" }}
@@ -99,7 +99,7 @@ const BrandStory = () => {
                                 </span>
                             </h2>
                             
-                            <div className="space-y-12 text-primary/60 font-light leading-[1.9] text-xl font-sans mb-20">
+                            <div className="space-y-12 text-primary/60 font-light leading-[1.9] text-lg font-sans mb-20">
                                 <p>
                                     At Shardas’ Stuti, sarees aren’t just garments-they’re memories, milestones, and masterpieces. For <span className="text-primary font-medium">35 years</span>, we’ve been on a journey that began with a single thread of passion and grew into a tapestry of tradition, craftsmanship, and community.
                                 </p>
@@ -112,7 +112,7 @@ const BrandStory = () => {
                                 
                                 <div className="luxury-glass p-14 relative overflow-hidden group rounded-sm mt-16 border-l-4 border-orange-accent">
                                     <Quote className="absolute top-8 right-8 text-orange-accent/5 group-hover:text-orange-accent/10 transition-colors" size={64} strokeWidth={1} />
-                                    <p className="font-serif italic text-2xl md:text-3xl text-primary mb-10 relative z-10 leading-relaxed pr-10">
+                                    <p className="font-serif italic text-xl md:text-2xl text-primary mb-10 relative z-10 leading-relaxed pr-10">
                                         “I still remember the first saree I sold-a rich maroon silk with a gold border. The customer wore it to her daughter’s wedding, and came back years later to tell me how many compliments she received. That moment stayed with me. It reminded me that sarees aren’t just fabric-they’re part of someone’s story."
                                     </p>
                                     <div className="flex flex-col relative z-10">
@@ -147,7 +147,7 @@ const BrandStory = () => {
                     <div className="flex flex-col md:flex-row items-end justify-between mb-24 gap-10">
                         <div className="max-w-2xl">
                             <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold mb-6 block">Press & Media</span>
-                            <h3 className="text-5xl md:text-7xl text-primary font-serif">Articles that Speak <br /><span className="italic gold-gradient font-display">About Me</span></h3>
+                            <h3 className="text-4xl md:text-6xl text-primary font-serif">Articles that Speak <br /><span className="italic gold-gradient font-display">About Me</span></h3>
                         </div>
                         <p className="text-primary/40 text-[10px] uppercase tracking-[0.3em] font-bold pb-4">Featured Publications</p>
                     </div>

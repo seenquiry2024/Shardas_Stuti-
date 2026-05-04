@@ -23,9 +23,8 @@ const Navbar = () => {
     }, []);
 
     const navLinks = [
-        { name: 'Heritage', href: '#story' },
+        { name: 'Our Story', href: '#story' },
         { name: 'Offerings', href: '#collections' },
-        { name: 'Artisans', href: '#artisans' },
         { name: 'Contact', href: '#contact' },
     ];
 
@@ -60,15 +59,14 @@ const Navbar = () => {
                             <motion.div 
                                 initial={{ opacity: 0, y: -10 }}
                                 animate={{ opacity: 1, y: 0 }}
-                                className="overflow-hidden"
-                                style={{ height: '38px' }}
+                                className="overflow-hidden flex items-center justify-center"
+                                style={{ height: '50px', width: '150px' }}
                             >
-                                {/* Precise crop for smaller size */}
                                 <img 
                                     src={BRAND_LOGO} 
                                     alt="Shardas Stuti" 
-                                    className="w-auto transition-all duration-700 group-hover:scale-105"
-                                    style={{ height: '304px', marginTop: '-133px' }}
+                                    className="w-full h-auto transition-all duration-700 group-hover:scale-[1.8]"
+                                    style={{ transform: 'scale(1.5)', marginTop: '0px' }}
                                 />
                             </motion.div>
                         </a>

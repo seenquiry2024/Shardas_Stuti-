@@ -106,7 +106,7 @@ const Collections = () => {
                         <span className="text-orange-accent uppercase tracking-[0.8em] text-[8px] lg:text-[10px] font-bold mb-6 lg:mb-10 block">
                             🎨 WHAT WE OFFER
                         </span>
-                        <h2 className="text-5xl md:text-7xl lg:text-9xl text-primary font-serif leading-[0.9] mb-8 lg:mb-12">
+                        <h2 className="text-4xl md:text-6xl lg:text-7xl text-primary font-serif leading-[0.9] mb-8 lg:mb-12">
                             <span className="block overflow-hidden pb-2 lg:pb-4">
                                 <motion.span 
                                     initial={{ y: "100%" }}
@@ -130,7 +130,7 @@ const Collections = () => {
                                 </motion.span>
                             </span>
                         </h2>
-                        <p className="text-primary/50 font-light text-lg lg:text-2xl leading-relaxed border-l-4 border-secondary pl-8 lg:pl-12 max-w-3xl">
+                        <p className="text-primary/50 font-light text-base lg:text-xl leading-relaxed border-l-4 border-secondary pl-8 lg:pl-12 max-w-3xl">
                             Step into a world woven with heritage. At Shardas’ Stuti, we curate sarees that honour the rich tapestry of Indian culture-from regal silks to earthy cottons.
                         </p>
                     </motion.div>
@@ -214,13 +214,13 @@ const Collections = () => {
                                         </span>
                                     </div>
                                     
-                                    <h3 className={`text-white font-serif leading-[0.8] tracking-tighter mb-8 ${isHero ? 'text-7xl lg:text-[10rem]' : 'text-4xl lg:text-5xl'}`}>
+                                    <h3 className={`text-white font-serif leading-[0.8] tracking-tighter mb-8 ${isHero ? 'text-5xl lg:text-[7rem]' : 'text-3xl lg:text-4xl'}`}>
                                         {title}
                                     </h3>
 
                                     {/* Animated Reveal Section */}
                                     <div className={`${isHero ? 'max-h-[300px] opacity-100' : 'max-h-0 group-hover:max-h-[200px] opacity-0 group-hover:opacity-100'} overflow-hidden transition-all duration-1000 ease-[0.16, 1, 0.3, 1]`}>
-                                        <p className={`text-white/70 font-light leading-relaxed mb-10 ${['Casual Wear', 'Gifting'].includes(title) ? '' : 'border-l-2 border-secondary/40 pl-6'} ${isHero ? 'text-xl lg:text-2xl max-w-2xl' : 'text-lg'}`}>
+                                        <p className={`text-white/70 font-light leading-relaxed mb-10 ${['Casual Wear', 'Gifting'].includes(title) ? '' : 'border-l-2 border-secondary/40 pl-6'} ${isHero ? 'text-lg lg:text-xl max-w-2xl' : 'text-base'}`}>
                                             {item.desc}
                                         </p>
                                         

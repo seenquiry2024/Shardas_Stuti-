@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Heart, ExternalLink, Eye } from 'lucide-react';
-import { PLACEHOLDER_IMAGE, PLACEHOLDER_TEXTURE } from '../constants/images';
+import { Link } from 'react-router-dom';
+import { PLACEHOLDER_IMAGE } from '../constants/images';
 
 const sarees = Array.from({ length: 25 }, (_, i) => ({
     id: i + 1,
@@ -11,148 +11,100 @@ const sarees = Array.from({ length: 25 }, (_, i) => ({
     image: PLACEHOLDER_IMAGE
 }));
 
-const SareeCollectionGrid = () => {
+const SareeCollectionGrid = ({ limit = 25 }) => {
+    const displayedSarees = sarees.slice(0, limit);
+    const isMainPage = limit < 25;
+
     return (
-        <section id="full-collection" className="py-20 lg:py-32 bg-white relative overflow-hidden">
-            {/* Background Saree Texture - Subtle */}
-            <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none grayscale contrast-125">
-                <img 
-                    src={PLACEHOLDER_TEXTURE} 
-                    className="w-full h-full object-cover"
-                    alt="Saree Texture Background"
-                />
+        <section id="full-collection" className="py-20 lg:py-32 bg-ivory/20 relative overflow-hidden">
+            {/* Artistic Watermark */}
+            <div className="absolute top-20 left-1/2 -translate-x-1/2 text-[15vw] font-serif text-primary/[0.03] select-none pointer-events-none z-0 whitespace-nowrap">
+                MASTERPIECE
             </div>
 
-            {/* Background decorative elements */}
-            <div className="absolute top-0 left-0 w-full h-20 bg-gradient-to-b from-ivory to-transparent z-1" />
-            <div className="absolute -left-20 top-1/4 text-[10rem] lg:text-[20rem] font-serif text-primary/[0.02] -rotate-90 select-none pointer-events-none z-1">
-                ATELIER
-            </div>
-
-            <div className="max-width px-6 md:px-12">
-                <div className="mb-16 lg:mb-24 flex flex-col lg:flex-row items-center lg:items-end justify-between gap-10 lg:gap-12 text-center lg:text-left">
-                    <div className="max-w-2xl">
+            <div className="max-width px-6 md:px-12 relative z-10">
+                {isMainPage && (
+                    <div className="mb-24 flex flex-col items-center text-center gap-8">
                         <motion.div
-                            initial={{ opacity: 0, x: -20 }}
-                            whileInView={{ opacity: 1, x: 0 }}
+                            initial={{ opacity: 0, y: 10 }}
+                            whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="flex items-center justify-center lg:justify-start gap-4 mb-6"
+                            className="flex items-center gap-4"
                         >
-                            <span className="text-secondary uppercase tracking-[0.5em] text-[8px] lg:text-[10px] font-bold">
-                                The Signature Catalog
+                            <div className="w-12 h-[1px] bg-secondary/30" />
+                            <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold">
+                                The Signature Archive
                             </span>
-                            <div className="w-8 lg:w-12 h-[1px] bg-secondary/30" />
+                            <div className="w-12 h-[1px] bg-secondary/30" />
                         </motion.div>
                         <motion.h2
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: 0.1 }}
-                            className="text-4xl md:text-6xl lg:text-8xl text-primary font-serif leading-[1.1] lg:leading-[0.9]"
+                            className="text-5xl md:text-7xl text-primary font-serif leading-tight max-w-4xl"
                         >
-                            Curated <span className="font-display italic text-secondary">Masterpieces</span>
+                            Curated <span className="font-display italic text-secondary border-b-2 border-secondary/20">Masterpieces</span>
                         </motion.h2>
-                    </div>
-
-                    {/* Placeholder Filter Bar */}
-                    <motion.div 
-                        initial={{ opacity: 0 }}
-                        whileInView={{ opacity: 1 }}
-                        viewport={{ once: true }}
-                        className="flex flex-wrap justify-center lg:justify-start gap-6 lg:gap-8 border-b border-primary/5 pb-4 w-full md:w-auto"
-                    >
-                        {["All Weaves", "Pure Silk", "Heritage Cotton", "Artisan Blends"].map((filter, i) => (
-                            <button key={filter} className={`text-[9px] uppercase tracking-[0.3em] font-bold ${i === 0 ? 'text-primary' : 'text-primary/30 hover:text-primary transition-colors'}`}>
-                                {filter}
-                            </button>
-                        ))}
-                    </motion.div>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-20">
-                    {sarees.map((saree, index) => {
-                        // Create a more balanced editorial pattern
-                        const isLarge = index % 7 === 0;
-                        const isVertical = index % 4 === 0 && !isLarge;
                         
-                        return (
-                            <motion.div
-                                key={saree.id}
-                                initial={{ opacity: 0, y: 50 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true, margin: "-100px" }}
-                                transition={{ 
-                                    duration: 1.2, 
-                                    ease: [0.16, 1, 0.3, 1] 
-                                }}
-                                className={`relative group overflow-hidden rounded-sm cursor-pointer shadow-[0_30px_60px_-15px_rgba(74,4,4,0.1)] hover:shadow-[0_50px_100px_-20px_rgba(74,4,4,0.2)] transition-all duration-1000 ${isLarge ? 'md:col-span-2 aspect-[16/10]' : isVertical ? 'aspect-[3/5]' : 'aspect-[3/4]'}`}
-                            >
-                                {/* High-End Image Reveal */}
-                                <div className="absolute inset-0 scale-105 group-hover:scale-100 transition-transform duration-[2.5s] ease-out">
-                                    <img 
-                                        src={saree.image} 
-                                        alt={saree.name} 
-                                        className="w-full h-full object-cover grayscale group-hover:grayscale-0 brightness-[0.85] group-hover:brightness-100 transition-all duration-1000" 
-                                    />
-                                </div>
-                                
-                                {/* Refined Overlays */}
-                                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-40 group-hover:opacity-60 transition-opacity duration-1000" />
-                                
-                                {/* Serial Tag */}
-                                <div className="absolute top-8 left-8 z-20">
-                                    <div className="luxury-glass px-4 py-2 rounded-full border border-white/10">
-                                        <span className="text-white text-[9px] font-bold tracking-widest">
-                                            {String(saree.id).padStart(2, '0')}
-                                        </span>
-                                    </div>
-                                </div>
+                        <div className="flex gap-10 border-b border-primary/5 pb-4 mt-4">
+                            {["All", "Silks", "Cottons", "Heritage"].map((f, i) => (
+                                <button key={f} className={`text-[9px] uppercase tracking-[0.3em] font-bold ${i === 0 ? 'text-primary' : 'text-primary/30'}`}>{f}</button>
+                            ))}
+                        </div>
+                    </div>
+                )}
 
-                                {/* Content Layer - Editorial Style */}
-                                <div className="absolute inset-0 p-10 lg:p-12 flex flex-col justify-end z-20">
-                                    <div className="translate-y-4 group-hover:translate-y-0 transition-transform duration-700">
-                                        <span className="text-secondary text-[10px] lg:text-[12px] uppercase tracking-[0.5em] font-bold mb-4 block">
-                                            {saree.category}
-                                        </span>
-                                        
-                                        <h3 className={`text-white font-serif leading-tight mb-8 ${isLarge ? 'text-5xl lg:text-7xl' : 'text-3xl lg:text-4xl'}`}>
-                                            {saree.name}
-                                        </h3>
-                                    </div>
-                                    
-                                    <div className="flex items-center justify-between opacity-0 group-hover:opacity-100 transition-all duration-700 translate-y-4 group-hover:translate-y-0 pt-8 border-t border-white/10">
-                                        <div className="flex items-center gap-4">
-                                            <span className="text-white uppercase tracking-[0.4em] text-[9px] font-bold">Curate Piece</span>
-                                            <div className="w-1.5 h-1.5 rounded-full bg-secondary shadow-[0_0_10px_rgba(184,134,11,0.5)]" />
+                {/* Gallery Grid / Masonry */}
+                <div className={`${isMainPage ? 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12' : 'columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-8 space-y-8'} max-w-7xl mx-auto`}>
+                    {displayedSarees.map((saree, index) => (
+                        <motion.div
+                            key={saree.id}
+                            initial={{ opacity: 0, y: 40 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true, margin: "-50px" }}
+                            transition={{ duration: 0.8, delay: (index % 4) * 0.1 }}
+                            className={`${!isMainPage ? 'break-inside-avoid' : ''} group relative overflow-hidden rounded-sm cursor-pointer shadow-sm hover:shadow-2xl transition-all duration-700 w-full`}
+                        >
+                            {/* Gallery Image */}
+                            <div className={`relative w-full overflow-hidden bg-white ${isMainPage ? 'aspect-[3/4]' : 'h-auto'}`}>
+                                <img 
+                                    src={saree.image} 
+                                    alt={saree.name} 
+                                    className="w-full h-full object-cover grayscale-[0.3] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105" 
+                                />
+                                
+                                {/* Overlay: Hidden by default, elegant reveal */}
+                                <div className="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-700 backdrop-blur-[2px] flex flex-col justify-end p-8">
+                                    <div className="translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                                        <span className="text-secondary text-[10px] uppercase tracking-[0.4em] font-bold mb-2 block">{saree.category}</span>
+                                        <h3 className="text-white font-serif text-xl mb-4">{saree.name}</h3>
+                                        <div className="flex items-center justify-between pt-4 border-t border-white/20">
+                                            <span className="text-white/60 text-[9px] uppercase tracking-widest font-bold">Details</span>
+                                            <span className="text-secondary font-serif italic">{saree.price}</span>
                                         </div>
-                                        <span className="text-white/60 font-serif italic text-2xl">{saree.price}</span>
                                     </div>
                                 </div>
-
-                                {/* Subtle Shine Reveal */}
-                                <div className="absolute inset-0 bg-gradient-to-tr from-secondary/0 via-secondary/[0.05] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000 pointer-events-none" />
-                            </motion.div>
-                        );
-                    })}
+                            </div>
+                            
+                            {/* Subtle Frame Shadow on Hover */}
+                            <div className="absolute inset-0 border border-white/0 group-hover:border-white/10 transition-colors pointer-events-none" />
+                        </motion.div>
+                    ))}
                 </div>
 
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    className="mt-40 text-center"
-                >
-                    <div className="inline-flex flex-col items-center gap-6">
-                        <p className="text-primary/40 text-[10px] uppercase tracking-[0.4em] font-bold">Discover More of Our Heritage</p>
-                        <button className="group relative px-16 py-6 overflow-hidden">
-                            <div className="absolute inset-0 bg-primary translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-out" />
-                            <span className="relative text-primary group-hover:text-white uppercase tracking-[0.5em] text-[10px] font-bold transition-colors duration-500">
-                                View Entire Archive
+                {isMainPage && (
+                    <div className="mt-32 text-center">
+                        <Link 
+                            to="/archive"
+                            className="group relative inline-block px-20 py-6 border border-primary/10 overflow-hidden"
+                        >
+                            <div className="absolute inset-0 bg-primary translate-y-full group-hover:translate-y-0 transition-transform duration-700" />
+                            <span className="relative text-primary group-hover:text-white uppercase tracking-[0.6em] text-[10px] font-bold transition-colors">
+                                View All
                             </span>
-                            <div className="absolute inset-0 border border-primary/20" />
-                        </button>
+                        </Link>
                     </div>
-                </motion.div>
+                )}
             </div>
         </section>
     );

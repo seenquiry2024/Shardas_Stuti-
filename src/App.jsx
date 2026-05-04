@@ -1,9 +1,9 @@
 import React, { useEffect } from 'react'
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom'
 import Lenis from 'lenis'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Collections from './components/Collections'
-import Bestsellers from './components/Bestsellers'
 import SareeCollectionGrid from './components/SareeCollectionGrid'
 import WhyChooseUs from './components/WhyChooseUs'
 import BrandStory from './components/BrandStory'
@@ -14,8 +14,34 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 import PageLoader from './components/PageLoader'
 import CustomCursor from './components/CustomCursor'
+import Archive from './pages/Archive'
 import 'lenis/dist/lenis.css'
 import './App.css'
+
+// ScrollToTop component to reset scroll on route change
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+};
+
+const HomePage = () => (
+  <>
+    <Hero />
+    <BrandStory />
+    <Collections />
+    <section className="relative z-10">
+      <WhyChooseUs />
+    </section>
+    <SareeCollectionGrid limit={6} />
+    <Testimonials />
+    <InstagramGallery />
+    <FAQ />
+    <Contact />
+  </>
+);
 
 function App() {
   useEffect(() => {
@@ -44,35 +70,21 @@ function App() {
   }, [])
 
   return (
-    <main className="bg-ivory selection:bg-secondary/30 selection:text-primary relative grainy-overlay">
-      <PageLoader />
-      <CustomCursor />
-      <Navbar />
-      
-      <Hero />
-      
-      <BrandStory />
-      
-      <Collections />
-      
-      <section className="relative z-10">
-        <WhyChooseUs />
-      </section>
-      
-      <Bestsellers />
-      
-      <SareeCollectionGrid />
-      
-      <Testimonials />
-      
-      <InstagramGallery />
-      
-      <FAQ />
-      
-      <Contact />
-      
-      <Footer />
-    </main>
+    <Router>
+      <ScrollToTop />
+      <main className="bg-ivory selection:bg-secondary/30 selection:text-primary relative grainy-overlay">
+        <PageLoader />
+        <CustomCursor />
+        <Navbar />
+        
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/archive" element={<Archive />} />
+        </Routes>
+        
+        <Footer />
+      </main>
+    </Router>
   )
 }
 
