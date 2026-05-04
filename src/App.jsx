@@ -51,13 +51,13 @@ function App() {
       
       <Hero />
       
+      <BrandStory />
+      
       <Collections />
       
       <section className="relative z-10">
         <WhyChooseUs />
       </section>
-
-      <BrandStory />
       
       <Bestsellers />
       

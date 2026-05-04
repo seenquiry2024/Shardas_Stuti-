@@ -126,7 +126,8 @@ const Collections = () => {
                                     transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
                                     className="gold-gradient font-display italic block"
                                 >
-                                                               </motion.span>
+                                    For Every Chapter
+                                </motion.span>
                             </span>
                         </h2>
                         <p className="text-primary/50 font-light text-lg lg:text-2xl leading-relaxed border-l-4 border-secondary pl-8 lg:pl-12 max-w-3xl">
@@ -135,215 +136,118 @@ const Collections = () => {
                     </motion.div>
                 </div>
 
-                {/* Primary Showcase - Large Cards */}
-                <div className="space-y-40 lg:space-y-64 mb-64">
-                    {offeringCategories.map((item, index) => (
-                        <motion.div
-                            key={item.title}
-                            initial={{ opacity: 0, y: 60 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: "-100px" }}
-                            transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-                            className={`flex flex-col ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-20 lg:gap-40`}
-                        >
-                            <div className="flex-1 w-full group cursor-pointer relative">
-                                <div className="relative overflow-hidden rounded-sm shadow-2xl aspect-[4/3] lg:aspect-[16/10] bg-ivory-dark">
-                                    <motion.div 
-                                        whileHover={{ scale: 1.05 }}
-                                        transition={{ duration: 2, ease: "easeOut" }}
-                                        className="w-full h-full"
-                                    >
-                                        <img 
-                                            src={item.image} 
-                                            alt={item.title} 
-                                            className="w-full h-full object-cover grayscale brightness-90 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-1000"
-                                        />
-                                    </motion.div>
-                                    
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
-                                    
-                                    <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-700">
-                                        <div className="px-14 py-6 luxury-glass rounded-full border border-white/30 backdrop-blur-md translate-y-10 group-hover:translate-y-0 transition-transform duration-700">
-                                            <span className="text-white uppercase tracking-[0.5em] text-[10px] font-bold">Explore Masterpiece</span>
-                                        </div>
-                                    </div>
+                {/* Immersive Visual Archive Grid */}
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8 auto-rows-[350px] lg:auto-rows-[450px] grid-flow-dense">
+                    
+                    {/* Integrated Collection Wall with Universal Image Support */}
+                    {[...offeringCategories, ...specializedTypes, ...occasionCategories].map((item, index) => {
+                        const title = item.title || item.name;
+                        const isHero = ['Swarnam', 'Bridal Collection', 'Lalitha'].includes(title);
+                        
+                        // Dynamic Grid Spanning
+                        let gridClasses = "col-span-1 row-span-1";
+                        if (isHero) gridClasses = "md:col-span-2 md:row-span-2";
+                        else if (index % 7 === 0) gridClasses = "md:col-span-2 row-span-1";
 
-                                    <div className="absolute top-10 left-10 luxury-glass px-10 py-5 border border-white/10 backdrop-blur-md">
-                                        <span className="text-primary text-[10px] uppercase tracking-[0.4em] font-bold">{item.price}</span>
-                                    </div>
-                                </div>
-                                {/* Decorative Floating Element */}
-                                <div className="absolute -bottom-10 -right-10 w-40 h-40 border border-secondary/10 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-1000 rotate-12">
-                                    <Sparkles size={40} className="text-secondary/20" />
-                                </div>
-                            </div>
-                            
-                            <div className="flex-1 text-center lg:text-left">
-                                <motion.div 
-                                    whileHover={{ scale: 1.1, rotate: 5 }}
-                                    className="inline-block p-8 bg-secondary/5 rounded-full mb-12 text-secondary border border-secondary/10 shadow-2xl"
-                                >
-                                    <item.icon size={40} strokeWidth={1} />
-                                </motion.div>
-                                
-                                <div className="overflow-hidden mb-8">
-                                    <motion.h3 
-                                        initial={{ y: "100%" }}
-                                        whileInView={{ y: 0 }}
-                                        viewport={{ once: true }}
-                                        transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-                                        className="text-7xl md:text-9xl text-primary font-serif leading-none tracking-tighter"
-                                    >
-                                        {item.title}
-                                    </motion.h3>
-                                </div>
-
-                                <motion.p 
-                                    initial={{ opacity: 0 }}
-                                    whileInView={{ opacity: 1 }}
-                                    viewport={{ once: true }}
-                                    transition={{ delay: 0.4 }}
-                                    className="text-secondary text-[14px] uppercase tracking-[0.7em] font-bold mb-12 block"
-                                >
-                                    {item.tagline}
-                                </motion.p>
-                                
-                                <motion.p 
-                                    initial={{ opacity: 0, y: 30 }}
-                                    whileInView={{ opacity: 1, y: 0 }}
-                                    viewport={{ once: true }}
-                                    transition={{ delay: 0.5 }}
-                                    className="text-primary/60 font-light text-2xl lg:text-3xl leading-relaxed mb-16 max-w-xl mx-auto lg:mx-0"
-                                >
-                                    {item.desc}
-                                </motion.p>
-
-                                <motion.button 
-                                    whileHover={{ x: 15 }}
-                                    className="flex items-center gap-8 group/btn mx-auto lg:mx-0"
-                                >
-                                    <div className="w-20 h-[1px] bg-secondary group-hover/btn:w-32 transition-all duration-1000" />
-                                    <span className="text-secondary text-[11px] uppercase tracking-[0.6em] font-bold">Catalogue Archive</span>
-                                    <ArrowRight size={20} className="text-secondary group-hover/btn:translate-x-3 transition-transform duration-700" />
-                                </motion.button>
-                            </div>
-                        </motion.div>
-                    ))}
-                </div>
-
-                {/* Artisan Gallery - The Signature Edit */}
-                <div className="mb-64 py-40 border-y border-secondary/10 relative overflow-hidden bg-ivory/30">
-                    <div className="flex flex-col items-center text-center mb-40 relative z-10">
-                        <motion.div
-                            initial={{ opacity: 0, scale: 0.9 }}
-                            whileInView={{ opacity: 1, scale: 1 }}
-                            viewport={{ once: true }}
-                            className="w-24 h-24 bg-secondary/5 rounded-full flex items-center justify-center mb-12 border border-secondary/10 shadow-inner"
-                        >
-                            <Sparkles size={40} className="text-secondary" strokeWidth={1} />
-                        </motion.div>
-                        <h3 className="text-7xl md:text-9xl text-primary font-serif mb-10 tracking-tight">Artisan <span className="gold-gradient italic">Signature Edits</span></h3>
-                        <p className="text-secondary uppercase tracking-[0.6em] text-[12px] font-bold max-w-3xl leading-relaxed">
-                            A curated selection of our most precise weaves, where ancient spirit meets contemporary grace.
-                        </p>
-                    </div>
-
-                    <div className="flex flex-wrap justify-center gap-12 relative z-10">
-                        {specializedTypes.map((type, index) => (
+                        return (
                             <motion.div
-                                key={type.name}
-                                initial={{ opacity: 0, y: 40 }}
+                                key={title}
+                                initial={{ opacity: 0, y: 50 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ delay: index * 0.1, duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-                                className="bg-white p-16 group relative transition-all duration-1000 hover:-translate-y-6 shadow-[0_40px_80px_-20px_rgba(74,4,4,0.05)] hover:shadow-[0_60px_120px_-30px_rgba(74,4,4,0.15)] overflow-hidden w-full md:w-[calc(50%-24px)] lg:w-[calc(33.333%-32px)] xl:w-[calc(25%-36px)] rounded-sm"
+                                transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: (index % 4) * 0.1 }}
+                                className={`${gridClasses} group relative overflow-hidden rounded-[2.5rem] cursor-pointer shadow-xl bg-primary`}
                             >
-                                <div className="absolute inset-0 border border-secondary/0 group-hover:border-secondary/20 transition-all duration-1000 pointer-events-none" />
-                                
-                                <div className="absolute -top-12 -right-12 text-[18rem] font-serif text-primary/[0.02] group-hover:text-secondary/[0.05] transition-colors duration-1000 select-none pointer-events-none">
-                                    {type.name.charAt(0)}
+                                {/* Immersive Background Layer */}
+                                <div className="absolute inset-0 z-0">
+                                    <img 
+                                        src={item.image || `https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=1200&h=1600`} 
+                                        alt={title} 
+                                        className={`w-full h-full object-cover transition-all duration-[3s] ease-out ${isHero ? 'grayscale-[0.5] group-hover:grayscale-0 group-hover:scale-105' : 'grayscale brightness-[0.7] group-hover:grayscale-0 group-hover:brightness-100 group-hover:scale-110'}`}
+                                    />
+                                    
+                                    {/* Premium Overlays for Hero items */}
+                                    {isHero ? (
+                                        <>
+                                            <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent z-10 opacity-90" />
+                                            <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/gold-dust.png')] opacity-[0.05] group-hover:opacity-[0.1] transition-opacity duration-1000 z-10" />
+                                        </>
+                                    ) : (
+                                        <>
+                                            <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/90 opacity-80 group-hover:opacity-60 transition-opacity duration-1000" />
+                                            <div className="absolute inset-0 bg-primary/20 mix-blend-overlay" />
+                                        </>
+                                    )}
                                 </div>
 
-                                <div className="relative z-10 flex flex-col items-center">
-                                    <div className="flex flex-col items-center gap-6 mb-12">
-                                        <div className="w-12 h-[1px] bg-secondary/20 group-hover:w-20 group-hover:bg-secondary transition-all duration-1000" />
-                                        <span className="text-secondary text-[10px] uppercase tracking-[0.6em] font-bold">Heritage Weave</span>
+                                {/* Animated Gold Border (Only on Hero) */}
+                                {isHero && (
+                                    <div className="absolute inset-6 border border-secondary/20 rounded-[2rem] z-20 pointer-events-none group-hover:border-secondary/60 transition-all duration-1000">
+                                        <div className="absolute -inset-[2px] border border-secondary/40 rounded-[2.1rem] opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
                                     </div>
-                                    
-                                    <h4 className="text-4xl md:text-5xl font-serif text-primary mb-8 leading-tight group-hover:text-secondary transition-colors duration-1000 text-center">
-                                        {type.name}
-                                    </h4>
-                                    
-                                    <p className="text-secondary/80 text-[11px] uppercase tracking-[0.3em] font-bold mb-10 italic leading-relaxed text-center">
-                                        {type.tagline}
-                                    </p>
-                                    
-                                    <p className="text-primary/40 text-lg font-light leading-relaxed mb-12 group-hover:text-primary transition-colors duration-1000 text-center">
-                                        {type.desc}
-                                    </p>
+                                )}
 
-                                    <div className="pt-10 border-t border-primary/5 flex items-center justify-center gap-6 w-full">
-                                        <span className="text-[10px] uppercase tracking-[0.5em] font-bold text-primary/20 group-hover:text-secondary transition-colors">Vol. 2024</span>
-                                        <div className="w-3 h-3 rounded-full bg-secondary scale-0 group-hover:scale-100 transition-transform duration-1000 shadow-[0_0_20px_rgba(184,134,11,0.6)]" />
-                                    </div>
-                                </div>
-                            </motion.div>
-                        ))}
-                    </div>
-                </div>
+                                {/* Content Overlay */}
+                                <div className={`absolute inset-0 p-10 lg:p-14 flex flex-col z-30 ${['Casual Wear', 'Gifting'].includes(title) ? 'justify-center items-center text-center' : 'justify-end'}`}>
+                                    {/* Luxury Seal for Hero */}
+                                    {isHero && (
+                                        <div className="absolute top-12 left-12 flex flex-col items-center">
+                                            <div className="w-16 h-16 rounded-full border border-secondary/40 flex items-center justify-center backdrop-blur-xl mb-4 group-hover:scale-110 transition-transform duration-700">
+                                                <span className="text-secondary font-serif text-xl italic">S</span>
+                                            </div>
+                                            <span className="text-secondary text-[8px] uppercase tracking-[0.4em] font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-700">Certified Heirloom</span>
+                                        </div>
+                                    )}
 
-                {/* Occasion Chapters - Premium Editorial Grid */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-32">
-                    {occasionCategories.map((category, index) => (
-                        <motion.div
-                            key={category.title}
-                            initial={{ opacity: 0, y: 50 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1], delay: index * 0.15 }}
-                            className="relative group h-full"
-                        >
-                            <div className="relative h-full flex flex-col bg-gradient-to-br from-white/95 via-white/80 to-ivory/40 backdrop-blur-2xl p-16 lg:p-24 rounded-[3rem] border border-secondary/20 transition-all duration-1000 group-hover:translate-y-[-20px] group-hover:border-secondary/50 group-hover:shadow-[0_60px_120px_-30px_rgba(74,4,4,0.1)]">
-                                <div className="absolute top-10 right-10 w-16 h-16 bg-white/50 rounded-full flex items-center justify-center text-secondary border border-secondary/10 shadow-2xl group-hover:scale-110 transition-transform duration-700">
-                                    <category.icon size={24} strokeWidth={1} />
-                                </div>
+                                    {/* Top Tag */}
+                                    {!['Casual Wear', 'Gifting'].includes(title) && (
+                                        <div className={`absolute top-10 right-10 luxury-glass px-6 py-2 rounded-full border border-white/10 opacity-0 group-hover:opacity-100 transition-all duration-700 translate-y-[-10px] group-hover:translate-y-0 ${isHero ? 'bg-secondary/20 border-secondary/30' : ''}`}>
+                                            <span className={`${isHero ? 'text-secondary' : 'text-white/60'} text-[8px] uppercase tracking-[0.5em] font-bold`}>
+                                                {isHero ? 'Signature Masterpiece' : 'Collection'}
+                                            </span>
+                                        </div>
+                                    )}
 
-                                <div className="flex flex-col gap-12 relative z-10 flex-grow">
-                                    <div className="flex items-center gap-10">
-                                        <div className="w-1 h-16 bg-secondary shadow-[0_0_15px_rgba(184,134,11,0.5)]" />
-                                        <span className="text-secondary uppercase tracking-[0.8em] text-[11px] font-bold block opacity-90">
-                                            {category.tagline}
+                                    <div className={`relative overflow-hidden mb-6 ${['Casual Wear', 'Gifting'].includes(title) ? '' : ''}`}>
+                                        <span className="text-secondary text-[11px] uppercase tracking-[0.6em] font-bold block translate-y-full group-hover:translate-y-0 transition-transform duration-700">
+                                            {item.tagline || 'Exquisite Weave'}
                                         </span>
                                     </div>
                                     
-                                    <h3 className="text-6xl lg:text-8xl xl:text-9xl text-primary font-serif leading-[0.8] tracking-tighter">
-                                        {category.title}
+                                    <h3 className={`text-white font-serif leading-[0.8] tracking-tighter mb-8 ${isHero ? 'text-7xl lg:text-[10rem]' : 'text-4xl lg:text-5xl'}`}>
+                                        {title}
                                     </h3>
 
-                                    {category.subtitle && (
-                                        <span className="text-secondary text-[14px] uppercase tracking-[0.6em] font-bold -mt-6 lg:-mt-10 block opacity-60">
-                                            {category.subtitle}
-                                        </span>
-                                    )}
-                                    
-                                    <p className="text-primary/50 font-light text-2xl lg:text-3xl leading-relaxed max-w-2xl group-hover:text-primary transition-colors duration-700">
-                                        {category.desc}
-                                    </p>
+                                    {/* Animated Reveal Section */}
+                                    <div className={`${isHero ? 'max-h-[300px] opacity-100' : 'max-h-0 group-hover:max-h-[200px] opacity-0 group-hover:opacity-100'} overflow-hidden transition-all duration-1000 ease-[0.16, 1, 0.3, 1]`}>
+                                        <p className={`text-white/70 font-light leading-relaxed mb-10 ${['Casual Wear', 'Gifting'].includes(title) ? '' : 'border-l-2 border-secondary/40 pl-6'} ${isHero ? 'text-xl lg:text-2xl max-w-2xl' : 'text-lg'}`}>
+                                            {item.desc}
+                                        </p>
+                                        
+                                        <div className={`flex items-center pt-8 border-t border-white/10 ${['Casual Wear', 'Gifting'].includes(title) ? 'justify-center gap-10' : 'justify-between'}`}>
+                                            <div className="flex items-center gap-6">
+                                                <div className={`w-12 h-12 rounded-full flex items-center justify-center border transition-all duration-700 ${isHero ? 'bg-secondary border-secondary scale-110' : 'bg-secondary/10 border-secondary/20 group-hover:bg-secondary'}`}>
+                                                    {item.icon && <item.icon size={isHero ? 24 : 18} className={isHero ? 'text-primary' : 'text-secondary group-hover:text-primary'} strokeWidth={1} />}
+                                                </div>
+                                                <span className="text-white/40 text-[10px] uppercase tracking-widest font-bold italic">Heritage Archive</span>
+                                            </div>
+                                            <div className="flex items-center gap-6 group/btn cursor-pointer">
+                                                <span className="text-white text-[11px] uppercase tracking-[0.5em] font-bold">Discover Chapter</span>
+                                                <ArrowRight size={24} className="text-secondary group-hover/btn:translate-x-4 transition-transform duration-700" />
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
-                                
-                                <div className="mt-20 pt-12 border-t border-secondary/10 flex items-center justify-between">
-                                    <span className="text-[12px] uppercase tracking-[0.6em] text-secondary font-bold italic">The Signature Drape</span>
-                                    <motion.div 
-                                        whileHover={{ x: 10 }}
-                                        className="flex items-center gap-4 text-secondary cursor-pointer"
-                                    >
-                                        <span className="text-[10px] uppercase tracking-widest font-bold">Discover</span>
-                                        <ArrowRight size={16} />
-                                    </motion.div>
+
+                                {/* Hover Monogram Layer */}
+                                <div className="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden">
+                                    <span className={`font-serif font-bold italic text-white/[0.02] transition-all duration-1000 rotate-12 ${isHero ? 'text-[50rem] group-hover:text-secondary/[0.06] group-hover:rotate-0' : 'text-[30rem] group-hover:text-secondary/[0.04]'}`}>
+                                        {title.charAt(0)}
+                                    </span>
                                 </div>
-                            </div>
-                        </motion.div>
-                    ))}
+                            </motion.div>
+                        );
+                    })}
                 </div>
             </div>
         </section>
