@@ -36,8 +36,8 @@ const Navbar = () => {
                     {/* Left: Search & Menu */}
                     <div className="flex items-center gap-8 flex-1">
                         <Magnetic>
-                            <button className={`transition-colors p-2 ${overHero ? 'text-white/90 hover:text-secondary' : 'text-primary hover:text-orange-accent'}`}>
-                                <Search size={18} strokeWidth={1.2} />
+                            <button className={`transition-colors p-2 ${overHero ? 'text-white/70 hover:text-white' : 'text-primary/70 hover:text-primary'}`}>
+                                <Search size={16} strokeWidth={1} />
                             </button>
                         </Magnetic>
                         <div className="hidden md:flex gap-10">

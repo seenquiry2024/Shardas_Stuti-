@@ -34,50 +34,47 @@ const Testimonials = () => {
                         initial={{ opacity: 0, x: -30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
-                        className="lg:w-1/2 p-12 bg-white shadow-2xl relative"
+                        className="lg:w-2/3 p-16 bg-white shadow-2xl relative border border-primary/5"
                     >
-                        <Quote className="absolute top-8 right-8 text-orange-accent opacity-20" size={64} strokeWidth={1} />
-                        <span className="text-orange-accent uppercase tracking-[0.4em] text-[10px] font-bold mb-6 block">The Founder's Note</span>
-                        <p className="text-xl md:text-2xl font-serif text-primary italic leading-relaxed mb-10">
-                            "I still remember the first saree I sold-a rich maroon silk with a gold border. The customer wore it to her daughter’s wedding, and came back years later to tell me how many compliments she received. It reminded me that sarees aren’t just fabric-they’re part of someone’s story."
-                        </p>
-                        <div className="flex items-center gap-6">
-                            <div className="w-16 h-16 rounded-full overflow-hidden bg-primary/10">
+                        <Quote className="absolute top-12 right-12 text-orange-accent opacity-20" size={80} strokeWidth={1} />
+                        <span className="text-orange-accent uppercase tracking-[0.4em] text-[10px] font-bold mb-10 block">A Note from Our Founder</span>
+                        
+                        <div className="space-y-10">
+                            <p className="text-2xl md:text-3xl font-serif text-primary italic leading-relaxed">
+                                “I still remember the first saree I sold — a rich maroon silk with a gold border. The customer wore it to her daughter’s wedding and came back years later to tell me how many compliments she received. That moment stayed with me. It reminded me that sarees aren’t just fabric — they’re part of someone’s story."
+                            </p>
+                            
+                            <p className="text-lg md:text-xl font-light text-primary/60 leading-relaxed max-w-3xl">
+                                Over the years, I’ve met brides, mothers, daughters, and grandmothers who’ve shared their lives with us through the sarees they chose. That’s what keeps us going — the joy of being part of something meaningful, something timeless.
+                            </p>
+                        </div>
+
+                        <div className="flex items-center gap-10 mt-16 pt-12 border-t border-primary/5">
+                            <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-secondary/20 p-1">
                                 <img 
                                     src={PLACEHOLDER_IMAGE} 
                                     alt="Ranjini Venkataraman" 
-                                    className="w-full h-full object-cover grayscale"
+                                    className="w-full h-full object-cover rounded-full grayscale"
                                 />
                             </div>
                             <div>
-                                <h4 className="font-serif text-lg text-primary leading-none">Ranjini Venkataraman</h4>
-                                <p className="text-[10px] uppercase tracking-widest text-secondary mt-2 font-bold">Founder & Curator</p>
+                                <h4 className="font-serif text-2xl text-primary leading-none">Ranjini Venkataraman</h4>
+                                <p className="text-[11px] uppercase tracking-[0.5em] text-secondary mt-3 font-bold">Founder & Curator</p>
+                                <div className="mt-6 text-3xl font-display italic text-primary/20 select-none">
+                                    Ranjini V.
+                                </div>
                             </div>
                         </div>
                     </motion.div>
 
-                    {/* Customer Expressions */}
-                    <div className="lg:w-1/2">
-                        <span className="text-secondary uppercase tracking-[0.4em] text-[10px] font-bold mb-8 block">Kind Expressions</span>
-                        <h2 className="text-4xl text-primary font-serif mb-16 leading-tight">Shared Stories of <br /><span className="italic text-orange-accent">Timeless Grace</span></h2>
-                        
-                        <div className="space-y-12">
-                            {testimonials.map((t, i) => (
-                                <motion.div 
-                                    key={i}
-                                    initial={{ opacity: 0, y: 20 }}
-                                    whileInView={{ opacity: 1, y: 0 }}
-                                    viewport={{ once: true }}
-                                    transition={{ delay: i * 0.1 }}
-                                    className="border-b border-primary/5 pb-8"
-                                >
-                                    <p className="text-primary/70 font-light leading-relaxed mb-6 italic text-lg">"{t.text}"</p>
-                                    <div className="flex justify-between items-center">
-                                        <h5 className="font-serif text-primary text-lg">- {t.name}</h5>
-                                        <span className="text-[10px] uppercase tracking-widest text-secondary">{t.location}</span>
-                                    </div>
-                                </motion.div>
-                            ))}
+                    {/* Editorial Sidebar */}
+                    <div className="lg:w-1/3">
+                        <div className="p-12 luxury-glass border border-white/40">
+                            <h3 className="text-3xl text-primary font-serif mb-10 italic">"The language of the present"</h3>
+                            <p className="text-primary/50 font-light leading-relaxed mb-12">
+                                At Shardas Stuti, we believe that the saree is not a relic of the past — it is the language of the present. Discover the perfect drape for every moment.
+                            </p>
+                            <div className="w-16 h-[1px] bg-secondary" />
                         </div>
                     </div>
                 </div>

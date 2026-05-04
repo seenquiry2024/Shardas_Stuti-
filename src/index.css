@@ -5,23 +5,17 @@
 @tailwind utilities;
 
 :root {
-  --primary: #4A0404;
-  --secondary: #B8860B;
-  --accent-orange: #E67E22;
-  --ivory: #FDFCF8;
-  --ivory-dark: #F5F2E8;
-  --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+  --primary: #2d0a0a; /* Deep Maroon/Brown */
+  --secondary: #d4af37; /* Metallic Gold */
+  --ivory: #faf9f6; /* Premium Ivory */
+  --orange-accent: #c67c38; /* Heritage Orange */
+  --gold-gradient: linear-gradient(135deg, #bf953f 0%, #fcf6ba 45%, #b38728 70%, #fbf5b7 100%);
 }
 
 @layer base {
-  html {
-    @apply scroll-smooth antialiased;
-  }
-
   body {
-    @apply bg-ivory text-primary font-sans overflow-x-hidden selection:bg-secondary/10 selection:text-primary;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+    @apply bg-ivory text-primary font-sans antialiased overflow-x-hidden;
+    background-color: var(--ivory);
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -29,8 +23,8 @@
   }
 }
 
-/* Grainy Texture Overlay - Data URI for performance */
-.grainy-overlay::after {
+/* Luxury Grain Overlay */
+.grainy-overlay::before {
   content: "";
   position: fixed;
   top: 0;

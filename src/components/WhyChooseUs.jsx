@@ -6,22 +6,22 @@ const values = [
     { 
         icon: Gem, 
         title: "35 Years of Expertise", 
-        desc: "35 years of expertise and trust, building a legacy that celebrates the soul of Indian textiles." 
+        desc: "Over three decades of trusted relationships and expertise in the soul of Indian textiles." 
     },
     { 
         icon: Scroll, 
         title: "Direct Artisan Ties", 
-        desc: "Direct relationships with artisans and weavers across India, ensuring authenticity in every weave." 
+        desc: "Direct partnerships with artisans and weavers across South India, ensuring ethical authenticity." 
     },
     { 
         icon: Heart, 
-        title: "Personalized Service", 
-        desc: "Personalized service and styling guidance to help you find the drape that speaks to your personality." 
+        title: "Personalised Service", 
+        desc: "Expert styling guidance to help you find the drape that perfectly speaks to your story." 
     },
     { 
         icon: ShieldCheck, 
-        title: "Ethical & Quality", 
-        desc: "Ethical sourcing and uncompromising quality assurance for every masterpiece in our boutique." 
+        title: "Uncompromising Quality", 
+        desc: "Ethical sourcing and rigorous quality assurance for every masterpiece in our collection." 
     },
 ];
 

@@ -6,37 +6,37 @@ const slides = [
     { 
         id: 1, 
         image: HERO_IMAGE_1,
-        title: "Timeless Tradition",
-        subtitle: "The Art of Heritage Silk",
-        description: "Handcrafted with precision, our heritage collection brings centuries of weaving excellence to life."
+        title: "Every Woman’s Dream",
+        subtitle: "Woven to Perfection",
+        description: "Step into a world woven with heritage, artistry, and timeless grace. We celebrate the soul of India through its most iconic attire."
     },
     { 
         id: 2, 
         image: HERO_IMAGE_2,
-        title: "Ethereal Elegance",
+        title: "The Poetry of the Loom",
         subtitle: "Bridal Masterpieces",
-        description: "Intricate zari work and pure gold threads woven into stories of grace and celebration."
+        description: "From festive celebrations to everyday elegance, our sarees are curated to make you feel radiant and empowered."
     },
     { 
         id: 3, 
         image: HERO_IMAGE_3,
-        title: "Royal Drape",
-        subtitle: "The Swarnam Series",
-        description: "Exquisite patterns inspired by royal archives, curated for the modern connoisseur of luxury."
+        title: "A Living Inheritance",
+        subtitle: "The Swarnam Collection",
+        description: "Each piece tells a story of skilled artisans, ancient techniques, and generations of living legacy."
     },
     { 
         id: 4, 
         image: HERO_IMAGE_4,
-        title: "Artisanal Soul",
-        subtitle: "Weaves of the Heart",
-        description: "Every thread tells a story of the artisan's dedication to preserving our cultural legacy."
+        title: "Intentional Restraint",
+        subtitle: "Our Story",
+        description: "A thoughtful celebration of India's handloom heritage, reinterpreted for the contemporary woman."
     },
     { 
         id: 5, 
         image: HERO_IMAGE_5,
-        title: "Grandeur Redefined",
-        subtitle: "Celestial Collections",
-        description: "Experience the magic of traditional craftsmanship meets contemporary sophistication."
+        title: "Timeless Tradition",
+        subtitle: "Honouring the Craft",
+        description: "Welcome to Shardas Stuti — where every drape is a tribute to tradition, and every woman is a muse."
     },
 ];
 
@@ -177,7 +177,33 @@ const Hero = () => {
                                 />
                             </div>
 
-                            {/* Text Content Overlay Removed */}
+                            {/* Text Content Overlay */}
+                            <div className="absolute inset-0 z-30 flex items-center justify-center pointer-events-none">
+                                <div className="max-width px-6 md:px-12 lg:px-20 text-center">
+                                    <motion.div
+                                        key={`text-${currentSlide}`}
+                                        initial={{ opacity: 0, y: 30 }}
+                                        animate={{ opacity: 1, y: 0 }}
+                                        exit={{ opacity: 0, y: -30 }}
+                                        transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+                                        className="mb-10"
+                                    >
+                                        <span className="text-secondary text-[10px] md:text-xs uppercase tracking-[0.6em] font-bold mb-6 block">
+                                            {slides[currentSlide].subtitle}
+                                        </span>
+                                        <h1 className="text-5xl md:text-8xl lg:text-[10rem] text-white font-serif leading-[0.85] tracking-tighter mb-12">
+                                            {slides[currentSlide].title.split(' ').map((word, i) => (
+                                                <span key={i} className={i === 1 ? 'font-display italic gold-gradient' : ''}>
+                                                    {word}{' '}
+                                                </span>
+                                            ))}
+                                        </h1>
+                                        <p className="text-white/60 font-light text-base md:text-xl lg:text-2xl leading-relaxed max-w-3xl mx-auto italic font-serif">
+                                            {slides[currentSlide].description}
+                                        </p>
+                                    </motion.div>
+                                </div>
+                            </div>
                         </motion.div>
                     </AnimatePresence>
                 </div>

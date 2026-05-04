@@ -5,250 +5,245 @@ import { PLACEHOLDER_IMAGE, SWARNAM_IMAGE } from '../constants/images';
 
 const offeringCategories = [
     {
-        title: "Swarnam",
-        tagline: "The Gold Standard",
-        desc: "A masterpiece of heritage luxury, meticulously woven with real gold zari. Designed for the most regal occasions where only the zenith of elegance suffices.",
+        title: "The Bride’s Chapter",
+        tagline: "The Swarnam Collection",
+        desc: "“Named in loving honour of our paternal grandmother, whose grace and blessings quietly inspire everything we do.” Swarnam lends its name to our most resplendent line. Heavy, luminous, and deeply ceremonial, each piece is crafted to feel as magnificent as the name itself. Because a bride deserves a saree that remembers the day as vividly as she does.",
         image: SWARNAM_IMAGE,
         icon: Sparkles,
-        price: "80k - 90k Above"
+        price: "Signature Archive"
     },
     {
-        title: "Silk Sarees",
-        tagline: "Luxury in Every Thread",
-        desc: "Rich textures and regal designs that turn every occasion into a celebration. Opulent Kanjeevarams and intricate Banarasis.",
-        image: PLACEHOLDER_IMAGE,
-        icon: Sparkles,
-        price: "Exquisite Silk"
-    },
-    {
-        title: "Cotton Sarees",
-        tagline: "Rooted in Comfort, Styled for Life",
-        desc: "Pure, breathable elegance for those who cherish simplicity with soul. Perfect for everyday grace.",
+        title: "The Sacred Nine",
+        tagline: "The Lalitha Collection",
+        desc: "“She never ran a store. She just knew how to dress beautifully. Everything we built here began with watching her.” Named after our maternal grandmother, the Lalitha Collection is our most intimate tribute. This collection honors the nine-yard Madisar — the traditional drape of South Indian ceremony. A living inheritance, folded with memory and tied with meaning.",
         image: PLACEHOLDER_IMAGE,
         icon: Heart,
-        price: "Pure Cotton"
+        price: "Intimate Tribute"
     },
     {
-        title: "Silk-Cotton Sarees",
-        tagline: "Where Tradition Meets Ease",
-        desc: "The perfect balance of sheen and softness-crafted for versatility and grace. A rhythmic blend of two worlds.",
+        title: "The Power Drape",
+        tagline: "Work Wear Elegance",
+        desc: "“Empowering silhouettes for the modern woman who leads with style and substance.” Elegance does not pause for the workday. Our Work Wear collection brings the beauty of handloom into the professional world — crisp cottons, breezy silk-cottons, and contemporary designs that move as gracefully as you do. Composed, considered, and entirely yours.",
         image: PLACEHOLDER_IMAGE,
-        icon: Sparkles,
-        price: "Elegant Blend"
+        icon: Briefcase,
+        price: "Professional Grace"
     },
     {
-        title: "Kalamkari Sarees",
-        tagline: "Stories Painted in Every Drape",
-        desc: "Handcrafted with myth, art, and soul-where every motif speaks a tale of ancient heritage.",
+        title: "Milestones & Celebrations",
+        tagline: "The Event Wear Sarees",
+        desc: "“Centre Stage, Always” From a Graduation stage to a Naming ceremony, a Housewarming to an Upanayanam and more — life's most meaningful celebrations deserve a saree that rises to the moment. Crafted to be noticed — rich in texture, bold in character, and effortlessly commanding wherever you choose to wear them.",
         image: PLACEHOLDER_IMAGE,
         icon: Sparkles,
-        price: "Hand-Painted Art"
+        price: "Event Wear"
+    },
+    {
+        title: "Gifting Sarees",
+        tagline: "The Gift of Grace",
+        desc: "“Wrap your love in tradition.” A saree given is a memory made. Our Gift Collection brings together pieces that feel considered and personal — each one a gesture of care, wrapped in the warmth of handloom tradition. Thoughtfully curated across a range of price points, every piece holds true to the same standard of quality.",
+        image: PLACEHOLDER_IMAGE,
+        icon: Gift,
+        price: "Considered Gifts"
+    },
+    {
+        title: "Beyond the Signature",
+        tagline: "Kalamkari, Ikat & Village Cotton",
+        desc: "Beyond every collection, there is always one more story worth telling. From the mythic motifs of Kalamkari to the precision-dyed artistry of Ikat, and the honest simplicity of Village Cotton — each saree in this collection carries a story, a technique, and a tradition worth preserving. Different in character, united in craft.",
+        image: PLACEHOLDER_IMAGE,
+        icon: Sparkles,
+        price: "Artisanal Archive"
     }
 ];
 
 const specializedTypes = [
-    { name: "Ikat Sarees", tagline: "Woven in Precision, Dyed in Spirit", desc: "A rhythmic dance of threads and patterns-bold, timeless, and unmistakably you." },
-    { name: "Maheshwari Sarees", tagline: "Grace in Geometry, Heritage in Weave", desc: "Light as air, regal in feel-where tradition meets understated elegance." },
-    { name: "Semi Tussar Sarees", tagline: "Raw Elegance, Refined Charm", desc: "The rustic beauty of Tussar, softened for everyday sophistication." },
-    { name: "Semi Linen Sarees", tagline: "Breezy Drapes with a Touch of Luxe", desc: "Cool, contemporary, and effortlessly graceful-linen reimagined." },
-    { name: "Village Cotton Sarees", tagline: "Rooted in Earth, Woven with Heart", desc: "Simple, soulful, and full of character-sarees that feel like home." },
-    { name: "Tribal Sarees", tagline: "Echoes of Ancestry, Threads of Identity", desc: "Bold motifs and earthy tones-crafted by communities, worn with pride." },
-    { name: "Semi Banarasi Sarees", tagline: "Banaras, Lightly Whispered", desc: "The shimmer of tradition in a lighter weave-perfect for celebration." }
-];
-
-const occasionCategories = [
-    {
-        title: "Bridal Collection",
-        tagline: "Woven for the Moment She Becomes a Queen",
-        desc: "Celebrate your big day in grandeur with our luxurious silk sarees-think opulent Kanjeevarams and radiant Paithanis. Each piece is crafted to make you feel regal, cherished, and unforgettable.",
+    { 
+        title: "Kalamkari Sarees", 
+        tagline: "Stories Painted in Every Drape", 
+        desc: "One of India’s oldest textile traditions. In every yard of hand-painted fabric, a story unfolds. Rooted in temple art and folk narrative, these sarees are not merely worn — they are carried. Each motif is a conversation between the artist and the ancient.",
+        image: PLACEHOLDER_IMAGE,
         icon: Sparkles,
-        image: PLACEHOLDER_IMAGE
+        price: "Hand-Painted Art"
     },
-    {
-        title: "Lalitha",
-        subtitle: "Kacche Saree",
-        tagline: "Rooted in Earth, Woven with Heart",
-        desc: "Pure, breathable elegance for those who cherish simplicity with soul. Hand-loomed with natural fibers and traditional techniques for a timeless, organic grace.",
-        icon: Briefcase,
-        image: PLACEHOLDER_IMAGE
+    { 
+        title: "Ikat Sarees", 
+        tagline: "Woven in Precision, Dyed in Spirit", 
+        desc: "The resist-dyeing technique behind every Ikat weave demands extraordinary skill and patience. Each step is a quiet act of mastery. The result is bold in pattern, deep in spirit, and instantly recognisable.",
+        image: PLACEHOLDER_IMAGE,
+        icon: Sparkles,
+        price: "Precision Weave"
     },
-    {
-        title: "Casual Wear",
-        tagline: "Effortless Charm, Everyday Grace",
-        desc: "Light, breathable, and full of personality-sarees that move with your rhythm. Lightweight cottons and soft silk-cottons offer effortless charm for relaxed days and spontaneous outings.",
+    { 
+        title: "Village Cotton Sarees", 
+        tagline: "Rooted in Earth, Woven with Heart", 
+        desc: "Woven by hand in small villages across South India, carrying the warmth of the people who made them. Lightweight, breathable, and utterly honest — sarees you reach for without thinking, and remember for a lifetime.",
+        image: PLACEHOLDER_IMAGE,
         icon: Heart,
-        image: PLACEHOLDER_IMAGE
-    },
-    {
-        title: "Gifting",
-        tagline: "Wrap Your Love in Tradition",
-        desc: "Timeless gifts that speak from the heart and celebrate every bond. Share the joy of tradition with sarees that make memorable gifts for milestone celebrations or heartfelt gestures.",
-        icon: Gift,
-        image: PLACEHOLDER_IMAGE
+        price: "Soulful Cotton"
     }
-];
+]; 
+
+const occasionCategories = []; 
 
 const Collections = () => {
     return (
-        <section id="collections" className="py-24 lg:py-56 bg-white relative overflow-hidden ethnic-pattern">
-            {/* Background Visuals */}
-            <div className="absolute top-0 right-0 w-1/2 h-full bg-ivory/20 -z-10" />
-            
-            <div className="max-width px-6 md:px-0">
-                {/* Section Header */}
-                <div className="mb-20 lg:mb-40">
+        <section id="collections" className="py-32 lg:py-64 bg-white relative overflow-hidden grainy-overlay">
+            {/* Artistic Watermark - Proper Luxury Detail */}
+            <div className="absolute top-20 left-1/2 -translate-x-1/2 text-[18vw] font-serif text-primary/[0.02] select-none pointer-events-none z-0 whitespace-nowrap">
+                REPERTOIRE
+            </div>
+
+            <div className="max-width relative z-10">
+                {/* Header: Symmetrical & Poetic */}
+                <div className="text-center mb-40 lg:mb-72">
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="max-w-4xl"
+                        className="max-w-5xl mx-auto"
                     >
-                        <span className="text-orange-accent uppercase tracking-[0.8em] text-[8px] lg:text-[10px] font-bold mb-6 lg:mb-10 block">
-                            🎨 WHAT WE OFFER
+                        <span className="text-orange-accent uppercase tracking-[1em] text-[10px] font-bold mb-12 block">
+                            The Collection Archive
                         </span>
-                        <h2 className="text-4xl md:text-6xl lg:text-7xl text-primary font-serif leading-[0.9] mb-8 lg:mb-12">
-                            <span className="block overflow-hidden pb-2 lg:pb-4">
-                                <motion.span 
-                                    initial={{ y: "100%" }}
-                                    whileInView={{ y: 0 }}
-                                    viewport={{ once: true }}
-                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-                                    className="block"
-                                >
-                                    A Masterpiece
-                                </motion.span>
-                            </span>
-                            <span className="block overflow-hidden">
-                                <motion.span 
-                                    initial={{ y: "100%" }}
-                                    whileInView={{ y: 0 }}
-                                    viewport={{ once: true }}
-                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-                                    className="gold-gradient font-display italic block"
-                                >
-                                    For Every Chapter
-                                </motion.span>
-                            </span>
+                        <h2 className="text-6xl md:text-8xl lg:text-[11rem] text-primary font-serif leading-[0.8] mb-20 tracking-tighter">
+                            Drapes of <br />
+                            <span className="font-display italic gold-gradient">Heritage</span>
                         </h2>
-                        <p className="text-primary/50 font-light text-base lg:text-xl leading-relaxed border-l-4 border-secondary pl-8 lg:pl-12 max-w-3xl">
-                            Step into a world woven with heritage. At Shardas’ Stuti, we curate sarees that honour the rich tapestry of Indian culture-from regal silks to earthy cottons.
+                        <div className="w-24 h-[1px] bg-secondary/30 mx-auto mb-16" />
+                        <p className="text-primary/60 font-light text-xl lg:text-3xl leading-relaxed max-w-3xl mx-auto font-serif italic">
+                            "From timeless classics to contemporary favourites, our sarees are crafted to honour tradition while embracing modern sensibilities."
                         </p>
                     </motion.div>
                 </div>
 
-                {/* Immersive Visual Archive Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8 auto-rows-[350px] lg:auto-rows-[450px] grid-flow-dense">
-                    
-                    {/* Integrated Collection Wall with Universal Image Support */}
-                    {[...offeringCategories, ...specializedTypes, ...occasionCategories].map((item, index) => {
-                        const title = item.title || item.name;
-                        const isHero = ['Swarnam', 'Bridal Collection', 'Lalitha'].includes(title);
-                        
-                        // Dynamic Grid Spanning
-                        let gridClasses = "col-span-1 row-span-1";
-                        if (isHero) gridClasses = "md:col-span-2 md:row-span-2";
-                        else if (index % 7 === 0) gridClasses = "md:col-span-2 row-span-1";
+                {/* Chapter I: Signature Masterpieces - Zig-Zag Layout */}
+                <div className="mb-64">
+                    <div className="flex flex-col items-center mb-32">
+                        <span className="text-secondary text-[11px] uppercase tracking-[0.8em] font-bold mb-6">Chapter I</span>
+                        <h3 className="text-4xl md:text-6xl text-primary font-serif text-center">Signature Masterpieces</h3>
+                        <div className="w-40 h-[1px] bg-primary/5 mt-10" />
+                    </div>
 
-                        return (
+                    <div className="space-y-48 lg:space-y-80">
+                        {offeringCategories.slice(0, 3).map((item, index) => (
                             <motion.div
-                                key={title}
-                                initial={{ opacity: 0, y: 50 }}
+                                key={item.title}
+                                initial={{ opacity: 0, y: 40 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: (index % 4) * 0.1 }}
-                                className={`${gridClasses} group relative overflow-hidden rounded-[2.5rem] cursor-pointer shadow-xl bg-primary`}
+                                transition={{ duration: 1.2 }}
+                                className={`flex flex-col ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-20 lg:gap-40 items-center`}
                             >
-                                {/* Immersive Background Layer */}
-                                <div className="absolute inset-0 z-0">
-                                    <img 
-                                        src={item.image || `https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=1200&h=1600`} 
-                                        alt={title} 
-                                        className={`w-full h-full object-cover transition-all duration-[3s] ease-out ${isHero ? 'grayscale-[0.5] group-hover:grayscale-0 group-hover:scale-105' : 'grayscale brightness-[0.7] group-hover:grayscale-0 group-hover:brightness-100 group-hover:scale-110'}`}
-                                    />
-                                    
-                                    {/* Premium Overlays for Hero items */}
-                                    {isHero ? (
-                                        <>
-                                            <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent z-10 opacity-90" />
-                                            <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/gold-dust.png')] opacity-[0.05] group-hover:opacity-[0.1] transition-opacity duration-1000 z-10" />
-                                        </>
-                                    ) : (
-                                        <>
-                                            <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/90 opacity-80 group-hover:opacity-60 transition-opacity duration-1000" />
-                                            <div className="absolute inset-0 bg-primary/20 mix-blend-overlay" />
-                                        </>
-                                    )}
+                                <div className="lg:w-3/5 relative group">
+                                    <div className="relative aspect-[16/10] overflow-hidden rounded-sm shadow-2xl">
+                                        <img 
+                                            src={item.image} 
+                                            alt={item.title} 
+                                            className="w-full h-full object-cover transition-all duration-[4s] ease-out group-hover:scale-110 grayscale-[0.2] group-hover:grayscale-0" 
+                                        />
+                                        <div className="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-1000" />
+                                    </div>
+                                    <div className={`absolute -bottom-12 ${index % 2 === 0 ? '-right-12' : '-left-12'} w-48 h-48 border border-secondary/10 -z-10 group-hover:scale-110 transition-transform duration-1000 hidden lg:block`} />
                                 </div>
-
-                                {/* Animated Gold Border (Only on Hero) */}
-                                {isHero && (
-                                    <div className="absolute inset-6 border border-secondary/20 rounded-[2rem] z-20 pointer-events-none group-hover:border-secondary/60 transition-all duration-1000">
-                                        <div className="absolute -inset-[2px] border border-secondary/40 rounded-[2.1rem] opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
-                                    </div>
-                                )}
-
-                                {/* Content Overlay */}
-                                <div className={`absolute inset-0 p-10 lg:p-14 flex flex-col z-30 ${['Casual Wear', 'Gifting'].includes(title) ? 'justify-center items-center text-center' : 'justify-end'}`}>
-                                    {/* Luxury Seal for Hero */}
-                                    {isHero && (
-                                        <div className="absolute top-12 left-12 flex flex-col items-center">
-                                            <div className="w-16 h-16 rounded-full border border-secondary/40 flex items-center justify-center backdrop-blur-xl mb-4 group-hover:scale-110 transition-transform duration-700">
-                                                <span className="text-secondary font-serif text-xl italic">S</span>
-                                            </div>
-                                            <span className="text-secondary text-[8px] uppercase tracking-[0.4em] font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-700">Certified Heirloom</span>
-                                        </div>
-                                    )}
-
-                                    {/* Top Tag */}
-                                    {!['Casual Wear', 'Gifting'].includes(title) && (
-                                        <div className={`absolute top-10 right-10 luxury-glass px-6 py-2 rounded-full border border-white/10 opacity-0 group-hover:opacity-100 transition-all duration-700 translate-y-[-10px] group-hover:translate-y-0 ${isHero ? 'bg-secondary/20 border-secondary/30' : ''}`}>
-                                            <span className={`${isHero ? 'text-secondary' : 'text-white/60'} text-[8px] uppercase tracking-[0.5em] font-bold`}>
-                                                {isHero ? 'Signature Masterpiece' : 'Collection'}
-                                            </span>
-                                        </div>
-                                    )}
-
-                                    <div className={`relative overflow-hidden mb-6 ${['Casual Wear', 'Gifting'].includes(title) ? '' : ''}`}>
-                                        <span className="text-secondary text-[11px] uppercase tracking-[0.6em] font-bold block translate-y-full group-hover:translate-y-0 transition-transform duration-700">
-                                            {item.tagline || 'Exquisite Weave'}
-                                        </span>
-                                    </div>
-                                    
-                                    <h3 className={`text-white font-serif leading-[0.8] tracking-tighter mb-8 ${isHero ? 'text-5xl lg:text-[7rem]' : 'text-3xl lg:text-4xl'}`}>
-                                        {title}
-                                    </h3>
-
-                                    {/* Animated Reveal Section */}
-                                    <div className={`${isHero ? 'max-h-[300px] opacity-100' : 'max-h-0 group-hover:max-h-[200px] opacity-0 group-hover:opacity-100'} overflow-hidden transition-all duration-1000 ease-[0.16, 1, 0.3, 1]`}>
-                                        <p className={`text-white/70 font-light leading-relaxed mb-10 ${['Casual Wear', 'Gifting'].includes(title) ? '' : 'border-l-2 border-secondary/40 pl-6'} ${isHero ? 'text-lg lg:text-xl max-w-2xl' : 'text-base'}`}>
-                                            {item.desc}
-                                        </p>
-                                        
-                                        <div className={`flex items-center pt-8 border-t border-white/10 ${['Casual Wear', 'Gifting'].includes(title) ? 'justify-center gap-10' : 'justify-between'}`}>
-                                            <div className="flex items-center gap-6">
-                                                <div className={`w-12 h-12 rounded-full flex items-center justify-center border transition-all duration-700 ${isHero ? 'bg-secondary border-secondary scale-110' : 'bg-secondary/10 border-secondary/20 group-hover:bg-secondary'}`}>
-                                                    {item.icon && <item.icon size={isHero ? 24 : 18} className={isHero ? 'text-primary' : 'text-secondary group-hover:text-primary'} strokeWidth={1} />}
-                                                </div>
-                                                <span className="text-white/40 text-[10px] uppercase tracking-widest font-bold italic">Heritage Archive</span>
-                                            </div>
-                                            <div className="flex items-center gap-6 group/btn cursor-pointer">
-                                                <span className="text-white text-[11px] uppercase tracking-[0.5em] font-bold">Discover Chapter</span>
-                                                <ArrowRight size={24} className="text-secondary group-hover/btn:translate-x-4 transition-transform duration-700" />
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                {/* Hover Monogram Layer */}
-                                <div className="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden">
-                                    <span className={`font-serif font-bold italic text-white/[0.02] transition-all duration-1000 rotate-12 ${isHero ? 'text-[50rem] group-hover:text-secondary/[0.06] group-hover:rotate-0' : 'text-[30rem] group-hover:text-secondary/[0.04]'}`}>
-                                        {title.charAt(0)}
-                                    </span>
+                                <div className="lg:w-2/5 flex flex-col items-start text-left">
+                                    <span className="text-secondary uppercase tracking-[0.6em] text-[10px] font-bold mb-8">{item.tagline}</span>
+                                    <h4 className="text-4xl md:text-5xl lg:text-7xl text-primary font-serif mb-12 leading-none">{item.title}</h4>
+                                    <div className="w-16 h-[2px] bg-secondary/30 mb-10" />
+                                    <p className="text-primary/70 font-light text-xl lg:text-2xl leading-relaxed mb-12 font-serif italic border-l-4 border-orange-accent/20 pl-10">
+                                        {item.desc}
+                                    </p>
+                                    <button className="group flex items-center gap-6 py-4 border-b border-primary/10 hover:border-secondary transition-all duration-500">
+                                        <span className="text-[10px] uppercase tracking-[0.4em] font-bold text-primary group-hover:text-secondary transition-colors">Explore Repertoire</span>
+                                        <ArrowRight size={20} className="text-primary group-hover:text-secondary group-hover:translate-x-3 transition-all" />
+                                    </button>
                                 </div>
                             </motion.div>
-                        );
-                    })}
+                        ))}
+                    </div>
                 </div>
+
+                {/* Chapter II: Occasions & Gifting - Symmetrical Grid */}
+                <div className="mb-64 py-48 border-t border-primary/5">
+                    <div className="flex flex-col items-center mb-32 text-center">
+                        <span className="text-secondary text-[11px] uppercase tracking-[0.8em] font-bold mb-6">Chapter II</span>
+                        <h3 className="text-4xl md:text-6xl text-primary font-serif">Occasions & Gifting</h3>
+                        <div className="w-40 h-[1px] bg-primary/5 mt-10" />
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-24 lg:gap-40">
+                        {offeringCategories.slice(3, 5).map((item, index) => (
+                            <motion.div
+                                key={item.title}
+                                initial={{ opacity: 0, y: 30 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ delay: index * 0.2 }}
+                                className="flex flex-col items-center text-center group"
+                            >
+                                <div className="relative aspect-[4/5] w-full overflow-hidden mb-16 shadow-xl rounded-sm">
+                                    <img src={item.image} alt={item.title} className="w-full h-full object-cover transition-all duration-[4s] group-hover:scale-110" />
+                                </div>
+                                <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold mb-6">{item.tagline}</span>
+                                <h4 className="text-3xl md:text-5xl text-primary font-serif mb-10">{item.title}</h4>
+                                <p className="text-primary/50 font-light text-xl leading-relaxed max-w-xl italic font-serif">
+                                    {item.desc}
+                                </p>
+                            </motion.div>
+                        ))}
+                    </div>
+                </div>
+
+                {/* Chapter III: Beyond the Signature - Artisanal Gallery */}
+                <div className="mb-64 py-48 border-t border-primary/5">
+                    <div className="max-w-5xl mx-auto text-center mb-40">
+                        <span className="text-secondary text-[11px] uppercase tracking-[0.8em] font-bold mb-8 block">Chapter III</span>
+                        <h3 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif mb-16">Beyond the Signature</h3>
+                        <p className="text-primary/40 font-light text-2xl lg:text-4xl leading-relaxed italic font-serif max-w-4xl mx-auto">
+                            "Beyond every collection, there is always one more story worth telling. India's handloom story doesn't begin or end with a single weave."
+                        </p>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-16 lg:gap-24">
+                        {specializedTypes.map((item, index) => (
+                            <motion.div
+                                key={item.title}
+                                initial={{ opacity: 0, y: 30 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ delay: index * 0.2 }}
+                                className="group flex flex-col items-center text-center"
+                            >
+                                <div className="aspect-[3/4] w-full overflow-hidden mb-12 shadow-lg relative rounded-sm">
+                                    <img src={item.image} alt={item.title} className="w-full h-full object-cover transition-all duration-[3s] group-hover:scale-110" />
+                                    <div className="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors duration-1000" />
+                                </div>
+                                <span className="text-secondary uppercase tracking-[0.4em] text-[9px] font-bold mb-4">{item.tagline}</span>
+                                <h5 className="text-2xl md:text-4xl text-primary font-serif mb-8">{item.title}</h5>
+                                <p className="text-primary/40 font-light text-lg leading-relaxed">
+                                    {item.desc}
+                                </p>
+                            </motion.div>
+                        ))}
+                    </div>
+                </div>
+
+                {/* Final Philosophy Quote: The Symmetrical Conclusion */}
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.98 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    viewport={{ once: true }}
+                    className="text-center max-w-7xl mx-auto py-48 border-t-2 border-primary/5 relative"
+                >
+                    <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 rounded-full bg-white border border-secondary/20 flex items-center justify-center">
+                        <Sparkles size={24} className="text-secondary" strokeWidth={1} />
+                    </div>
+
+                    <h3 className="text-3xl md:text-5xl lg:text-6xl text-primary font-serif leading-[1.2] mb-20 max-w-5xl mx-auto">
+                        “At Shardas Stuti, we believe that the saree is not a relic of the past — it is the <span className="italic gold-gradient">language of the present</span>.”
+                    </h3>
+                    <div className="flex flex-col items-center gap-12">
+                        <div className="w-48 h-[1px] bg-secondary/30" />
+                        <p className="text-secondary uppercase tracking-[1.5em] text-xs font-bold opacity-60">
+                            Woven with Intentional Restraint
+                        </p>
+                    </div>
+                </motion.div>
             </div>
         </section>
     );

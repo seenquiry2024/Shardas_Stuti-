@@ -83,7 +83,7 @@ const BrandStory = () => {
                                         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
                                         className="block"
                                     >
-                                        Woven with
+                                        A Legacy Woven
                                     </motion.span>
                                 </span>
                                 <span className="block overflow-hidden">
@@ -94,40 +94,37 @@ const BrandStory = () => {
                                         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
                                         className="font-display italic gold-gradient block"
                                     >
-                                        Tradition & Passion
+                                        in Sarees
                                     </motion.span>
                                 </span>
                             </h2>
                             
                             <div className="space-y-12 text-primary/60 font-light leading-[1.9] text-lg font-sans mb-20">
+                                <p className="text-2xl text-primary font-serif italic mb-10">The Poetry of the Loom</p>
                                 <p>
-                                    At Shardas’ Stuti, sarees aren’t just garments-they’re memories, milestones, and masterpieces. For <span className="text-primary font-medium">35 years</span>, we’ve been on a journey that began with a single thread of passion and grew into a tapestry of tradition, craftsmanship, and community.
+                                    At Shardas Stuti, sarees are not just garments - they are memories, milestones, and masterpieces. For over <span className="text-primary font-medium">35 years</span>, our journey has been woven from a single thread of passion into a rich tapestry of tradition, craftsmanship, and community.
+                                </p>
+                                <p className="text-xl text-primary font-serif mt-16 mb-6">How It Began</p>
+                                <p>
+                                    It all started in a quiet corner of Bangalore, where our mother and founder, <span className="text-primary font-medium italic">Ranjini Venkataraman</span> - a woman with an eye for detail and a heart full of heritage - opened the doors to what would become a haven for lovers of Indian textiles. What began as a modest collection of handpicked sarees soon grew into a lifelong pursuit of understanding the soul of the saree.
                                 </p>
                                 <p>
-                                    It all started in a small corner of Bangalore, where our mother, <span className="text-primary font-medium italic">Ranjini Venkataraman</span>, a saree enthusiast with an eye for detail and a heart full of heritage-opened the doors to a boutique that would become a haven for lovers of Indian textiles. What began as a modest collection of handpicked sarees soon evolved into a lifelong pursuit of understanding the soul of the saree.
-                                </p>
-                                <p>
-                                    From early morning visits to weaving clusters, to long conversations with artisans in Tamil Nadu, every saree in our boutique has been chosen with care, respect, and a deep appreciation for the hands that made it.
+                                    From early-morning visits to weaving clusters, to long conversations with artisans across Tamil Nadu, Andhra Pradesh, and Karnataka - every piece in our collection has been chosen with care, respect, and a deep appreciation for the hands that made it.
                                 </p>
                                 
-                                <div className="luxury-glass p-14 relative overflow-hidden group rounded-sm mt-16 border-l-4 border-orange-accent">
+                                <div className="p-12 border-l-4 border-orange-accent bg-primary/[0.02] mt-16 mb-16 relative group">
                                     <Quote className="absolute top-8 right-8 text-orange-accent/5 group-hover:text-orange-accent/10 transition-colors" size={64} strokeWidth={1} />
-                                    <p className="font-serif italic text-xl md:text-2xl text-primary mb-10 relative z-10 leading-relaxed pr-10">
-                                        “I still remember the first saree I sold-a rich maroon silk with a gold border. The customer wore it to her daughter’s wedding, and came back years later to tell me how many compliments she received. That moment stayed with me. It reminded me that sarees aren’t just fabric-they’re part of someone’s story."
+                                    <p className="text-2xl font-serif italic text-primary leading-relaxed relative z-10">
+                                        "A Mother's instinct. Two Daughters' ambition. One unstoppable brand."
                                     </p>
-                                    <div className="flex flex-col relative z-10">
-                                        <span className="text-xs uppercase tracking-widest font-bold text-secondary">Ranjini Venkataraman</span>
-                                        <span className="text-[9px] uppercase tracking-[0.4em] text-primary/40 mt-2">Founder & Curator</span>
-                                        
-                                        {/* Signature Simulation */}
-                                        <div className="mt-10 text-4xl font-display italic text-primary/30 select-none opacity-60">
-                                            Ranjini V.
-                                        </div>
-                                    </div>
                                 </div>
 
+                                <p>
+                                    Today, that legacy finds a renewed voice in Shardas Stuti, led by Ranjini and her two daughters. Together, they have shaped a brand that moves effortlessly between past and present — where the richness of Kanjivaram silks and the lightness of handloom cottons are reimagined through a contemporary lens.
+                                </p>
+                                
                                 <p className="text-primary/70 italic text-lg border-t border-primary/5 pt-12">
-                                    "Over the years, I’ve met brides, mothers, daughters, and grandmothers who’ve shared their lives with us through the sarees they chose. That’s what keeps us going-the joy of being part of something meaningful, something timeless.”
+                                    There is an intentional restraint to everything we do. Nothing feels excessive; everything feels considered. The drape, the texture, the palette - each element speaks of a design philosophy rooted in clarity and purpose.
                                 </p>
                             </div>
 

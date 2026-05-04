@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import { PLACEHOLDER_IMAGE } from '../constants/images';
 
 const sarees = Array.from({ length: 25 }, (_, i) => ({
@@ -54,40 +55,60 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                     </div>
                 )}
 
-                {/* Gallery Grid / Masonry */}
-                <div className={`${isMainPage ? 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12' : 'columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-8 space-y-8'} max-w-7xl mx-auto`}>
+                {/* Fluid & Magnetic Gallery */}
+                <div className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-12 space-y-12">
                     {displayedSarees.map((saree, index) => (
                         <motion.div
                             key={saree.id}
                             initial={{ opacity: 0, y: 40 }}
                             whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: "-50px" }}
-                            transition={{ duration: 0.8, delay: (index % 4) * 0.1 }}
-                            className={`${!isMainPage ? 'break-inside-avoid' : ''} group relative overflow-hidden rounded-sm cursor-pointer shadow-sm hover:shadow-2xl transition-all duration-700 w-full`}
+                            viewport={{ once: true, margin: "-100px" }}
+                            transition={{ duration: 1, delay: (index % 4) * 0.1 }}
+                            className="break-inside-avoid group relative cursor-pointer"
                         >
-                            {/* Gallery Image */}
-                            <div className={`relative w-full overflow-hidden bg-white ${isMainPage ? 'aspect-[3/4]' : 'h-auto'}`}>
-                                <img 
-                                    src={saree.image} 
-                                    alt={saree.name} 
-                                    className="w-full h-full object-cover grayscale-[0.3] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105" 
-                                />
-                                
-                                {/* Overlay: Hidden by default, elegant reveal */}
-                                <div className="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-700 backdrop-blur-[2px] flex flex-col justify-end p-8">
-                                    <div className="translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
-                                        <span className="text-secondary text-[10px] uppercase tracking-[0.4em] font-bold mb-2 block">{saree.category}</span>
-                                        <h3 className="text-white font-serif text-xl mb-4">{saree.name}</h3>
-                                        <div className="flex items-center justify-between pt-4 border-t border-white/20">
-                                            <span className="text-white/60 text-[9px] uppercase tracking-widest font-bold">Details</span>
-                                            <span className="text-secondary font-serif italic">{saree.price}</span>
+                            <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-2xl group-hover:-translate-y-2">
+                                {/* Main Image with Scale Effect */}
+                                <div className="relative aspect-[3/4] overflow-hidden bg-white">
+                                    <img 
+                                        src={saree.image} 
+                                        alt={saree.name} 
+                                        className="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-110" 
+                                    />
+                                    
+                                    {/* Cinematic Overlay: Reveal from Bottom */}
+                                    <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700 flex flex-col justify-end p-10">
+                                        <div className="translate-y-10 group-hover:translate-y-0 transition-all duration-700 delay-100">
+                                            <span className="text-secondary text-[9px] uppercase tracking-[0.5em] font-bold mb-4 block">
+                                                {saree.category}
+                                            </span>
+                                            <h3 className="text-white font-serif text-2xl mb-6 leading-tight">
+                                                {saree.name}
+                                            </h3>
+                                            <div className="flex items-center justify-between pt-6 border-t border-white/10">
+                                                <div className="flex flex-col">
+                                                    <span className="text-white/40 text-[8px] uppercase tracking-widest mb-1">Investment</span>
+                                                    <span className="text-secondary font-serif text-xl">{saree.price}</span>
+                                                </div>
+                                                <div className="w-12 h-12 rounded-full border border-secondary/30 flex items-center justify-center group-hover:bg-secondary transition-all duration-500">
+                                                    <ArrowRight size={18} className="text-secondary group-hover:text-primary transition-colors" />
+                                                </div>
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
+                                
+                                {/* Floating Frame Detail */}
+                                <div className="absolute inset-0 border border-white/0 group-hover:border-white/10 transition-colors pointer-events-none" />
                             </div>
                             
-                            {/* Subtle Frame Shadow on Hover */}
-                            <div className="absolute inset-0 border border-white/0 group-hover:border-white/10 transition-colors pointer-events-none" />
+                            {/* Sub-label for non-hover state (Minimalist) */}
+                            <div className="mt-6 flex justify-between items-start opacity-100 group-hover:opacity-0 transition-opacity duration-500 px-2">
+                                <div>
+                                    <h4 className="text-primary font-serif text-lg">{saree.name}</h4>
+                                    <p className="text-primary/30 text-[9px] uppercase tracking-[0.3em] mt-1">{saree.category}</p>
+                                </div>
+                                <span className="text-secondary font-serif italic text-base">{saree.price}</span>
+                            </div>
                         </motion.div>
                     ))}
                 </div>
