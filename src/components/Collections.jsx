@@ -103,7 +103,7 @@ const Collections = () => {
                         <span className="text-orange-accent uppercase tracking-[1em] text-[10px] font-bold mb-12 block">
                             The Collection Archive
                         </span>
-                        <h2 className="text-6xl md:text-8xl lg:text-[11rem] text-primary font-serif leading-[0.8] mb-20 tracking-tighter">
+                        <h2 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif leading-[0.9] mb-16 tracking-tighter">
                             Drapes of <br />
                             <span className="font-display italic gold-gradient">Heritage</span>
                         </h2>
@@ -145,7 +145,7 @@ const Collections = () => {
                                 </div>
                                 <div className="lg:w-2/5 flex flex-col items-start text-left">
                                     <span className="text-secondary uppercase tracking-[0.6em] text-[10px] font-bold mb-8">{item.tagline}</span>
-                                    <h4 className="text-4xl md:text-5xl lg:text-7xl text-primary font-serif mb-12 leading-none">{item.title}</h4>
+                                    <h4 className="text-4xl md:text-5xl lg:text-5xl text-primary font-serif mb-8 leading-tight">{item.title}</h4>
                                     <div className="w-16 h-[2px] bg-secondary/30 mb-10" />
                                     <p className="text-primary/70 font-light text-xl lg:text-2xl leading-relaxed mb-12 font-serif italic border-l-4 border-orange-accent/20 pl-10">
                                         {item.desc}
@@ -194,7 +194,7 @@ const Collections = () => {
                 <div className="mb-64 py-48 border-t border-primary/5">
                     <div className="max-w-5xl mx-auto text-center mb-40">
                         <span className="text-secondary text-[11px] uppercase tracking-[0.8em] font-bold mb-8 block">Chapter III</span>
-                        <h3 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif mb-16">Beyond the Signature</h3>
+                        <h3 className="text-4xl md:text-6xl lg:text-7xl text-primary font-serif mb-16">Beyond the Signature</h3>
                         <p className="text-primary/40 font-light text-2xl lg:text-4xl leading-relaxed italic font-serif max-w-4xl mx-auto">
                             "Beyond every collection, there is always one more story worth telling. India's handloom story doesn't begin or end with a single weave."
                         </p>

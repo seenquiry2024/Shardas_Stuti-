@@ -135,9 +135,9 @@ const Hero = () => {
                 
                 {/* Cinematic Overlays */}
                 <div className="absolute inset-0 z-20 pointer-events-none">
-                    <div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
-                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(0,0,0,0.4)_100%)]" />
-                    <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                    <div className="absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-black/90 via-black/50 to-transparent" />
+                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(0,0,0,0.5)_100%)]" />
+                    <div className="absolute inset-x-0 bottom-0 h-full bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
                     {/* Pattern with lower opacity and no blend mode for performance */}
                     <div className="absolute inset-0 opacity-[0.02] pointer-events-none ethnic-pattern" />
                 </div>
@@ -191,14 +191,14 @@ const Hero = () => {
                                         <span className="text-secondary text-[10px] md:text-xs uppercase tracking-[0.6em] font-bold mb-6 block">
                                             {slides[currentSlide].subtitle}
                                         </span>
-                                        <h1 className="text-5xl md:text-8xl lg:text-[10rem] text-white font-serif leading-[0.85] tracking-tighter mb-12">
+                                        <h1 className="text-5xl md:text-8xl lg:text-7xl text-white font-serif leading-[0.9] tracking-tighter mb-12 drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
                                             {slides[currentSlide].title.split(' ').map((word, i) => (
                                                 <span key={i} className={i === 1 ? 'font-display italic gold-gradient' : ''}>
                                                     {word}{' '}
                                                 </span>
                                             ))}
                                         </h1>
-                                        <p className="text-white/60 font-light text-base md:text-xl lg:text-2xl leading-relaxed max-w-3xl mx-auto italic font-serif">
+                                        <p className="text-white/90 font-light text-base md:text-xl lg:text-2xl leading-relaxed max-w-3xl mx-auto italic font-serif drop-shadow-md">
                                             {slides[currentSlide].description}
                                         </p>
                                     </motion.div>
