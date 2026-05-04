@@ -7,7 +7,6 @@ import Bestsellers from './components/Bestsellers'
 import SareeCollectionGrid from './components/SareeCollectionGrid'
 import WhyChooseUs from './components/WhyChooseUs'
 import BrandStory from './components/BrandStory'
-import PromoBanner from './components/PromoBanner'
 import Testimonials from './components/Testimonials'
 import InstagramGallery from './components/InstagramGallery'
 import FAQ from './components/FAQ'
@@ -63,8 +62,6 @@ function App() {
       <Bestsellers />
       
       <SareeCollectionGrid />
-      
-      <PromoBanner />
       
       <Testimonials />
       

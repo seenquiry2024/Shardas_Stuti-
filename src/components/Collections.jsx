@@ -271,10 +271,10 @@ const Collections = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: index * 0.1 }}
-                            className="relative group overflow-visible"
+                            className="relative group overflow-visible h-full"
                         >
                             {/* Gold Border & Shimmer Wrapper */}
-                            <div className="relative group/panel">
+                            <div className="relative group/panel h-full">
                                 {/* Luxury Corner Tag - Floating outside the box */}
                                 <div className="absolute -top-6 -left-6 z-30">
                                     <div className="flex items-center gap-4">
@@ -287,7 +287,7 @@ const Collections = () => {
                                 {/* Gold Glow/Shimmer Effect */}
                                 <div className="absolute -inset-1 bg-gradient-to-r from-secondary/0 via-secondary/10 to-secondary/0 rounded-[2.5rem] blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
                                 
-                                <div className="relative bg-gradient-to-br from-white/90 via-white/70 to-ivory/50 backdrop-blur-3xl p-14 lg:p-20 rounded-[2.5rem] border border-secondary/30 transition-all duration-1000 group-hover:translate-y-[-15px] group-hover:border-secondary/60 group-hover:shadow-[0_50px_100px_-20px_rgba(74,4,4,0.1)]">
+                                <div className="relative h-full flex flex-col bg-gradient-to-br from-white/90 via-white/70 to-ivory/50 backdrop-blur-3xl p-14 lg:p-20 rounded-[2.5rem] border border-secondary/30 transition-all duration-1000 group-hover:translate-y-[-15px] group-hover:border-secondary/60 group-hover:shadow-[0_50px_100px_-20px_rgba(74,4,4,0.1)]">
                                     {/* Subtle Interior Pattern */}
                                     <div className="absolute inset-0 opacity-[0.02] pointer-events-none ethnic-pattern mix-blend-multiply rounded-[2.5rem]" />
                                     
@@ -295,7 +295,7 @@ const Collections = () => {
                                     <div className="absolute top-8 left-8 w-6 h-6 border-t border-l border-secondary/30" />
                                     <div className="absolute bottom-8 right-8 w-6 h-6 border-b border-r border-secondary/30" />
 
-                                    <div className="flex flex-col gap-10 relative z-10">
+                                    <div className="flex flex-col gap-10 relative z-10 flex-grow">
                                         <div className="flex items-center gap-8">
                                             <div className="w-[1px] h-12 bg-secondary" />
                                             <span className="text-secondary uppercase tracking-[0.7em] text-[10px] font-bold block opacity-90">

@@ -5,7 +5,7 @@ import hero4 from '../assets/images/hero/hero4.jpg';
 import hero5 from '../assets/images/hero/hero5.jpg';
 import logo from '../assets/logo.png';
 
-export const PLACEHOLDER_IMAGE = "https://placehold.co/1200x1600/e2e2e2/a3a3a3?text=Shardas+Stuti";
+export const PLACEHOLDER_IMAGE = "https://placehold.co/1200x1600/e2e2e2/a3a3a3";
 export const PLACEHOLDER_TEXTURE = "https://placehold.co/2000x2000/fdfbf7/e2e2e2?text=Texture";
 export const SWARNAM_IMAGE = "/src/assets/images/swarnam.png";
 export const BRAND_LOGO = logo;

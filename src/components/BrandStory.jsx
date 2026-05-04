@@ -152,37 +152,67 @@ const BrandStory = () => {
                         <p className="text-primary/40 text-[10px] uppercase tracking-[0.3em] font-bold pb-4">Featured Publications</p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-                        {[1, 2, 3].map((item) => (
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-16">
+                        {[
+                            { pub: "Vogue Heritage", date: "Oct 2023", title: "Ranjini Venkataraman: The Woman Weaving Bangalore's Heritage" },
+                            { pub: "The Hindu Editorial", date: "Aug 2023", title: "Preserving the Past: How Shardas’ Stuti is Keeping Traditions Alive" },
+                            { pub: "Architectural Digest", date: "Jan 2024", title: "The Art of the Drape: Interior Spaces and Heritage Weaves" }
+                        ].map((article, index) => (
                             <motion.div 
-                                key={item}
+                                key={index}
                                 initial={{ opacity: 0, y: 30 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ delay: item * 0.1 }}
-                                className="group cursor-pointer"
+                                transition={{ delay: index * 0.1, duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+                                className="group cursor-pointer flex flex-col h-full"
                             >
-                                <div className="relative aspect-[16/10] bg-ivory-dark overflow-hidden rounded-sm mb-8 border border-primary/5">
-                                    {/* Image Placeholder */}
-                                    <div className="absolute inset-0 flex items-center justify-center opacity-20 group-hover:opacity-40 transition-opacity">
-                                        <div className="w-16 h-16 border border-primary flex items-center justify-center rounded-full">
-                                            <ArrowRight className="text-primary" size={24} />
+                                <div className="relative aspect-[4/5] bg-ivory-dark overflow-hidden rounded-sm mb-10 shadow-2xl border border-primary/5">
+                                    {/* Magazine Header Overlay */}
+                                    <div className="absolute top-0 left-0 w-full p-8 z-20 flex justify-between items-start">
+                                        <div className="flex flex-col gap-1">
+                                            <span className="text-white text-[10px] uppercase tracking-[0.3em] font-bold drop-shadow-md">Issue No. {String(index + 1).padStart(2, '0')}</span>
+                                            <span className="text-white/60 text-[8px] uppercase tracking-widest drop-shadow-md">{article.date}</span>
+                                        </div>
+                                        <div className="w-10 h-10 rounded-full luxury-glass flex items-center justify-center text-white border-white/20">
+                                            <ArrowRight size={18} strokeWidth={1.5} className="group-hover:rotate-[-45deg] transition-transform duration-500" />
                                         </div>
                                     </div>
+
+                                    {/* Publication Label - Vertical */}
+                                    <div className="absolute bottom-12 left-8 z-20 origin-bottom-left rotate-[-90deg] translate-y-full pb-2">
+                                        <span className="text-white text-[9px] uppercase tracking-[0.8em] font-bold opacity-40 group-hover:opacity-100 transition-opacity duration-700 whitespace-nowrap">
+                                            {article.pub}
+                                        </span>
+                                    </div>
+
                                     <img 
                                         src={PLACEHOLDER_IMAGE} 
-                                        className="w-full h-full object-cover grayscale opacity-10 group-hover:opacity-20 transition-all duration-700 group-hover:scale-105"
-                                        alt={`Article ${item}`}
+                                        className="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-50 transition-all duration-1000 group-hover:scale-110"
+                                        alt={article.title}
                                     />
                                     
-                                    {/* Glass Overlay on Hover */}
-                                    <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/5 transition-colors duration-700" />
+                                    {/* "Read Article" Overlay Button */}
+                                    <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-700 z-30">
+                                        <div className="px-10 py-4 luxury-glass rounded-full border border-white/30 backdrop-blur-md translate-y-10 group-hover:translate-y-0 transition-transform duration-700">
+                                            <span className="text-white uppercase tracking-[0.4em] text-[9px] font-bold">Read Full Article</span>
+                                        </div>
+                                    </div>
+
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-700" />
                                 </div>
-                                <span className="text-orange-accent text-[9px] uppercase tracking-[0.4em] font-bold mb-4 block">Vogue Heritage • 2023</span>
-                                <h4 className="text-2xl text-primary font-serif group-hover:text-orange-accent transition-colors duration-500 mb-4 leading-snug">
-                                    Ranjini Venkataraman: The Woman Weaving Bangalore's Heritage
-                                </h4>
-                                <div className="w-8 h-[1px] bg-primary/20 group-hover:w-full group-hover:bg-orange-accent transition-all duration-700" />
+                                
+                                <div className="flex-grow">
+                                    <div className="flex items-center gap-4 mb-6">
+                                        <div className="w-8 h-[1px] bg-secondary" />
+                                        <span className="text-secondary text-[10px] uppercase tracking-[0.4em] font-bold block">{article.pub}</span>
+                                    </div>
+                                    
+                                    <h4 className="text-2xl lg:text-3xl text-primary font-serif mb-6 leading-[1.2] group-hover:text-secondary transition-colors duration-500">
+                                        {article.title}
+                                    </h4>
+                                </div>
+                                
+                                <div className="w-12 h-[1px] bg-primary/20 group-hover:w-full group-hover:bg-secondary transition-all duration-1000" />
                             </motion.div>
                         ))}
                     </div>

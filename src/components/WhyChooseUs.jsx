@@ -80,24 +80,42 @@ const WhyChooseUs = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 1, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                            className="bg-white p-16 group hover:bg-ivory transition-all duration-1000 relative overflow-hidden"
+                            className="bg-white p-16 lg:p-20 group hover:bg-ivory/50 transition-all duration-1000 relative overflow-hidden flex flex-col h-full"
                         >
-                            <div className="absolute top-0 left-0 w-full h-[2px] bg-orange-accent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left" />
+                            {/* Gold Accent Top Bar */}
+                            <div className="absolute top-0 left-0 w-full h-[3px] bg-gradient-to-r from-secondary/0 via-secondary to-secondary/0 scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 origin-center" />
                             
-                            <div className="mb-12 text-primary/30 group-hover:text-orange-accent transition-colors duration-700">
-                                <value.icon size={48} strokeWidth={0.75} />
+                            {/* Monogram Background */}
+                            <div className="absolute -top-10 -right-10 text-[12rem] font-serif text-primary/[0.02] group-hover:text-secondary/[0.05] transition-all duration-1000 pointer-events-none select-none -rotate-12 group-hover:rotate-0 group-hover:scale-110">
+                                {index + 1}
                             </div>
-                            
-                            <h3 className="text-3xl font-serif text-primary mb-8 group-hover:translate-x-2 transition-transform duration-700">
-                                {value.title}
-                            </h3>
-                            
-                            <p className="text-primary/50 font-light leading-relaxed text-lg">
-                                {value.desc}
-                            </p>
 
-                            <div className="mt-12 pt-12 border-t border-primary/5 opacity-0 group-hover:opacity-100 transition-all duration-700 translate-y-4 group-hover:translate-y-0">
-                                <span className="text-[9px] uppercase tracking-[0.5em] text-secondary font-bold">Uncompromising Quality</span>
+                            <div className="relative z-10 flex-grow">
+                                <div className="mb-14 relative inline-block">
+                                    {/* Icon Backdrop */}
+                                    <div className="absolute inset-0 bg-secondary/5 rounded-full blur-2xl group-hover:bg-secondary/10 transition-colors duration-700" />
+                                    <div className="relative w-16 h-16 flex items-center justify-center border border-secondary/20 rounded-full text-primary/40 group-hover:text-secondary group-hover:border-secondary/40 transition-all duration-700 group-hover:scale-110">
+                                        <value.icon size={32} strokeWidth={1} />
+                                    </div>
+                                </div>
+                                
+                                <h3 className="text-3xl lg:text-4xl font-serif text-primary mb-8 leading-tight group-hover:text-secondary transition-colors duration-700">
+                                    {value.title}
+                                </h3>
+                                
+                                <p className="text-primary/50 font-light leading-relaxed text-lg lg:text-xl group-hover:text-primary transition-colors duration-700">
+                                    {value.desc}
+                                </p>
+                            </div>
+
+                            <div className="mt-16 pt-10 border-t border-primary/5 flex items-center justify-between relative z-10">
+                                <span className="text-[10px] uppercase tracking-[0.4em] text-secondary font-bold opacity-0 group-hover:opacity-100 transition-all duration-700 translate-x-[-10px] group-hover:translate-x-0">
+                                    Pillar {String(index + 1).padStart(2, '0')}
+                                </span>
+                                <div className="flex gap-2">
+                                    <div className="w-1.5 h-1.5 rounded-full bg-secondary/20 group-hover:bg-secondary group-hover:shadow-[0_0_10px_rgba(184,134,11,0.5)] transition-all duration-700" />
+                                    <div className="w-1.5 h-1.5 rounded-full bg-secondary/5" />
+                                </div>
                             </div>
                         </motion.div>
                     ))}

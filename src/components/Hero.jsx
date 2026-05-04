@@ -177,56 +177,7 @@ const Hero = () => {
                                 />
                             </div>
 
-                            {/* Text Content Overlay */}
-                            <div className="absolute inset-0 z-30 flex flex-col items-center justify-center text-center p-6 mt-10">
-                                <motion.span
-                                    key={`subtitle-${currentSlide}`}
-                                    variants={textVariants}
-                                    initial="initial"
-                                    animate="animate"
-                                    exit="exit"
-                                    transition={{ duration: 0.4 }}
-                                    className="text-secondary text-xs md:text-sm uppercase tracking-[0.4em] font-bold mb-4 drop-shadow-lg"
-                                >
-                                    {slides[currentSlide].subtitle}
-                                </motion.span>
-                                
-                                <motion.h1
-                                    key={`title-${currentSlide}`}
-                                    variants={textVariants}
-                                    initial="initial"
-                                    animate="animate"
-                                    exit="exit"
-                                    transition={{ duration: 0.4 }}
-                                    className="text-white font-serif text-5xl md:text-7xl lg:text-9xl mb-6 tracking-tight leading-tight"
-                                >
-                                    {slides[currentSlide].title}
-                                </motion.h1>
-                                
-                                <motion.p
-                                    key={`desc-${currentSlide}`}
-                                    variants={textVariants}
-                                    initial="initial"
-                                    animate="animate"
-                                    exit="exit"
-                                    transition={{ duration: 0.4 }}
-                                    className="text-white/70 max-w-2xl text-sm md:text-lg font-light leading-relaxed px-4 mb-10 italic"
-                                >
-                                    {slides[currentSlide].description}
-                                </motion.p>
-
-                                <motion.div
-                                    key={`cta-${currentSlide}`}
-                                    initial={{ opacity: 0, scale: 0.9 }}
-                                    animate={{ opacity: 1, scale: 1 }}
-                                    transition={{ delay: 0.7 }}
-                                >
-                                    <button className="group relative px-10 py-4 overflow-hidden rounded-full luxury-glass pointer-events-auto">
-                                        <div className="absolute inset-0 bg-secondary/10 translate-y-full group-hover:translate-y-0 transition-transform duration-500" />
-                                        <span className="relative text-white uppercase tracking-widest text-xs font-bold">Explore Heritage</span>
-                                    </button>
-                                </motion.div>
-                            </div>
+                            {/* Text Content Overlay Removed */}
                         </motion.div>
                     </AnimatePresence>
                 </div>
@@ -247,7 +198,6 @@ const Hero = () => {
                         </motion.div>
 
                         <div className="hidden md:flex flex-col items-end gap-3">
-                            <span className="text-secondary uppercase tracking-[0.8em] text-[10px] font-bold">Shardas' Stuti</span>
                             <div className="w-12 h-[1.5px] bg-secondary shadow-[0_0_10px_rgba(184,134,11,0.5)]" />
                         </div>
                     </div>
