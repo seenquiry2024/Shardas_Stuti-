@@ -103,7 +103,7 @@ const Collections = () => {
                         <span className="text-orange-accent uppercase tracking-[1em] text-[10px] font-bold mb-12 block">
                             The Collection Archive
                         </span>
-                        <h2 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif leading-[0.9] mb-16 tracking-tighter">
+                        <h2 className="text-5xl md:text-7xl lg:text-7xl text-primary font-serif leading-[1] mb-16 tracking-tighter">
                             Drapes of <br />
                             <span className="font-display italic gold-gradient">Heritage</span>
                         </h2>

@@ -191,7 +191,7 @@ const Hero = () => {
                                         <span className="text-secondary text-[10px] md:text-xs uppercase tracking-[0.6em] font-bold mb-6 block">
                                             {slides[currentSlide].subtitle}
                                         </span>
-                                        <h1 className="text-5xl md:text-8xl lg:text-7xl text-white font-serif leading-[0.9] tracking-tighter mb-12 drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
+                                        <h1 className="text-4xl md:text-7xl lg:text-6xl text-white font-serif leading-[1] tracking-tighter mb-12 drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
                                             {slides[currentSlide].title.split(' ').map((word, i) => (
                                                 <span key={i} className={i === 1 ? 'font-display italic gold-gradient' : ''}>
                                                     {word}{' '}

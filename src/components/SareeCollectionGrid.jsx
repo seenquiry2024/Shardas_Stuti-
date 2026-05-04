@@ -42,7 +42,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="text-5xl md:text-7xl text-primary font-serif leading-tight max-w-4xl"
+                            className="text-4xl md:text-6xl text-primary font-serif leading-tight max-w-4xl"
                         >
                             Curated <span className="font-display italic text-secondary border-b-2 border-secondary/20">Masterpieces</span>
                         </motion.h2>
@@ -55,17 +55,18 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                     </div>
                 )}
 
-                {/* Fluid & Magnetic Gallery */}
-                <div className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-12 space-y-12">
-                    {displayedSarees.map((saree, index) => (
-                        <motion.div
-                            key={saree.id}
-                            initial={{ opacity: 0, y: 40 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: "-100px" }}
-                            transition={{ duration: 1, delay: (index % 4) * 0.1 }}
-                            className="break-inside-avoid group relative cursor-pointer"
-                        >
+                {/* Centered 3-Column Masterpiece Grid */}
+                <div className="flex justify-center">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-20 max-w-[1200px] w-full justify-items-center">
+                        {displayedSarees.map((saree, index) => (
+                            <motion.div
+                                key={saree.id}
+                                initial={{ opacity: 0, y: 40 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true, margin: "-100px" }}
+                                transition={{ duration: 1, delay: (index % 4) * 0.1 }}
+                                className="group relative cursor-pointer"
+                            >
                             <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-2xl group-hover:-translate-y-2">
                                 {/* Main Image with Scale Effect */}
                                 <div className="relative aspect-[3/4] overflow-hidden bg-white">
@@ -111,6 +112,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                             </div>
                         </motion.div>
                     ))}
+                    </div>
                 </div>
 
                 {isMainPage && (
