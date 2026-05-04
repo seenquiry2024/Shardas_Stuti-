@@ -31,7 +31,7 @@ const offeringCategories = [
     {
         title: "Silk-Cotton Sarees",
         tagline: "Where Tradition Meets Ease",
-        desc: "The perfect balance of sheen and softness—crafted for versatility and grace. A rhythmic blend of two worlds.",
+        desc: "The perfect balance of sheen and softness-crafted for versatility and grace. A rhythmic blend of two worlds.",
         image: PLACEHOLDER_IMAGE,
         icon: Sparkles,
         price: "Elegant Blend"
@@ -39,7 +39,7 @@ const offeringCategories = [
     {
         title: "Kalamkari Sarees",
         tagline: "Stories Painted in Every Drape",
-        desc: "Handcrafted with myth, art, and soul—where every motif speaks a tale of ancient heritage.",
+        desc: "Handcrafted with myth, art, and soul-where every motif speaks a tale of ancient heritage.",
         image: PLACEHOLDER_IMAGE,
         icon: Sparkles,
         price: "Hand-Painted Art"
@@ -47,20 +47,20 @@ const offeringCategories = [
 ];
 
 const specializedTypes = [
-    { name: "Ikat Sarees", tagline: "Woven in Precision, Dyed in Spirit", desc: "A rhythmic dance of threads and patterns—bold, timeless, and unmistakably you." },
-    { name: "Maheshwari Sarees", tagline: "Grace in Geometry, Heritage in Weave", desc: "Light as air, regal in feel—where tradition meets understated elegance." },
+    { name: "Ikat Sarees", tagline: "Woven in Precision, Dyed in Spirit", desc: "A rhythmic dance of threads and patterns-bold, timeless, and unmistakably you." },
+    { name: "Maheshwari Sarees", tagline: "Grace in Geometry, Heritage in Weave", desc: "Light as air, regal in feel-where tradition meets understated elegance." },
     { name: "Semi Tussar Sarees", tagline: "Raw Elegance, Refined Charm", desc: "The rustic beauty of Tussar, softened for everyday sophistication." },
-    { name: "Semi Linen Sarees", tagline: "Breezy Drapes with a Touch of Luxe", desc: "Cool, contemporary, and effortlessly graceful—linen reimagined." },
-    { name: "Village Cotton Sarees", tagline: "Rooted in Earth, Woven with Heart", desc: "Simple, soulful, and full of character—sarees that feel like home." },
-    { name: "Tribal Sarees", tagline: "Echoes of Ancestry, Threads of Identity", desc: "Bold motifs and earthy tones—crafted by communities, worn with pride." },
-    { name: "Semi Banarasi Sarees", tagline: "Banaras, Lightly Whispered", desc: "The shimmer of tradition in a lighter weave—perfect for celebration." }
+    { name: "Semi Linen Sarees", tagline: "Breezy Drapes with a Touch of Luxe", desc: "Cool, contemporary, and effortlessly graceful-linen reimagined." },
+    { name: "Village Cotton Sarees", tagline: "Rooted in Earth, Woven with Heart", desc: "Simple, soulful, and full of character-sarees that feel like home." },
+    { name: "Tribal Sarees", tagline: "Echoes of Ancestry, Threads of Identity", desc: "Bold motifs and earthy tones-crafted by communities, worn with pride." },
+    { name: "Semi Banarasi Sarees", tagline: "Banaras, Lightly Whispered", desc: "The shimmer of tradition in a lighter weave-perfect for celebration." }
 ];
 
 const occasionCategories = [
     {
         title: "Bridal Collection",
         tagline: "Woven for the Moment She Becomes a Queen",
-        desc: "Celebrate your big day in grandeur with our luxurious silk sarees—think opulent Kanjeevarams and radiant Paithanis. Each piece is crafted to make you feel regal, cherished, and unforgettable.",
+        desc: "Celebrate your big day in grandeur with our luxurious silk sarees-think opulent Kanjeevarams and radiant Paithanis. Each piece is crafted to make you feel regal, cherished, and unforgettable.",
         icon: Sparkles,
         image: PLACEHOLDER_IMAGE
     },
@@ -75,7 +75,7 @@ const occasionCategories = [
     {
         title: "Casual Wear",
         tagline: "Effortless Charm, Everyday Grace",
-        desc: "Light, breathable, and full of personality—sarees that move with your rhythm. Lightweight cottons and soft silk-cottons offer effortless charm for relaxed days and spontaneous outings.",
+        desc: "Light, breathable, and full of personality-sarees that move with your rhythm. Lightweight cottons and soft silk-cottons offer effortless charm for relaxed days and spontaneous outings.",
         icon: Heart,
         image: PLACEHOLDER_IMAGE
     },
@@ -131,7 +131,7 @@ const Collections = () => {
                             </span>
                         </h2>
                         <p className="text-primary/50 font-light text-lg lg:text-2xl leading-relaxed border-l-4 border-secondary pl-8 lg:pl-12 max-w-3xl">
-                            Step into a world woven with heritage. At Shardas’ Stuti, we curate sarees that honour the rich tapestry of Indian culture—from regal silks to earthy cottons.
+                            Step into a world woven with heritage. At Shardas’ Stuti, we curate sarees that honour the rich tapestry of Indian culture-from regal silks to earthy cottons.
                         </p>
                     </motion.div>
                 </div>

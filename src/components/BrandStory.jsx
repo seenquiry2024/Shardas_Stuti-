@@ -101,10 +101,10 @@ const BrandStory = () => {
                             
                             <div className="space-y-12 text-primary/60 font-light leading-[1.9] text-xl font-sans mb-20">
                                 <p>
-                                    At Shardas’ Stuti, sarees aren’t just garments—they’re memories, milestones, and masterpieces. For <span className="text-primary font-medium">35 years</span>, we’ve been on a journey that began with a single thread of passion and grew into a tapestry of tradition, craftsmanship, and community.
+                                    At Shardas’ Stuti, sarees aren’t just garments-they’re memories, milestones, and masterpieces. For <span className="text-primary font-medium">35 years</span>, we’ve been on a journey that began with a single thread of passion and grew into a tapestry of tradition, craftsmanship, and community.
                                 </p>
                                 <p>
-                                    It all started in a small corner of Bangalore, where our mother, <span className="text-primary font-medium italic">Ranjini Venkataraman</span>, a saree enthusiast with an eye for detail and a heart full of heritage—opened the doors to a boutique that would become a haven for lovers of Indian textiles. What began as a modest collection of handpicked sarees soon evolved into a lifelong pursuit of understanding the soul of the saree.
+                                    It all started in a small corner of Bangalore, where our mother, <span className="text-primary font-medium italic">Ranjini Venkataraman</span>, a saree enthusiast with an eye for detail and a heart full of heritage-opened the doors to a boutique that would become a haven for lovers of Indian textiles. What began as a modest collection of handpicked sarees soon evolved into a lifelong pursuit of understanding the soul of the saree.
                                 </p>
                                 <p>
                                     From early morning visits to weaving clusters, to long conversations with artisans in Tamil Nadu, every saree in our boutique has been chosen with care, respect, and a deep appreciation for the hands that made it.
@@ -113,7 +113,7 @@ const BrandStory = () => {
                                 <div className="luxury-glass p-14 relative overflow-hidden group rounded-sm mt-16 border-l-4 border-orange-accent">
                                     <Quote className="absolute top-8 right-8 text-orange-accent/5 group-hover:text-orange-accent/10 transition-colors" size={64} strokeWidth={1} />
                                     <p className="font-serif italic text-2xl md:text-3xl text-primary mb-10 relative z-10 leading-relaxed pr-10">
-                                        “I still remember the first saree I sold—a rich maroon silk with a gold border. The customer wore it to her daughter’s wedding, and came back years later to tell me how many compliments she received. That moment stayed with me. It reminded me that sarees aren’t just fabric—they’re part of someone’s story."
+                                        “I still remember the first saree I sold-a rich maroon silk with a gold border. The customer wore it to her daughter’s wedding, and came back years later to tell me how many compliments she received. That moment stayed with me. It reminded me that sarees aren’t just fabric-they’re part of someone’s story."
                                     </p>
                                     <div className="flex flex-col relative z-10">
                                         <span className="text-xs uppercase tracking-widest font-bold text-secondary">Ranjini Venkataraman</span>
@@ -127,7 +127,7 @@ const BrandStory = () => {
                                 </div>
 
                                 <p className="text-primary/70 italic text-lg border-t border-primary/5 pt-12">
-                                    "Over the years, I’ve met brides, mothers, daughters, and grandmothers who’ve shared their lives with us through the sarees they chose. That’s what keeps us going—the joy of being part of something meaningful, something timeless.”
+                                    "Over the years, I’ve met brides, mothers, daughters, and grandmothers who’ve shared their lives with us through the sarees they chose. That’s what keeps us going-the joy of being part of something meaningful, something timeless.”
                                 </p>
                             </div>
 

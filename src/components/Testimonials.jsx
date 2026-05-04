@@ -39,7 +39,7 @@ const Testimonials = () => {
                         <Quote className="absolute top-8 right-8 text-orange-accent opacity-20" size={64} strokeWidth={1} />
                         <span className="text-orange-accent uppercase tracking-[0.4em] text-[10px] font-bold mb-6 block">The Founder's Note</span>
                         <p className="text-2xl md:text-3xl font-serif text-primary italic leading-relaxed mb-10">
-                            "I still remember the first saree I sold—a rich maroon silk with a gold border. The customer wore it to her daughter’s wedding, and came back years later to tell me how many compliments she received. It reminded me that sarees aren’t just fabric—they’re part of someone’s story."
+                            "I still remember the first saree I sold-a rich maroon silk with a gold border. The customer wore it to her daughter’s wedding, and came back years later to tell me how many compliments she received. It reminded me that sarees aren’t just fabric-they’re part of someone’s story."
                         </p>
                         <div className="flex items-center gap-6">
                             <div className="w-16 h-16 rounded-full overflow-hidden bg-primary/10">
@@ -73,7 +73,7 @@ const Testimonials = () => {
                                 >
                                     <p className="text-primary/70 font-light leading-relaxed mb-6 italic text-lg">"{t.text}"</p>
                                     <div className="flex justify-between items-center">
-                                        <h5 className="font-serif text-primary text-xl">— {t.name}</h5>
+                                        <h5 className="font-serif text-primary text-xl">- {t.name}</h5>
                                         <span className="text-[10px] uppercase tracking-widest text-secondary">{t.location}</span>
                                     </div>
                                 </motion.div>
