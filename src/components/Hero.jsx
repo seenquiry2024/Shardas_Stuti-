@@ -188,7 +188,7 @@ const Hero = () => {
                                         transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
                                         className="mb-10"
                                     >
-                                        <span className="text-secondary text-[10px] md:text-xs uppercase tracking-[0.6em] font-bold mb-6 block">
+                                        <span className="text-secondary text-[15px] md:text-xs uppercase tracking-[0.6em] font-bold mb-6 block">
                                             {slides[currentSlide].subtitle}
                                         </span>
                                         <h1 className="text-4xl md:text-6xl text-white font-serif leading-tight tracking-tight mb-12 drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
@@ -220,7 +220,7 @@ const Hero = () => {
                         >
                             <span className="text-secondary text-sm md:text-lg font-serif italic">0{currentSlide + 1}</span>
                             <div className="w-12 md:w-20 h-[1px] bg-secondary/40" />
-                            <span className="text-white/40 text-[9px] md:text-[12px] uppercase tracking-widest font-bold">0{slides.length}</span>
+                            <span className="text-white/40 text-[14px] md:text-[14px] uppercase tracking-widest font-bold">0{slides.length}</span>
                         </motion.div>
 
                         <div className="hidden md:flex flex-col items-end gap-3">

@@ -1,11 +1,14 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Quote } from 'lucide-react';
-import { PLACEHOLDER_IMAGE } from '../constants/images';
+import { PLACEHOLDER_IMAGE, FOUNDER_IMAGE } from '../constants/images';
 
 const BrandStory = () => {
     return (
-        <section id="story" className="py-56 bg-ivory overflow-hidden relative ethnic-pattern">
+        <section id="story" className="py-24 bg-ivory overflow-hidden relative ethnic-pattern">
+            {/* Background Pattern Layer */}
+            <div className="absolute inset-0 bg-pattern-dots pointer-events-none" />
+
             {/* Background Decorative Mandala */}
             <div className="absolute top-1/2 right-0 -translate-y-1/2 w-[60%] aspect-square opacity-[0.03] pointer-events-none select-none">
                 <svg viewBox="0 0 100 100" className="w-full h-full fill-secondary">
@@ -19,7 +22,7 @@ const BrandStory = () => {
             </div>
 
             <div className="max-width relative z-10">
-                <div className="flex flex-col lg:flex-row gap-32 lg:gap-48 items-center">
+                <div className="flex flex-col lg:flex-row gap-16 lg:gap-24 items-center">
                     
                     {/* Left: Multilayered Image Composition */}
                     <div className="lg:w-1/2 relative w-full px-10 lg:px-0">
@@ -28,33 +31,19 @@ const BrandStory = () => {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-                            className="relative z-10 aspect-[3/4] rounded-sm overflow-hidden shadow-[0_50px_100px_-20px_rgba(74,4,4,0.2)]"
+                            className="relative z-10 aspect-[2/3] rounded-sm overflow-hidden shadow-[0_50px_100px_-20px_rgba(74,4,4,0.15)] bg-white p-6"
                         >
                             <img 
-                                src={PLACEHOLDER_IMAGE} 
+                                src={FOUNDER_IMAGE} 
                                 alt="Founder Ranjini Venkataraman" 
-                                className="w-full h-full object-cover grayscale brightness-90 hover:brightness-100 transition-all duration-[2s]"
+                                className="w-full h-full object-cover transition-all duration-[2s]"
                             />
-                            <div className="absolute inset-0 bg-primary/10 mix-blend-overlay" />
                         </motion.div>
 
-                        {/* Floating Detail Overlay */}
-                        <motion.div 
-                            initial={{ opacity: 0, x: 60 }}
-                            whileInView={{ opacity: 1, x: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 1.5, delay: 0.6 }}
-                            className="absolute -top-16 -right-16 w-56 h-72 border-[12px] border-white rounded-sm overflow-hidden z-20 hidden lg:block shadow-2xl"
-                        >
-                            <img 
-                                src={PLACEHOLDER_IMAGE} 
-                                alt="Saree Weaving Detail" 
-                                className="w-full h-full object-cover"
-                            />
-                        </motion.div>
+
 
                         {/* Vertical Heritage Tag */}
-                        <div className="absolute -bottom-24 -left-12 text-[9px] uppercase tracking-[1.2em] text-primary/30 font-bold rotate-90 origin-left select-none whitespace-nowrap">
+                        <div className="absolute -bottom-24 -left-12 text-[14px] uppercase tracking-[1.2em] text-primary/30 font-bold rotate-90 origin-left select-none whitespace-nowrap">
                             A LEGACY WOVEN IN SAREES
                         </div>
                     </div>
@@ -69,7 +58,7 @@ const BrandStory = () => {
                         >
                             <div className="flex items-center gap-6 mb-10">
                                 <div className="w-12 h-[1px] bg-orange-accent" />
-                                <span className="text-orange-accent uppercase tracking-[0.6em] text-[10px] font-bold">
+                                <span className="text-orange-accent uppercase tracking-[0.6em] text-[15px] font-bold">
                                     Our Story
                                 </span>
                             </div>
@@ -139,14 +128,14 @@ const BrandStory = () => {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-                    className="mt-56 pt-40 border-t border-primary/5"
+                    className="mt-16 pt-16 border-t border-primary/5"
                 >
                     <div className="flex flex-col md:flex-row items-end justify-between mb-24 gap-10">
                         <div className="max-w-2xl">
-                            <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold mb-6 block">Press & Media</span>
+                            <span className="text-secondary uppercase tracking-[0.5em] text-[15px] font-bold mb-6 block">Press & Media</span>
                             <h3 className="text-4xl md:text-6xl text-primary font-serif">Articles that Speak <br /><span className="italic gold-gradient font-display">About Me</span></h3>
                         </div>
-                        <p className="text-primary/40 text-[10px] uppercase tracking-[0.3em] font-bold pb-4">Featured Publications</p>
+                        <p className="text-primary/40 text-[15px] uppercase tracking-[0.3em] font-bold pb-4">Featured Publications</p>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-16">
@@ -167,7 +156,7 @@ const BrandStory = () => {
                                     {/* Magazine Header Overlay */}
                                     <div className="absolute top-0 left-0 w-full p-8 z-20 flex justify-between items-start">
                                         <div className="flex flex-col gap-1">
-                                            <span className="text-white text-[10px] uppercase tracking-[0.3em] font-bold drop-shadow-md">Issue No. {String(index + 1).padStart(2, '0')}</span>
+                                            <span className="text-white text-[15px] uppercase tracking-[0.3em] font-bold drop-shadow-md">Issue No. {String(index + 1).padStart(2, '0')}</span>
                                             <span className="text-white/60 text-[8px] uppercase tracking-widest drop-shadow-md">{article.date}</span>
                                         </div>
                                         <div className="w-10 h-10 rounded-full luxury-glass flex items-center justify-center text-white border-white/20">
@@ -177,7 +166,7 @@ const BrandStory = () => {
 
                                     {/* Publication Label - Vertical */}
                                     <div className="absolute bottom-12 left-8 z-20 origin-bottom-left rotate-[-90deg] translate-y-full pb-2">
-                                        <span className="text-white text-[9px] uppercase tracking-[0.8em] font-bold opacity-40 group-hover:opacity-100 transition-opacity duration-700 whitespace-nowrap">
+                                        <span className="text-white text-[14px] uppercase tracking-[0.8em] font-bold opacity-40 group-hover:opacity-100 transition-opacity duration-700 whitespace-nowrap">
                                             {article.pub}
                                         </span>
                                     </div>
@@ -191,7 +180,7 @@ const BrandStory = () => {
                                     {/* "Read Article" Overlay Button */}
                                     <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-700 z-30">
                                         <div className="px-10 py-4 luxury-glass rounded-full border border-white/30 backdrop-blur-md translate-y-10 group-hover:translate-y-0 transition-transform duration-700">
-                                            <span className="text-white uppercase tracking-[0.4em] text-[9px] font-bold">Read Full Article</span>
+                                            <span className="text-white uppercase tracking-[0.4em] text-[14px] font-bold">Read Full Article</span>
                                         </div>
                                     </div>
 
@@ -201,7 +190,7 @@ const BrandStory = () => {
                                 <div className="flex-grow">
                                     <div className="flex items-center gap-4 mb-6">
                                         <div className="w-8 h-[1px] bg-secondary" />
-                                        <span className="text-secondary text-[10px] uppercase tracking-[0.4em] font-bold block">{article.pub}</span>
+                                        <span className="text-secondary text-[15px] uppercase tracking-[0.4em] font-bold block">{article.pub}</span>
                                     </div>
                                     
                                     <h4 className="text-2xl lg:text-3xl text-primary font-serif mb-6 leading-[1.2] group-hover:text-secondary transition-colors duration-500">

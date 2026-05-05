@@ -25,6 +25,7 @@ const Navbar = () => {
     const navLinks = [
         { name: 'Our Story', href: '#story' },
         { name: 'Offerings', href: '#collections' },
+        { name: 'Gallery', href: '#curated-masterpieces' },
         { name: 'Contact', href: '#contact' },
     ];
 
@@ -45,7 +46,7 @@ const Navbar = () => {
                                 <a 
                                     key={link.name} 
                                     href={link.href} 
-                                    className={`text-[9px] uppercase tracking-[0.4em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
+                                    className={`text-[15px] uppercase tracking-[0.4em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
                                 >
                                     {link.name}
                                 </a>
@@ -79,7 +80,7 @@ const Navbar = () => {
                                 <a 
                                     key={link.name} 
                                     href={link.href} 
-                                    className={`text-[9px] uppercase tracking-[0.4em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
+                                    className={`text-[15px] uppercase tracking-[0.4em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
                                 >
                                     {link.name}
                                 </a>

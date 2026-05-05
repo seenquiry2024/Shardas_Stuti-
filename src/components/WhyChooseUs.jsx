@@ -2,121 +2,114 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Gem, ShieldCheck, Heart, Scroll } from 'lucide-react';
 
-const values = [
+const pillars = [
     { 
+        id: "01",
         icon: Gem, 
-        title: "35 Years of Expertise", 
-        desc: "Over three decades of trusted relationships and expertise in the soul of Indian textiles." 
+        title: "Expertise", 
+        subtitle: "35 Years of Mastery",
+        desc: "Over three decades of trusted relationships and expertise in the soul of Indian textiles. A legacy that understands every thread." 
     },
     { 
+        id: "02",
         icon: Scroll, 
-        title: "Direct Artisan Ties", 
-        desc: "Direct partnerships with artisans and weavers across South India, ensuring ethical authenticity." 
+        title: "Authenticity", 
+        subtitle: "Direct Artisan Ties",
+        desc: "Direct partnerships with artisans and weavers across South India, ensuring ethical authenticity and preservation of craft." 
     },
     { 
+        id: "03",
         icon: Heart, 
-        title: "Personalised Service", 
-        desc: "Expert styling guidance to help you find the drape that perfectly speaks to your story." 
+        title: "Styling", 
+        subtitle: "Personalised Service",
+        desc: "Expert styling guidance to help you find the drape that perfectly speaks to your story. We curate for your unique personality." 
     },
     { 
+        id: "04",
         icon: ShieldCheck, 
-        title: "Uncompromising Quality", 
-        desc: "Ethical sourcing and rigorous quality assurance for every masterpiece in our collection." 
+        title: "Quality", 
+        subtitle: "Uncompromising Standards",
+        desc: "Ethical sourcing and rigorous quality assurance for every masterpiece in our collection. Only the finest drapes make the cut." 
     },
 ];
 
 const WhyChooseUs = () => {
     return (
-        <section className="py-24 lg:py-56 bg-white relative overflow-hidden">
-            {/* Watermark */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30vw] lg:text-[20vw] font-serif text-primary/[0.01] pointer-events-none select-none uppercase tracking-tighter">
-                Aesthete
+        <section className="py-40 bg-white relative overflow-hidden">
+            {/* Background Architectural Layer */}
+            <div className="absolute inset-0 bg-architectural-grid pointer-events-none opacity-[0.03]" />
+            
+            {/* Large Floating Watermark */}
+            <div className="absolute top-1/2 left-0 -translate-y-1/2 text-[20vw] font-serif text-primary/[0.01] pointer-events-none select-none uppercase tracking-[-0.05em] leading-none -rotate-90 origin-left">
+                Foundations
             </div>
 
-            <div className="max-width relative z-10 px-6 md:px-0">
-                <div className="text-center mb-20 lg:mb-32">
+            <div className="max-width relative z-10 px-6 md:px-12">
+                {/* Header: Centered & Authoritative */}
+                <div className="text-center mb-32">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         className="flex flex-col items-center"
                     >
-                        <span className="text-orange-accent uppercase tracking-[0.6em] text-[8px] lg:text-[10px] font-bold mb-6 lg:mb-8">
-                            🤝 Why Choose Us
-                        </span>
-                        <h2 className="text-4xl md:text-6xl lg:text-8xl text-primary font-serif leading-tight">
-                            <span className="block overflow-hidden pb-2">
-                                <motion.span 
-                                    initial={{ y: "100%" }}
-                                    whileInView={{ y: 0 }}
-                                    viewport={{ once: true }}
-                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-                                    className="block"
-                                >
-                                    The Pillars of
-                                </motion.span>
-                            </span>
-                            <span className="block overflow-hidden">
-                                <motion.span 
-                                    initial={{ y: "100%" }}
-                                    whileInView={{ y: 0 }}
-                                    viewport={{ once: true }}
-                                    transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-                                    className="font-display italic text-secondary block"
-                                >
-                                    Trust & Heritage
-                                </motion.span>
-                            </span>
+                        <span className="text-secondary uppercase tracking-[0.8em] text-[15px] font-bold mb-10">Our Philosophy</span>
+                        <h2 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif leading-tight">
+                            The Pillars of <span className="italic font-display gold-gradient">Heritage</span>
                         </h2>
-                        <div className="w-12 lg:w-16 h-[1px] bg-primary/10 mt-8 lg:mt-12" />
+                        <div className="w-20 h-[1px] bg-secondary/30 mt-16" />
                     </motion.div>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-primary/5 border border-primary/5">
-                    {values.map((value, index) => (
+                {/* The Pillars: Architectural Grid */}
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-primary/5">
+                    {pillars.map((pillar, index) => (
                         <motion.div
-                            key={value.title}
-                            initial={{ opacity: 0, y: 30 }}
+                            key={pillar.id}
+                            initial={{ opacity: 0, y: 40 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 1, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                            className="bg-white p-16 lg:p-20 group hover:bg-ivory/50 transition-all duration-1000 relative overflow-hidden flex flex-col h-full"
+                            transition={{ duration: 1.2, delay: index * 0.15, ease: [0.16, 1, 0.3, 1] }}
+                            className={`group relative py-20 px-12 lg:px-16 border-b lg:border-b-0 border-primary/5 hover:bg-ivory transition-colors duration-1000 cursor-default
+                                ${index < 3 ? 'lg:border-r' : ''}`}
                         >
-                            {/* Gold Accent Top Bar */}
-                            <div className="absolute top-0 left-0 w-full h-[3px] bg-gradient-to-r from-secondary/0 via-secondary to-secondary/0 scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 origin-center" />
-                            
-                            {/* Monogram Background */}
-                            <div className="absolute -top-10 -right-10 text-[12rem] font-serif text-primary/[0.02] group-hover:text-secondary/[0.05] transition-all duration-1000 pointer-events-none select-none -rotate-12 group-hover:rotate-0 group-hover:scale-110">
-                                {index + 1}
+                            {/* Pillar Number - Vertical */}
+                            <div className="absolute top-20 right-8 overflow-hidden">
+                                <motion.span 
+                                    className="block text-6xl font-serif text-primary/5 group-hover:text-secondary/20 transition-colors duration-700 select-none"
+                                >
+                                    {pillar.id}
+                                </motion.span>
                             </div>
 
-                            <div className="relative z-10 flex-grow">
-                                <div className="mb-14 relative inline-block">
-                                    {/* Icon Backdrop */}
-                                    <div className="absolute inset-0 bg-secondary/5 rounded-full blur-2xl group-hover:bg-secondary/10 transition-colors duration-700" />
-                                    <div className="relative w-16 h-16 flex items-center justify-center border border-secondary/20 rounded-full text-primary/40 group-hover:text-secondary group-hover:border-secondary/40 transition-all duration-700 group-hover:scale-110">
-                                        <value.icon size={32} strokeWidth={1} />
+                            {/* Content Composition */}
+                            <div className="relative z-10 space-y-10 h-full flex flex-col">
+                                <div className="space-y-6">
+                                    <div className="flex items-center gap-4">
+                                        <div className="p-3 bg-secondary/5 rounded-full group-hover:bg-secondary/10 transition-colors">
+                                            <pillar.icon size={20} strokeWidth={1} className="text-secondary" />
+                                        </div>
+                                        <span className="text-secondary uppercase tracking-[0.4em] text-[13px] font-bold">{pillar.title}</span>
                                     </div>
+                                    
+                                    <h3 className="text-3xl font-serif text-primary leading-tight group-hover:text-secondary transition-colors duration-700">
+                                        {pillar.subtitle}
+                                    </h3>
                                 </div>
-                                
-                                <h3 className="text-3xl lg:text-4xl font-serif text-primary mb-8 leading-tight group-hover:text-secondary transition-colors duration-700">
-                                    {value.title}
-                                </h3>
-                                
-                                <p className="text-primary/50 font-light leading-relaxed text-lg lg:text-xl group-hover:text-primary transition-colors duration-700">
-                                    {value.desc}
-                                </p>
+
+                                <div className="flex-grow">
+                                    <p className="text-primary/50 font-light text-lg leading-relaxed font-serif italic">
+                                        {pillar.desc}
+                                    </p>
+                                </div>
+
+                                <div className="pt-10">
+                                    <div className="w-8 h-[1px] bg-primary/20 group-hover:w-full group-hover:bg-secondary transition-all duration-1000" />
+                                </div>
                             </div>
 
-                            <div className="mt-16 pt-10 border-t border-primary/5 flex items-center justify-between relative z-10">
-                                <span className="text-[10px] uppercase tracking-[0.4em] text-secondary font-bold opacity-0 group-hover:opacity-100 transition-all duration-700 translate-x-[-10px] group-hover:translate-x-0">
-                                    Pillar {String(index + 1).padStart(2, '0')}
-                                </span>
-                                <div className="flex gap-2">
-                                    <div className="w-1.5 h-1.5 rounded-full bg-secondary/20 group-hover:bg-secondary group-hover:shadow-[0_0_10px_rgba(184,134,11,0.5)] transition-all duration-700" />
-                                    <div className="w-1.5 h-1.5 rounded-full bg-secondary/5" />
-                                </div>
-                            </div>
+                            {/* Interactive Hover Accent */}
+                            <div className="absolute inset-0 bg-gradient-to-b from-secondary/[0.02] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000 pointer-events-none" />
                         </motion.div>
                     ))}
                 </div>

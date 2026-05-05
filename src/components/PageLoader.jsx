@@ -62,7 +62,7 @@ const PageLoader = () => {
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
                             transition={{ delay: 0.8, duration: 1 }}
-                            className="text-[9px] uppercase tracking-[1em] text-secondary mt-8 font-bold"
+                            className="text-[14px] uppercase tracking-[1em] text-secondary mt-8 font-bold"
                         >
                             Woven with Heritage
                         </motion.span>

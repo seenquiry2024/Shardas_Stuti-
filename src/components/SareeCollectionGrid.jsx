@@ -8,7 +8,6 @@ const sarees = Array.from({ length: 25 }, (_, i) => ({
     id: i + 1,
     name: `Exquisite Saree ${String(i + 1).padStart(2, '0')}`,
     category: i % 2 === 0 ? "Silk Heritage" : "Artisan Cotton",
-    price: `₹${(15000 + (i * 1250)).toLocaleString()}`,
     image: PLACEHOLDER_IMAGE
 }));
 
@@ -17,7 +16,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
     const isMainPage = limit < 25;
 
     return (
-        <section id="full-collection" className="py-20 lg:py-32 bg-ivory/20 relative overflow-hidden">
+        <section id="curated-masterpieces" className="py-16 lg:py-24 bg-ivory/20 relative overflow-hidden">
             {/* Artistic Watermark */}
             <div className="absolute top-20 left-1/2 -translate-x-1/2 text-[15vw] font-serif text-primary/[0.03] select-none pointer-events-none z-0 whitespace-nowrap">
                 MASTERPIECE
@@ -25,7 +24,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
 
             <div className="max-width px-6 md:px-12 relative z-10">
                 {isMainPage && (
-                    <div className="mb-24 flex flex-col items-center text-center gap-8">
+                    <div className="mb-16 flex flex-col items-center text-center gap-6">
                         <motion.div
                             initial={{ opacity: 0, y: 10 }}
                             whileInView={{ opacity: 1, y: 0 }}
@@ -33,7 +32,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                             className="flex items-center gap-4"
                         >
                             <div className="w-12 h-[1px] bg-secondary/30" />
-                            <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold">
+                            <span className="text-secondary uppercase tracking-[0.5em] text-[15px] font-bold">
                                 The Signature Archive
                             </span>
                             <div className="w-12 h-[1px] bg-secondary/30" />
@@ -49,7 +48,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                         
                         <div className="flex gap-10 border-b border-primary/5 pb-4 mt-4">
                             {["All", "Silks", "Cottons", "Heritage"].map((f, i) => (
-                                <button key={f} className={`text-[9px] uppercase tracking-[0.3em] font-bold ${i === 0 ? 'text-primary' : 'text-primary/30'}`}>{f}</button>
+                                <button key={f} className={`text-[14px] uppercase tracking-[0.3em] font-bold ${i === 0 ? 'text-primary' : 'text-primary/30'}`}>{f}</button>
                             ))}
                         </div>
                     </div>
@@ -73,13 +72,13 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                     <img 
                                         src={saree.image} 
                                         alt={saree.name} 
-                                        className="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-110" 
+                                        className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-110" 
                                     />
                                     
                                     {/* Cinematic Overlay: Reveal from Bottom */}
                                     <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700 flex flex-col justify-end p-10">
                                         <div className="translate-y-10 group-hover:translate-y-0 transition-all duration-700 delay-100">
-                                            <span className="text-secondary text-[9px] uppercase tracking-[0.5em] font-bold mb-4 block">
+                                            <span className="text-secondary text-[14px] uppercase tracking-[0.5em] font-bold mb-4 block">
                                                 {saree.category}
                                             </span>
                                             <h3 className="text-white font-serif text-2xl mb-6 leading-tight">
@@ -87,8 +86,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                             </h3>
                                             <div className="flex items-center justify-between pt-6 border-t border-white/10">
                                                 <div className="flex flex-col">
-                                                    <span className="text-white/40 text-[8px] uppercase tracking-widest mb-1">Investment</span>
-                                                    <span className="text-secondary font-serif text-xl">{saree.price}</span>
+                                                    <span className="text-white/40 text-[12px] uppercase tracking-widest mb-1">Handcrafted with Love</span>
                                                 </div>
                                                 <div className="w-12 h-12 rounded-full border border-secondary/30 flex items-center justify-center group-hover:bg-secondary transition-all duration-500">
                                                     <ArrowRight size={18} className="text-secondary group-hover:text-primary transition-colors" />
@@ -106,9 +104,8 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                             <div className="mt-6 flex justify-between items-start opacity-100 group-hover:opacity-0 transition-opacity duration-500 px-2">
                                 <div>
                                     <h4 className="text-primary font-serif text-lg">{saree.name}</h4>
-                                    <p className="text-primary/30 text-[9px] uppercase tracking-[0.3em] mt-1">{saree.category}</p>
+                                    <p className="text-primary/30 text-[14px] uppercase tracking-[0.3em] mt-1">{saree.category}</p>
                                 </div>
-                                <span className="text-secondary font-serif italic text-base">{saree.price}</span>
                             </div>
                         </motion.div>
                     ))}
@@ -116,13 +113,13 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                 </div>
 
                 {isMainPage && (
-                    <div className="mt-32 text-center">
+                    <div className="mt-16 text-center">
                         <Link 
                             to="/archive"
                             className="group relative inline-block px-20 py-6 border border-primary/10 overflow-hidden"
                         >
                             <div className="absolute inset-0 bg-primary translate-y-full group-hover:translate-y-0 transition-transform duration-700" />
-                            <span className="relative text-primary group-hover:text-white uppercase tracking-[0.6em] text-[10px] font-bold transition-colors">
+                            <span className="relative text-primary group-hover:text-white uppercase tracking-[0.6em] text-[15px] font-bold transition-colors">
                                 View All
                             </span>
                         </Link>

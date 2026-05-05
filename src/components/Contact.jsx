@@ -1,116 +1,144 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, MessageSquare, ArrowRight } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Instagram, ArrowUpRight } from 'lucide-react';
 
 const Contact = () => {
     return (
-        <section id="contact" className="py-40 bg-white relative overflow-hidden">
-            {/* Background Text */}
-            <div className="absolute top-10 lg:top-20 left-0 w-full text-[15vw] lg:text-[20vw] font-serif text-primary/[0.02] select-none pointer-events-none whitespace-nowrap leading-none">
-                STUTI • SHARADA • STUTI
-            </div>
-
-            <div className="max-width px-6 md:px-12 relative z-10">
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-20 items-start">
-                    {/* Info Side */}
-                    <div className="lg:col-span-5">
-                        <motion.span 
-                            initial={{ opacity: 0, x: -20 }}
+        <section id="contact" className="py-32 bg-white relative overflow-hidden">
+            {/* Background Architectural Grid */}
+            <div className="absolute inset-0 bg-architectural-grid opacity-[0.03] pointer-events-none" />
+            
+            <div className="max-width relative z-10 px-6 md:px-12">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-20 items-stretch">
+                    
+                    {/* Left: Contact Info & Poetic Narrative */}
+                    <div className="lg:col-span-5 flex flex-col justify-center space-y-16">
+                        <motion.div
+                            initial={{ opacity: 0, x: -30 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
-                            className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold mb-8 block"
                         >
-                            The Heritage Desk
-                        </motion.span>
-                        <motion.h2 
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            className="text-4xl md:text-6xl lg:text-7xl text-primary font-serif mb-10 lg:mb-12 leading-[1.1]"
-                        >
-                            Connect <br />
-                            <span className="font-display italic text-secondary">With Us</span>
-                        </motion.h2>
-                        
-                        <div className="space-y-12">
-                            <motion.div 
-                                initial={{ opacity: 0, y: 10 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true }}
-                                transition={{ delay: 0.2 }}
-                                className="flex items-start gap-8 group"
-                            >
-                                <div className="text-secondary mt-1">
-                                    <MapPin size={24} strokeWidth={1} />
+                            <span className="text-secondary uppercase tracking-[0.8em] text-[15px] font-bold mb-10 block">Visit the Atelier</span>
+                            <h2 className="text-5xl md:text-7xl text-primary font-serif leading-tight mb-8">
+                                Where Tradition <span className="italic font-display gold-gradient">Meets You</span>
+                            </h2>
+                            <p className="text-primary/50 font-light text-xl leading-relaxed font-serif italic max-w-lg">
+                                "Our doors are always open to those who seek the stories woven into every thread. Come, experience the drape of heritage in person."
+                            </p>
+                        </motion.div>
+
+                        <div className="space-y-10">
+                            <div className="flex gap-8 group cursor-default">
+                                <div className="w-12 h-12 rounded-full border border-primary/10 flex items-center justify-center group-hover:bg-secondary group-hover:border-secondary transition-all duration-500">
+                                    <MapPin size={20} strokeWidth={1} className="text-primary group-hover:text-white transition-colors" />
                                 </div>
-                                <div>
-                                    <h4 className="text-primary font-bold uppercase tracking-widest text-xs mb-3">Our Atelier</h4>
-                                    <p className="text-primary/60 font-light leading-relaxed">
-                                        122, MG Road, Heritage District,<br />
-                                        Bengaluru, KA 560001, India
+                                <div className="flex-1">
+                                    <h4 className="text-secondary uppercase tracking-widest text-[13px] font-bold mb-3">Address</h4>
+                                    <p className="text-primary font-serif text-xl leading-relaxed">
+                                        Shardas Stuti, Esteem Plaza,<br />
+                                        13th Cross Rd, Sadashiva Nagar,<br />
+                                        Bengaluru, Karnataka 560080
                                     </p>
                                 </div>
-                            </motion.div>
+                            </div>
 
-                            <motion.div 
-                                initial={{ opacity: 0, y: 10 }}
+                            <div className="flex gap-8 group cursor-default">
+                                <div className="w-12 h-12 rounded-full border border-primary/10 flex items-center justify-center group-hover:bg-secondary group-hover:border-secondary transition-all duration-500">
+                                    <Phone size={20} strokeWidth={1} className="text-primary group-hover:text-white transition-colors" />
+                                </div>
+                                <div className="flex-1">
+                                    <h4 className="text-secondary uppercase tracking-widest text-[13px] font-bold mb-3">Connect</h4>
+                                    <p className="text-primary font-serif text-xl">+91 91084 42728</p>
+                                </div>
+                            </div>
+
+                            <div className="flex gap-8 group cursor-default">
+                                <div className="w-12 h-12 rounded-full border border-primary/10 flex items-center justify-center group-hover:bg-secondary group-hover:border-secondary transition-all duration-500">
+                                    <Clock size={20} strokeWidth={1} className="text-primary group-hover:text-white transition-colors" />
+                                </div>
+                                <div className="flex-1">
+                                    <h4 className="text-secondary uppercase tracking-widest text-[13px] font-bold mb-3">Hours</h4>
+                                    <p className="text-primary font-serif text-xl">Mon–Sat: 10:30 AM – 9:00 PM</p>
+                                    <p className="text-primary/40 font-serif text-lg italic mt-1">Sunday Closed</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <motion.a 
+                            href="https://www.instagram.com/shardasstuti/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            whileHover={{ scale: 1.02 }}
+                            className="inline-flex items-center gap-4 text-primary uppercase tracking-[0.5em] text-[13px] font-bold group border-b border-primary/10 pb-4 w-fit"
+                        >
+                            <Instagram size={20} strokeWidth={1} className="text-secondary" /> 
+                            Join the Community 
+                            <ArrowUpRight size={16} strokeWidth={1} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                        </motion.a>
+                    </div>
+
+                    {/* Right: Immersive Map Composition */}
+                    <div className="lg:col-span-7 relative h-[600px] lg:h-auto">
+                        <motion.div 
+                            initial={{ opacity: 0, scale: 0.95 }}
+                            whileInView={{ opacity: 1, scale: 1 }}
+                            viewport={{ once: true }}
+                            transition={{ duration: 1.5 }}
+                            className="w-full h-full relative group"
+                        >
+                            {/* Frame Accent */}
+                            <div className="absolute -inset-6 border border-secondary/10 pointer-events-none group-hover:border-secondary/20 transition-colors duration-1000" />
+                            
+                            {/* Map Container */}
+                            <a 
+                                href="https://maps.app.goo.gl/qjSkwsH52LVDmufw5"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="block w-full h-full rounded-sm overflow-hidden shadow-[0_50px_100px_-20px_rgba(74,4,4,0.15)] bg-ivory group"
+                            >
+                                <div className="absolute inset-0 z-10 bg-primary/0 group-hover:bg-primary/5 transition-colors duration-500" />
+                                <iframe 
+                                    title="Shardas Stuti Location"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.276461413813!2d77.5804571!3d13.0180295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16518177372d%3A0x6b0003057e937d3d!2sShardas%20Stuti!5e0!3m2!1sen!2sin!4v1714476600000!5m2!1sen!2sin"
+                                    width="100%" 
+                                    height="100%" 
+                                    style={{ border: 0, pointerEvents: 'none' }} 
+                                    allowFullScreen="" 
+                                    loading="lazy"
+                                    referrerPolicy="no-referrer-when-downgrade"
+                                    className="transition-all duration-[2s]"
+                                />
+                                
+                                {/* Click to Expand Prompt */}
+                                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 luxury-glass px-8 py-4 rounded-full pointer-events-none">
+                                    <span className="text-white text-xs uppercase tracking-widest font-bold flex items-center gap-2">
+                                        Open in Google Maps <ArrowUpRight size={14} />
+                                    </span>
+                                </div>
+                            </a>
+
+                            {/* Floating "Get Directions" Card */}
+                            <motion.a 
+                                href="https://maps.app.goo.gl/qjSkwsH52LVDmufw5"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ delay: 0.3 }}
-                                className="flex items-start gap-8 group"
+                                transition={{ delay: 0.5 }}
+                                className="absolute bottom-10 right-10 luxury-glass px-10 py-6 flex items-center gap-6 group cursor-pointer pointer-events-auto"
                             >
-                                <div className="text-secondary mt-1">
-                                    <MessageSquare size={24} strokeWidth={1} />
+                                <div className="text-right">
+                                    <p className="text-[10px] uppercase tracking-[0.4em] text-white/50 mb-1">Navigate to</p>
+                                    <p className="text-white font-serif text-xl">The Atelier</p>
                                 </div>
-                                <div>
-                                    <h4 className="text-primary font-bold uppercase tracking-widest text-xs mb-3">Styling Concierge</h4>
-                                    <p className="text-primary/60 font-light mb-2">WhatsApp Assistance:</p>
-                                    <p className="text-primary text-lg font-serif italic">+91 96994 99995</p>
+                                <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <ArrowUpRight size={20} className="text-primary" />
                                 </div>
-                            </motion.div>
-                        </div>
+                            </motion.a>
+                        </motion.div>
                     </div>
 
-                    {/* Form Side */}
-                    <div className="lg:col-span-7 bg-ivory/50 backdrop-blur-sm p-12 md:p-20 border border-primary/5 shadow-2xl relative overflow-hidden">
-                        {/* Decorative Corner */}
-                        <div className="absolute top-0 right-0 w-24 h-24 border-t border-r border-secondary/20"></div>
-                        
-                        <form className="space-y-12">
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-                                <div className="space-y-4">
-                                    <label className="text-[9px] uppercase tracking-[0.3em] font-bold text-primary/40">Full Name</label>
-                                    <input type="text" placeholder="John Doe" className="w-full bg-transparent border-b border-primary/10 py-3 focus:outline-none focus:border-secondary transition-colors font-light placeholder:text-primary/10" />
-                                </div>
-                                <div className="space-y-4">
-                                    <label className="text-[9px] uppercase tracking-[0.3em] font-bold text-primary/40">Email Address</label>
-                                    <input type="email" placeholder="email@example.com" className="w-full bg-transparent border-b border-primary/10 py-3 focus:outline-none focus:border-secondary transition-colors font-light placeholder:text-primary/10" />
-                                </div>
-                            </div>
-                            
-                            <div className="space-y-4">
-                                <label className="text-[9px] uppercase tracking-[0.3em] font-bold text-primary/40">Inquiry Essence</label>
-                                <select className="w-full bg-transparent border-b border-primary/10 py-3 focus:outline-none focus:border-secondary transition-colors font-light text-primary/60 cursor-pointer appearance-none">
-                                    <option>Bridal Masterpiece Consultation</option>
-                                    <option>Bespoke Design Inquiry</option>
-                                    <option>Private Showroom Viewing</option>
-                                    <option>General Concierge</option>
-                                </select>
-                            </div>
-
-                            <div className="space-y-4">
-                                <label className="text-[9px] uppercase tracking-[0.3em] font-bold text-primary/40">Your Message</label>
-                                <textarea rows="3" placeholder="How may we assist you?" className="w-full bg-transparent border-b border-primary/10 py-3 focus:outline-none focus:border-secondary transition-colors font-light resize-none placeholder:text-primary/10"></textarea>
-                            </div>
-
-                            <motion.button 
-                                whileHover={{ x: 10 }}
-                                className="group flex items-center gap-6 text-primary uppercase tracking-[0.4em] text-[11px] font-bold pt-4"
-                            >
-                                Submit Inquiry <ArrowRight size={18} strokeWidth={1} className="group-hover:text-secondary transition-colors" />
-                            </motion.button>
-                        </form>
-                    </div>
                 </div>
             </div>
         </section>

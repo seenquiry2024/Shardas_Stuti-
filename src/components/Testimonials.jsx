@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Quote } from 'lucide-react';
-import { PLACEHOLDER_IMAGE } from '../constants/images';
+import { PLACEHOLDER_IMAGE, FOUNDER_IMAGE } from '../constants/images';
 
 const testimonials = [
     {
@@ -26,57 +26,56 @@ const testimonials = [
 
 const Testimonials = () => {
     return (
-        <section className="py-40 bg-ivory">
+        <section className="py-20 bg-ivory relative overflow-hidden">
             <div className="max-width px-6 md:px-12">
-                <div className="flex flex-col lg:flex-row gap-24 items-center">
-                    {/* Founder's Reflection */}
+                <div className="max-w-6xl mx-auto">
+                    {/* Integrated Founder's Narrative */}
                     <motion.div 
-                        initial={{ opacity: 0, x: -30 }}
-                        whileInView={{ opacity: 1, x: 0 }}
+                        initial={{ opacity: 0, y: 30 }}
+                        whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="lg:w-2/3 p-16 bg-white shadow-2xl relative border border-primary/5"
+                        className="p-10 md:p-20 bg-white shadow-[0_40px_100px_-20px_rgba(74,4,4,0.08)] relative border border-primary/5 rounded-sm overflow-hidden"
                     >
-                        <Quote className="absolute top-12 right-12 text-orange-accent opacity-20" size={80} strokeWidth={1} />
-                        <span className="text-orange-accent uppercase tracking-[0.4em] text-[10px] font-bold mb-10 block">A Note from Our Founder</span>
-                        
-                        <div className="space-y-10">
-                            <p className="text-2xl md:text-3xl font-serif text-primary italic leading-relaxed">
-                                “I still remember the first saree I sold — a rich maroon silk with a gold border. The customer wore it to her daughter’s wedding and came back years later to tell me how many compliments she received. That moment stayed with me. It reminded me that sarees aren’t just fabric — they’re part of someone’s story."
-                            </p>
-                            
-                            <p className="text-lg md:text-xl font-light text-primary/60 leading-relaxed max-w-3xl">
-                                Over the years, I’ve met brides, mothers, daughters, and grandmothers who’ve shared their lives with us through the sarees they chose. That’s what keeps us going — the joy of being part of something meaningful, something timeless.
-                            </p>
+                        {/* Background Text Accent */}
+                        <div className="absolute top-0 right-0 p-10 text-[10rem] font-serif text-primary/[0.02] select-none pointer-events-none leading-none">
+                            “
                         </div>
 
-                        <div className="flex items-center gap-10 mt-16 pt-12 border-t border-primary/5">
-                            <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-secondary/20 p-1">
-                                <img 
-                                    src={PLACEHOLDER_IMAGE} 
-                                    alt="Ranjini Venkataraman" 
-                                    className="w-full h-full object-cover rounded-full grayscale"
-                                />
-                            </div>
-                            <div>
-                                <h4 className="font-serif text-2xl text-primary leading-none">Ranjini Venkataraman</h4>
-                                <p className="text-[11px] uppercase tracking-[0.5em] text-secondary mt-3 font-bold">Founder & Curator</p>
-                                <div className="mt-6 text-3xl font-display italic text-primary/20 select-none">
-                                    Ranjini V.
+                        <div className="relative z-10">
+                            <span className="text-secondary uppercase tracking-[0.5em] text-[15px] font-bold mb-12 block">The Founder's Narrative</span>
+                            
+                            <div className="grid grid-cols-1 lg:grid-cols-5 gap-16 lg:gap-24">
+                                <div className="lg:col-span-3 space-y-10">
+                                    <h3 className="text-3xl md:text-4xl lg:text-5xl font-serif text-primary italic leading-tight border-l-4 border-secondary/20 pl-10">
+                                        “I still remember the first saree I sold — a rich maroon silk with a gold border. That moment stayed with me. It reminded me that sarees aren’t just fabric — <span className="gold-gradient">they’re part of someone’s story."</span>
+                                    </h3>
+                                    
+                                    <p className="text-xl font-light text-primary/60 leading-relaxed max-w-2xl font-serif">
+                                        Over the years, I’ve met brides, mothers, and grandmothers who’ve shared their lives with us. At Shardas Stuti, we believe the saree is not a relic of the past — <span className="text-primary italic">it is the language of the present.</span>
+                                    </p>
+                                </div>
+
+                                <div className="lg:col-span-2 flex flex-col justify-end lg:items-end text-left lg:text-right">
+                                    <div className="flex items-center lg:flex-row-reverse gap-8 mb-8">
+                                        <div className="w-20 h-20 rounded-full overflow-hidden border border-secondary/20 p-1">
+                                            <img 
+                                                src={FOUNDER_IMAGE} 
+                                                alt="Ranjini Venkataraman" 
+                                                className="w-full h-full object-cover rounded-full"
+                                            />
+                                        </div>
+                                        <div>
+                                            <h4 className="font-serif text-2xl text-primary leading-none">Ranjini Venkataraman</h4>
+                                            <p className="text-[14px] uppercase tracking-[0.4em] text-secondary mt-3 font-bold">Founder & Curator</p>
+                                        </div>
+                                    </div>
+                                    <div className="text-4xl font-display italic text-primary/10 select-none tracking-tight">
+                                        Ranjini V.
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </motion.div>
-
-                    {/* Editorial Sidebar */}
-                    <div className="lg:w-1/3">
-                        <div className="p-12 luxury-glass border border-white/40">
-                            <h3 className="text-3xl text-primary font-serif mb-10 italic">"The language of the present"</h3>
-                            <p className="text-primary/50 font-light leading-relaxed mb-12">
-                                At Shardas Stuti, we believe that the saree is not a relic of the past — it is the language of the present. Discover the perfect drape for every moment.
-                            </p>
-                            <div className="w-16 h-[1px] bg-secondary" />
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>

@@ -14,14 +14,14 @@ const images = [
 
 const InstagramGallery = () => {
     return (
-        <section className="py-32 bg-white overflow-hidden">
-            <div className="max-width px-6 md:px-12 mb-20 flex flex-col md:flex-row items-center justify-between gap-8">
+        <section id="gallery" className="py-16 bg-white overflow-hidden">
+            <div className="max-width px-6 md:px-12 mb-12 flex flex-col md:flex-row items-center justify-between gap-8">
                 <div className="text-center md:text-left">
                     <motion.span 
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
-                        className="text-secondary uppercase tracking-[0.4em] text-[10px] font-bold mb-4 block"
+                        className="text-secondary uppercase tracking-[0.4em] text-[15px] font-bold mb-4 block"
                     >
                         Social Presence
                     </motion.span>

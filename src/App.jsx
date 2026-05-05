@@ -9,11 +9,11 @@ import WhyChooseUs from './components/WhyChooseUs'
 import BrandStory from './components/BrandStory'
 import Testimonials from './components/Testimonials'
 import InstagramGallery from './components/InstagramGallery'
-import FAQ from './components/FAQ'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import PageLoader from './components/PageLoader'
 import CustomCursor from './components/CustomCursor'
+import GlobalBackground from './components/GlobalBackground'
 import Archive from './pages/Archive'
 import 'lenis/dist/lenis.css'
 import './App.css'
@@ -38,7 +38,6 @@ const HomePage = () => (
     <SareeCollectionGrid limit={6} />
     <Testimonials />
     <InstagramGallery />
-    <FAQ />
     <Contact />
   </>
 );
@@ -71,11 +70,12 @@ function App() {
 
   return (
     <Router>
-      <ScrollToTop />
-      <main className="bg-ivory selection:bg-secondary/30 selection:text-primary relative grainy-overlay">
+      <div className="relative min-h-screen grainy-overlay">
+        <ScrollToTop />
         <PageLoader />
         <CustomCursor />
         <Navbar />
+        <GlobalBackground />
         
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -83,7 +83,7 @@ function App() {
         </Routes>
         
         <Footer />
-      </main>
+      </div>
     </Router>
   )
 }

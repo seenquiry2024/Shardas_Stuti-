@@ -8,37 +8,33 @@ const products = [
         id: 1,
         name: "Silk Masterpiece",
         subtitle: "Luxury in Every Thread • Pure Silk",
-        price: "₹45,999",
         image: PLACEHOLDER_IMAGE,
     },
     {
         id: 2,
         name: "Heritage Kanchipuram",
         subtitle: "Woven for Queens • Regal Silk",
-        price: "₹38,500",
         image: PLACEHOLDER_IMAGE,
     },
     {
         id: 3,
         name: "Maheshwari Grace",
         subtitle: "Light as Air • Heritage Weave",
-        price: "₹12,400",
         image: PLACEHOLDER_IMAGE,
     },
     {
         id: 4,
         name: "Kalamkari Story",
         subtitle: "Painted with Myth • Artisan Crafted",
-        price: "₹18,900",
         image: PLACEHOLDER_IMAGE,
     }
 ];
 
 const Bestsellers = () => {
     return (
-        <section id="products" className="py-48 bg-ivory/30 relative overflow-hidden">
+        <section className="py-20 bg-ivory/30 relative overflow-hidden">
             <div className="max-width px-6 md:px-12">
-                <div className="flex flex-col lg:flex-row justify-between items-start mb-32 gap-16">
+                <div className="flex flex-col lg:flex-row justify-between items-start mb-16 gap-16">
                     <div className="max-w-2xl">
                         <motion.div
                             initial={{ opacity: 0, x: -20 }}
@@ -46,7 +42,7 @@ const Bestsellers = () => {
                             viewport={{ once: true }}
                             className="flex items-center gap-4 mb-8"
                         >
-                            <span className="text-secondary uppercase tracking-[0.5em] text-[10px] font-bold">The Masterpieces</span>
+                            <span className="text-secondary uppercase tracking-[0.5em] text-[15px] font-bold">The Masterpieces</span>
                             <div className="w-12 h-[1px] bg-secondary/20" />
                         </motion.div>
                         <h2 className="text-6xl md:text-8xl text-primary font-serif leading-[1.1]">
@@ -97,7 +93,7 @@ const Bestsellers = () => {
                                 
                                 {/* Catalog Serial */}
                                 <div className="absolute top-8 left-8 mix-blend-difference">
-                                    <span className="text-white/40 text-[9px] font-bold tracking-tighter uppercase">0{index + 1} / 04</span>
+                                    <span className="text-white/40 text-[14px] font-bold tracking-tighter uppercase">0{index + 1} / 04</span>
                                 </div>
 
 
@@ -105,7 +101,7 @@ const Bestsellers = () => {
 
                             {/* Product Info */}
                             <div className="space-y-4 text-center">
-                                <span className="text-secondary text-[9px] uppercase tracking-[0.4em] font-bold block opacity-40 group-hover:opacity-100 transition-opacity">
+                                <span className="text-secondary text-[14px] uppercase tracking-[0.4em] font-bold block opacity-40 group-hover:opacity-100 transition-opacity">
                                     {product.subtitle}
                                 </span>
                                 <h3 className="text-2xl md:text-3xl text-primary font-serif leading-snug">
