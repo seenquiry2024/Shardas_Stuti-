@@ -87,7 +87,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                 >
                                     <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-lg group-hover:-translate-y-1">
                                         {/* Main Image with Scale Effect */}
-                                        <div className="relative aspect-[4/5] overflow-hidden bg-white">
+                                        <div className="relative aspect-square overflow-hidden bg-white border border-primary/5">
                                             <img 
                                                 src={saree.image} 
                                                 alt={saree.name} 

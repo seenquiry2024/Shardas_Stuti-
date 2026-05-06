@@ -100,7 +100,7 @@ const Collections = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-                            className={`flex flex-col ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-12 lg:gap-20 items-center`}
+                            className="flex flex-col lg:flex-row gap-12 lg:gap-20 items-center"
                         >
                             <div className="lg:w-[32%] relative group">
                                 <div className="absolute -inset-3 border border-secondary/10 group-hover:border-secondary/20 transition-colors duration-700" />
