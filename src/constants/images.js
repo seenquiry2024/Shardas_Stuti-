@@ -14,7 +14,7 @@ import col_red_gold from '../assets/images/col_red_gold.jpg';
 import col_red_green from '../assets/images/col_red_green.jpg';
 import col_yellow_purple from '../assets/images/col_yellow_purple.jpg';
 import col_black_pink from '../assets/images/col_black_pink.jpg';
-import hero_orange_pink from '../assets/images/hero_orange_pink.jpeg';
+import hero_orange_pink from '../assets/images/hero_orange_pink_4k.png';
 import col_blue_gold from '../assets/images/col_blue_gold.jpg';
 import col_maroon_checks from '../assets/images/col_maroon_checks.jpg';
 import col_purple_yellow from '../assets/images/col_purple_yellow.jpg';
