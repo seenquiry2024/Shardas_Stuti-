@@ -124,14 +124,14 @@ const Collections = () => {
                                     </span>
                                 </div>
                                 
-                                <h3 className="text-2xl md:text-3xl text-primary font-serif leading-tight">
+                                <h3 className="text-xl md:text-3xl text-primary font-serif leading-tight">
                                     {offering.title}
                                 </h3>
                                 <div className="space-y-4">
-                                     <p className={`text-secondary/80 font-serif italic text-xl lg:text-2xl leading-relaxed mb-4 ${offering.boldQuote ? 'font-bold' : 'font-light'}`}>
+                                     <p className={`text-secondary/80 font-serif italic text-lg lg:text-2xl leading-relaxed mb-4 ${offering.boldQuote ? 'font-bold' : 'font-light'}`}>
                                          "{offering.quote}"
                                      </p>
-                                     <p className="text-primary/60 font-light text-base lg:text-lg leading-relaxed font-serif max-w-2xl">
+                                     <p className="text-primary/60 font-light text-sm lg:text-lg leading-relaxed font-serif max-w-2xl">
                                          {offering.desc}
                                      </p>
                                  </div>

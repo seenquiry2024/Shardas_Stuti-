@@ -42,7 +42,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="text-2xl md:text-3xl text-primary font-serif leading-tight max-w-4xl"
+                            className="text-xl md:text-3xl text-primary font-serif leading-tight max-w-4xl"
                         >
                             Curated <span className="font-display italic text-secondary border-b border-secondary/20">Masterpieces</span>
                         </motion.h2>
@@ -67,7 +67,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                     exit={{ opacity: 0, scale: 0.98 }}
                                     transition={{ duration: 0.3 }}
                                     viewport={{ once: true, margin: "-100px" }}
-                                    className="group relative cursor-pointer w-full max-w-[180px] md:max-w-[200px]"
+                                    className="group relative cursor-pointer w-full max-w-[160px] md:max-w-[200px]"
                                 >
                                     <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-lg group-hover:-translate-y-1">
                                         {/* Main Image with Scale Effect */}

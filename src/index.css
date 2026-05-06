@@ -124,4 +124,23 @@
     backface-visibility: hidden;
     perspective: 1000px;
   }
+
+  /* Responsive Typography Adjustments */
+  @media (max-width: 640px) {
+    .max-width {
+      @apply px-4;
+    }
+  }
+
+  @media (max-width: 480px) {
+    html {
+      font-size: 14px; /* Slightly scale down baseline for very small phones */
+    }
+    
+    .gold-gradient {
+      /* Ensure gradients are visible on small screens */
+      background-size: 200% auto;
+    }
+  }
 }
+

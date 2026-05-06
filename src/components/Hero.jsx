@@ -185,19 +185,19 @@ const Hero = () => {
                                         className="relative"
                                     >
                                         {/* Minimalist Header Line */}
-                                        <div className="flex items-center justify-center gap-4 mb-10">
-                                            <div className="w-8 h-[0.5px] bg-secondary/40" />
-                                            <span className="text-secondary text-[12px] md:text-[14px] uppercase tracking-[0.8em] font-medium drop-shadow-sm">
+                                        <div className="flex items-center justify-center gap-4 mb-6 md:mb-10">
+                                            <div className="w-6 md:w-8 h-[0.5px] bg-secondary/40" />
+                                            <span className="text-secondary text-[10px] md:text-[14px] uppercase tracking-[0.4em] md:tracking-[0.8em] font-medium drop-shadow-sm whitespace-nowrap">
                                                 {slides[currentSlide].subtitle}
                                             </span>
-                                            <div className="w-8 h-[0.5px] bg-secondary/40" />
+                                            <div className="w-6 md:w-8 h-[0.5px] bg-secondary/40" />
                                         </div>
 
-                                        <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif leading-[1.1] tracking-tight mb-10 text-white drop-shadow-2xl">
+                                        <h1 className="text-3xl md:text-6xl lg:text-7xl font-serif leading-[1.2] md:leading-[1.1] tracking-tight mb-8 md:mb-10 text-white drop-shadow-2xl">
                                             {slides[currentSlide].title.split(' ').map((word, i) => (
                                                 <React.Fragment key={i}>
                                                     {i === 1 ? (
-                                                        <span className="font-display italic gold-gradient brightness-110 px-2">{word}</span>
+                                                        <span className="font-display italic gold-gradient brightness-110 px-1 md:px-2">{word}</span>
                                                     ) : (
                                                         <span className="font-light">{word}</span>
                                                     )}
@@ -206,7 +206,7 @@ const Hero = () => {
                                             ))}
                                         </h1>
 
-                                        <p className="font-serif italic text-white/80 text-sm md:text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto font-light drop-shadow-md">
+                                        <p className="font-serif italic text-white/80 text-sm md:text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto font-light drop-shadow-md px-4">
                                             {slides[currentSlide].description}
                                         </p>
                                         
