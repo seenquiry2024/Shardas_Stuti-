@@ -61,7 +61,7 @@ const Testimonials = () => {
                                             <img 
                                                 src={FOUNDER_IMAGE} 
                                                 alt="Ranjini Venkataraman" 
-                                                className="w-full h-full object-cover object-center rounded-full"
+                                                className="w-full h-full object-cover object-top rounded-full"
                                             />
                                         </div>
                                         <div>
