@@ -18,7 +18,7 @@ const Contact = () => {
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
                         >
-                            <span className="text-secondary uppercase tracking-[0.8em] text-[15px] font-bold mb-10 block">Visit the Atelier</span>
+                            <span className="text-secondary uppercase tracking-[0.8em] text-[15px] font-bold mb-10 block">An invitation to visit</span>
                             <h2 className="text-3xl md:text-5xl text-primary font-serif leading-tight mb-8">
                                 Where Tradition <span className="italic font-display gold-gradient">Meets You</span>
                             </h2>
