@@ -37,15 +37,7 @@ const CustomCursor = () => {
             transition={{ scale: { type: "spring", stiffness: 300, damping: 20 } }}
         >
             <div className={`w-1 h-1 rounded-full bg-secondary transition-opacity duration-300 ${isHovering ? 'opacity-0' : 'opacity-100'}`} />
-            {isHovering && (
-                <motion.div 
-                    initial={{ opacity: 0 }} 
-                    animate={{ opacity: 1 }} 
-                    className="text-[4px] uppercase font-bold tracking-widest text-secondary"
-                >
-                    View
-                </motion.div>
-            )}
+
         </motion.div>
     );
 };

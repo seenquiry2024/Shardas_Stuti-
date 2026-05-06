@@ -95,12 +95,8 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                             />
                                             
                                             {/* Cinematic Overlay: Revealed on Hover */}
-                                            <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-4">
-                                                <div className="flex justify-end pt-2">
-                                                    <div className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center group-hover:bg-white/10 backdrop-blur-sm transition-all duration-500">
-                                                        <ArrowRight size={14} className="text-white transition-colors" />
-                                                    </div>
-                                                </div>
+                                            <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700 flex flex-col justify-end p-4">
+                                                {/* Visual interaction feedback only, no text or icons */}
                                             </div>
                                         </div>
                                     </div>
