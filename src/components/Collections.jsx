@@ -96,42 +96,42 @@ const Collections = () => {
                     {offeringCategories.map((offering, index) => (
                         <motion.div
                             key={index}
-                            initial={{ opacity: 0, y: 40 }}
+                            initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-                            className={`flex flex-col ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-16 lg:gap-24 items-center`}
+                            transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
+                            className={`flex flex-col ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-12 lg:gap-20 items-center`}
                         >
-                            <div className="lg:w-[40%] relative group">
-                                <div className="absolute -inset-4 border border-secondary/10 group-hover:border-secondary/20 transition-colors duration-700" />
-                                <div className="relative aspect-[3/4] overflow-hidden rounded-sm">
+                            <div className="lg:w-[32%] relative group">
+                                <div className="absolute -inset-3 border border-secondary/10 group-hover:border-secondary/20 transition-colors duration-700" />
+                                <div className="relative aspect-[4/5] max-w-[300px] mx-auto lg:mx-0 overflow-hidden rounded-sm">
                                     <img 
                                         src={offering.image} 
                                         alt={offering.title}
                                         className="w-full h-full object-cover brightness-100 transition-all duration-1000 group-hover:scale-105"
                                     />
-                                    <div className="absolute inset-0 bg-primary/10 group-hover:opacity-0 transition-opacity duration-1000" />
+                                    <div className="absolute inset-0 bg-primary/5 group-hover:opacity-0 transition-opacity duration-1000" />
                                 </div>
                             </div>
                             
-                            <div className="lg:w-[60%] space-y-10">
-                                <div className="flex items-center gap-6 mb-2">
-                                    <div className="p-3 bg-secondary/5 rounded-full">
-                                        <offering.icon size={20} strokeWidth={1} className="text-secondary" />
+                            <div className="lg:w-[68%] space-y-6">
+                                <div className="flex items-center gap-4 mb-2">
+                                    <div className="p-2.5 bg-secondary/5 rounded-full">
+                                        <offering.icon size={16} strokeWidth={1.5} className="text-secondary" />
                                     </div>
-                                    <span className="text-secondary uppercase tracking-[0.5em] text-[18px] font-bold">
+                                    <span className="text-secondary uppercase tracking-[0.4em] text-[13px] font-bold">
                                         {offering.tagline}
                                     </span>
                                 </div>
                                 
-                                <h3 className="text-2xl md:text-3xl lg:text-4xl text-primary font-serif leading-tight">
+                                <h3 className="text-2xl md:text-3xl text-primary font-serif leading-tight">
                                     {offering.title}
                                 </h3>
                                 <div className="space-y-4">
-                                     <p className={`text-secondary/80 font-serif italic text-2xl lg:text-3xl leading-relaxed mb-6 ${offering.boldQuote ? 'font-bold' : 'font-light'}`}>
+                                     <p className={`text-secondary/80 font-serif italic text-xl lg:text-2xl leading-relaxed mb-4 ${offering.boldQuote ? 'font-bold' : 'font-light'}`}>
                                          "{offering.quote}"
                                      </p>
-                                     <p className="text-primary/60 font-light text-lg lg:text-xl leading-relaxed font-serif">
+                                     <p className="text-primary/60 font-light text-base lg:text-lg leading-relaxed font-serif max-w-2xl">
                                          {offering.desc}
                                      </p>
                                  </div>
