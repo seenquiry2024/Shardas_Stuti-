@@ -166,7 +166,8 @@ const Hero = () => {
                             >
                                 <img
                                     src={slides[currentSlide].image}
-                                    className="w-full h-full object-cover transform-gpu brightness-[1.05] contrast-[1.05] saturate-[1.05]"
+                                    className="w-full h-full object-cover transform-gpu brightness-[1.1] contrast-[1.1] saturate-[1.1]"
+                                    style={{ imageRendering: 'auto', backfaceVisibility: 'hidden' }}
                                     alt={slides[currentSlide].title}
                                     draggable="false"
                                 />
