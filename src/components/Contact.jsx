@@ -12,7 +12,7 @@ const Contact = () => {
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-20 items-stretch">
                     
                     {/* Left: Contact Info & Poetic Narrative */}
-                    <div className="lg:col-span-5 flex flex-col justify-center space-y-16">
+                    <div className="lg:col-span-6 flex flex-col justify-center space-y-16">
                         <motion.div
                             initial={{ opacity: 0, x: -30 }}
                             whileInView={{ opacity: 1, x: 0 }}
@@ -78,7 +78,7 @@ const Contact = () => {
                     </div>
 
                     {/* Right: Immersive Map Composition */}
-                    <div className="lg:col-span-7 relative h-[600px] lg:h-auto">
+                    <div className="lg:col-span-6 relative h-[500px]">
                         <motion.div 
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
