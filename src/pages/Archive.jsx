@@ -16,7 +16,7 @@ const Archive = () => {
                     <span className="text-[15px] uppercase tracking-[0.4em] font-bold">Back to Heritage</span>
                 </Link>
                 
-                <h1 className="text-6xl md:text-8xl lg:text-[10rem] text-primary font-serif leading-[0.85] tracking-tighter mb-12">
+                <h1 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif leading-[0.9] tracking-tighter mb-12">
                     The Full <br />
                     <span className="italic gold-gradient font-display">Archive</span>
                 </h1>
