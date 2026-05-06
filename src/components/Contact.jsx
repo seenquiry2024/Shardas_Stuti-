@@ -102,17 +102,17 @@ const Contact = () => {
                                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.276461413813!2d77.5804571!3d13.0180295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16518177372d%3A0x6b0003057e937d3d!2sShardas%20Stuti!5e0!3m2!1sen!2sin!4v1714476600000!5m2!1sen!2sin"
                                     width="100%" 
                                     height="100%" 
-                                    style={{ border: 0, pointerEvents: 'none' }} 
+                                    style={{ border: 0, pointerEvents: 'none', filter: 'grayscale(100%) invert(8%) contrast(1.1) brightness(0.95)' }} 
                                     allowFullScreen="" 
                                     loading="lazy"
                                     referrerPolicy="no-referrer-when-downgrade"
-                                    className="transition-all duration-[2s]"
+                                    className="transition-all duration-[2s] group-hover:grayscale-0 group-hover:invert-0 group-hover:brightness-100"
                                 />
                                 
                                 {/* Click to Expand Prompt */}
                                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 luxury-glass px-8 py-4 rounded-full pointer-events-none">
-                                    <span className="text-white text-xs uppercase tracking-widest font-bold flex items-center gap-2">
-                                        Open in Google Maps <ArrowUpRight size={14} />
+                                    <span className="text-white text-[10px] uppercase tracking-[0.3em] font-bold flex items-center gap-2">
+                                        View Live Map <ArrowUpRight size={14} />
                                     </span>
                                 </div>
                             </a>
@@ -126,14 +126,14 @@ const Contact = () => {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: 0.5 }}
-                                className="absolute bottom-10 right-10 luxury-glass px-10 py-6 flex items-center gap-6 group cursor-pointer pointer-events-auto"
+                                className="absolute bottom-6 right-6 lg:bottom-12 lg:right-12 luxury-glass px-10 py-8 flex items-center gap-8 group cursor-pointer pointer-events-auto border border-white/10 backdrop-blur-2xl shadow-2xl"
                             >
                                 <div className="text-right">
-                                    <p className="text-[10px] uppercase tracking-[0.4em] text-white/50 mb-1">Navigate to</p>
-                                    <p className="text-white font-serif text-xl">The Atelier</p>
+                                    <p className="text-[10px] uppercase tracking-[0.5em] text-white/40 mb-2 font-bold">Directions to</p>
+                                    <p className="text-white font-serif text-2xl lg:text-3xl italic">The Atelier</p>
                                 </div>
-                                <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center group-hover:scale-110 transition-transform">
-                                    <ArrowUpRight size={20} className="text-primary" />
+                                <div className="w-14 h-14 rounded-full bg-secondary flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-lg shadow-secondary/20">
+                                    <ArrowUpRight size={24} className="text-primary" strokeWidth={1.5} />
                                 </div>
                             </motion.a>
                         </motion.div>
