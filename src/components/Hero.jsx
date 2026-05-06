@@ -1,11 +1,11 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { HERO_IMAGE_1, HERO_IMAGE_2, HERO_IMAGE_3, HERO_IMAGE_4, HERO_IMAGE_5, COL_PURPLE_ORANGE } from '../constants/images';
+import { HERO_IMAGE_1, HERO_IMAGE_2, HERO_IMAGE_3, HERO_IMAGE_4, HERO_IMAGE_5, COL_PURPLE_ORANGE, COL_ORANGE_PINK } from '../constants/images';
 
 const slides = [
     { 
         id: 1, 
-        image: HERO_IMAGE_1,
+        image: COL_ORANGE_PINK,
         title: "The Heritage Archive",
         subtitle: "Every Woman’s Dream Woven to Perfection",
         description: "Step into a world woven with heritage, artistry, and timeless grace. We celebrate the soul of India through its most iconic attire."
