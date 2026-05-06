@@ -47,23 +47,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                             Curated <span className="font-display italic text-secondary border-b border-secondary/20">Masterpieces</span>
                         </motion.h2>
                         
-                        <div className="flex flex-wrap justify-center gap-2 md:gap-4 border-b border-primary/5 pb-2 mt-1">
-                            {categories.map((f) => (
-                                <button 
-                                    key={f} 
-                                    onClick={() => setActiveFilter(f)}
-                                    className={`text-[8px] md:text-[9px] uppercase tracking-[0.2em] font-bold py-1.5 transition-all duration-500 relative ${activeFilter === f ? 'text-primary' : 'text-primary/30 hover:text-primary'}`}
-                                >
-                                    {f}
-                                    {activeFilter === f && (
-                                        <motion.div 
-                                            layoutId="activeFilter"
-                                            className="absolute bottom-[-1px] left-0 w-full h-[1px] bg-secondary"
-                                        />
-                                    )}
-                                </button>
-                            ))}
-                        </div>
+
                     </div>
                 )}
 
