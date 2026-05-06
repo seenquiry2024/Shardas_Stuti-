@@ -69,7 +69,7 @@ const Testimonials = () => {
                                             <p className="text-[14px] uppercase tracking-[0.4em] text-secondary mt-3 font-bold">Founder & Curator</p>
                                         </div>
                                     </div>
-                                    <div className="text-4xl font-display italic text-primary/50 select-none tracking-tight">
+                                    <div className="text-5xl font-display italic text-primary/90 select-none tracking-tight">
                                         Ranjini V.
                                     </div>
                                 </div>
