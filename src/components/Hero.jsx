@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { HERO_IMAGE_1, HERO_IMAGE_2, HERO_IMAGE_3, HERO_IMAGE_4, HERO_IMAGE_5 } from '../constants/images';
+import { HERO_IMAGE_1, HERO_IMAGE_2, HERO_IMAGE_3, HERO_IMAGE_4, HERO_IMAGE_5, COL_BLACK_PINK } from '../constants/images';
 
 const slides = [
     { 
@@ -12,7 +12,7 @@ const slides = [
     },
     { 
         id: 2, 
-        image: HERO_IMAGE_2,
+        image: COL_BLACK_PINK,
         title: "The Poetry of the Loom",
         subtitle: "Bridal Masterpieces",
         description: "From festive celebrations to everyday elegance, our sarees are curated to make you feel radiant and empowered."
