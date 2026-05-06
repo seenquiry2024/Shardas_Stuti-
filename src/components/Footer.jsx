@@ -29,7 +29,7 @@ const Footer = () => {
                                         style={{ transform: 'scale(1.5)', marginTop: '0px' }}
                                     />
                                 </div>
-                                <span className="text-[8px] uppercase tracking-[0.6em] text-orange-accent/60 font-bold mt-4 block">Heritage Atelier</span>
+                                <span className="text-[8px] uppercase tracking-[0.6em] text-orange-accent/60 font-bold mt-4 block">Legacy Atelier</span>
                             </a>
                         </div>
                         
@@ -56,7 +56,7 @@ const Footer = () => {
                             Collections
                         </h4>
                         <ul className="space-y-6 text-sm font-light text-ivory/50">
-                            {['The Swarnam Collection', 'The Lalitha Collection', 'The Gift of Grace', 'Work Wear Elegance', 'The Event Wear Sarees', 'Heritage Weaves'].map((link) => (
+                            {['The Swarnam Collection', 'The Lalitha Collection', 'The Gift of Grace', 'Work Wear Elegance', 'The Event Wear Sarees', 'Traditional Weaves'].map((link) => (
                                 <li key={link}>
                                     <a href="#" className="group flex items-center gap-0 hover:gap-3 transition-all duration-500 hover:text-white">
                                         <div className="w-0 h-[1px] bg-secondary group-hover:w-4 transition-all duration-500" />
@@ -121,7 +121,7 @@ const Footer = () => {
                 <div className="pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-10">
                     <div className="flex flex-col items-center md:items-start gap-2">
                         <p className="text-ivory/20 text-[14px] uppercase tracking-[0.4em] font-bold">
-                            © 2026 SHARDAS’ STUTI HERITAGE. ALL RIGHTS RESERVED.
+                            © 2026 SHARDAS’ STUTI. ALL RIGHTS RESERVED.
                         </p>
                         <span className="text-[8px] uppercase tracking-[0.5em] text-secondary/30">Crafted with Tradition, Weaved with Love</span>
                     </div>

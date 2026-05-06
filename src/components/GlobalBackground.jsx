@@ -17,7 +17,7 @@ const GlobalBackground = () => {
                 style={{ y: y1 }}
                 className="absolute top-[20%] -left-20 text-[25vw] font-serif text-primary/[0.01] select-none whitespace-nowrap rotate-90 origin-left"
             >
-                HERITAGE
+                LEGACY
             </motion.div>
 
             <motion.div 

@@ -55,7 +55,7 @@ const WhyChooseUs = () => {
                     >
                         <span className="text-secondary uppercase tracking-[0.8em] text-[13px] font-bold mb-6">Our Philosophy</span>
                         <h2 className="text-3xl md:text-5xl lg:text-6xl text-primary font-serif leading-tight">
-                            The Pillars of <span className="italic font-display gold-gradient">Heritage</span>
+                            The Pillars of <span className="italic font-display gold-gradient">Legacy</span>
                         </h2>
                         <div className="w-12 h-[1px] bg-secondary/30 mt-10" />
                     </motion.div>

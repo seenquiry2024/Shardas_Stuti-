@@ -6,9 +6,9 @@ const slides = [
     { 
         id: 1, 
         image: HERO_IMAGE_1,
-        title: "The Heritage Archive",
+        title: "The Legacy Archive",
         subtitle: "Every Woman’s Dream Woven to Perfection",
-        description: "Step into a world woven with heritage, artistry, and timeless grace. We celebrate the soul of India through its most iconic attire."
+        description: "Step into a world woven with tradition, artistry, and timeless grace. We celebrate the soul of India through its most iconic attire."
     },
     { 
         id: 2, 
@@ -29,7 +29,7 @@ const slides = [
         image: HERO_IMAGE_4,
         title: "Intentional Restraint",
         subtitle: "Our Story",
-        description: "A thoughtful celebration of India's handloom heritage, reinterpreted for the contemporary woman."
+        description: "A thoughtful celebration of India's handloom artistry, reinterpreted for the contemporary woman."
     },
     { 
         id: 5, 

@@ -14,7 +14,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
     const displayedSarees = filteredSarees.slice(0, limit);
     const isMainPage = limit < 25;
 
-    const categories = ["All", "The Bridal Edit", "Banarasi Heritage", "Handloom Silks", "Festive Curations", "Signature Chiffons"];
+    const categories = ["All", "The Bridal Edit", "Banarasi Legacy", "Handloom Silks", "Festive Curations", "Signature Chiffons"];
 
     return (
         <section id="curated-masterpieces" className="py-10 lg:py-12 bg-ivory/20 relative overflow-hidden">
@@ -104,7 +104,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                                         {saree.name}
                                                     </h3>
                                                     <div className="flex items-center justify-between pt-2 border-t border-white/10">
-                                                        <span className="text-white/40 text-[8px] uppercase tracking-widest">Heritage</span>
+                                                        <span className="text-white/40 text-[8px] uppercase tracking-widest">Legacy</span>
                                                         <div className="w-6 h-6 rounded-full border border-secondary/30 flex items-center justify-center group-hover:bg-secondary transition-all duration-500">
                                                             <ArrowRight size={10} className="text-secondary group-hover:text-primary transition-colors" />
                                                         </div>

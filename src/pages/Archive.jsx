@@ -13,7 +13,7 @@ const Archive = () => {
                     className="group inline-flex items-center gap-4 text-primary/40 hover:text-secondary transition-colors mb-12"
                 >
                     <ArrowLeft size={20} className="group-hover:-translate-x-2 transition-transform" />
-                    <span className="text-[15px] uppercase tracking-[0.4em] font-bold">Back to Heritage</span>
+                    <span className="text-[15px] uppercase tracking-[0.4em] font-bold">Back to Legacy</span>
                 </Link>
                 
                 <h1 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif leading-[0.9] tracking-tighter mb-12">

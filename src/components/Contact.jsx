@@ -23,7 +23,7 @@ const Contact = () => {
                                 Where Tradition <span className="italic font-display gold-gradient">Meets You</span>
                             </h2>
                             <p className="text-primary/50 font-light text-xl leading-relaxed font-serif italic max-w-lg">
-                                "Our doors are always open to those who seek the stories woven into every thread. Come, experience the drape of heritage in person."
+                                "Our doors are always open to those who seek the stories woven into every thread. Come, experience the drape of legacy in person."
                             </p>
                         </motion.div>
 

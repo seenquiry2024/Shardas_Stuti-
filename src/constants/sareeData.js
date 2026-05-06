@@ -14,7 +14,7 @@ export const SAREE_DATA = [
         name: "Lalitha Kacche Saree",
         category: "The Bridal Edit",
         image: LALITHA_IMAGE,
-        description: "A majestic bridal masterpiece in traditional Kacche style, embodying grace and heritage."
+        description: "A majestic bridal masterpiece in traditional Kacche style, embodying grace and legacy."
     },
     {
         id: 2,
@@ -26,7 +26,7 @@ export const SAREE_DATA = [
     {
         id: 3,
         name: "Varanasi Brocade",
-        category: "Banarasi Heritage",
+        category: "Banarasi Legacy",
         image: COL_RED_GREEN,
         description: "Timeless Varanasi silk with exquisite brocade work, perfect for royal celebrations."
     },
@@ -96,13 +96,13 @@ export const SAREE_DATA = [
     {
         id: 13,
         name: "Ikat Temple Grey",
-        category: "Banarasi Heritage",
+        category: "Banarasi Legacy",
         image: COL_GREY_MAROON,
         description: "A sophisticated grey silk with ikat-inspired temple motifs and a deep maroon zari border — elegance in restraint."
     },
     {
         id: 14,
-        name: "Kalamkari Heritage",
+        name: "Kalamkari Legacy",
         category: "Signature Chiffons",
         image: COL_KALAMKARI,
         description: "Mythic motifs come alive on this richly woven kalamkari drape — a storytelling tradition folded in silk."
@@ -133,12 +133,12 @@ export const SAREE_DATA = [
         name: "Forest & Slate Zari",
         category: "The Bridal Edit",
         image: COL_GREEN_BLUE_ZARI,
-        description: "Two heritage silks — deep forest green and slate blue — layered with resplendent gold zari workmanship."
+        description: "Two timeless silks — deep forest green and slate blue — layered with resplendent gold zari workmanship."
     },
     {
         id: 19,
         name: "Orange Maroon Silk",
-        category: "Banarasi Heritage",
+        category: "Banarasi Legacy",
         image: COL_ORANGE_MAROON,
         description: "A rich interplay of orange and maroon silk with traditional zari buttas."
     },
@@ -180,7 +180,7 @@ export const SAREE_DATA = [
     {
         id: 25,
         name: "Teal Symphony",
-        category: "Banarasi Heritage",
+        category: "Banarasi Legacy",
         image: COL_BLUE_YELLOW_ZARI,
         description: "A harmonic blend of teal and grey silk with delicate gold zari patterns."
     },

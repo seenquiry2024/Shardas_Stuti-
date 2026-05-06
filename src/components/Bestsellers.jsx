@@ -12,14 +12,14 @@ const products = [
     },
     {
         id: 2,
-        name: "Heritage Kanchipuram",
+        name: "Legacy Kanchipuram",
         subtitle: "Woven for Queens • Regal Silk",
         image: PLACEHOLDER_IMAGE,
     },
     {
         id: 3,
         name: "Maheshwari Grace",
-        subtitle: "Light as Air • Heritage Weave",
+        subtitle: "Light as Air • Traditional Weave",
         image: PLACEHOLDER_IMAGE,
     },
     {

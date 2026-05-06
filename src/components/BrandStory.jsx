@@ -88,7 +88,7 @@ const BrandStory = () => {
                                 </p>
                                 <p className="text-lg text-primary font-serif mt-10 mb-4">How It Began</p>
                                 <p>
-                                    It all started in a quiet corner of Bangalore, where our mother and founder, <span className="text-primary font-medium italic">Ranjini Venkataraman</span> - a woman with an eye for detail and a heart full of heritage - opened the doors to what would become a haven for lovers of Indian textiles. What began as a modest collection of handpicked sarees soon grew into a lifelong pursuit of understanding the soul of the saree.
+                                    It all started in a quiet corner of Bangalore, where our mother and founder, <span className="text-primary font-medium italic">Ranjini Venkataraman</span> - a woman with an eye for detail and a heart full of tradition - opened the doors to what would become a haven for lovers of Indian textiles. What began as a modest collection of handpicked sarees soon grew into a lifelong pursuit of understanding the soul of the saree.
                                 </p>
                                 
                                 <div className="p-10 border-l-4 border-orange-accent bg-primary/[0.02] mt-12 mb-12 relative group">
