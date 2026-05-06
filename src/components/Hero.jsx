@@ -6,8 +6,8 @@ const slides = [
     { 
         id: 1, 
         image: HERO_IMAGE_1,
-        title: "Every Woman’s Dream",
-        subtitle: "Woven to Perfection",
+        title: "The Heritage Archive",
+        subtitle: "Every Woman’s Dream Woven to Perfection",
         description: "Step into a world woven with heritage, artistry, and timeless grace. We celebrate the soul of India through its most iconic attire."
     },
     { 
@@ -132,14 +132,13 @@ const Hero = () => {
         <section className="relative h-screen w-full flex items-center overflow-hidden bg-primary">
             {/* Main Immersive Container */}
             <div className="relative w-full h-full overflow-hidden">
-                
-                {/* Cinematic Overlays */}
-                <div className="absolute inset-0 z-20 pointer-events-none">
-                    <div className="absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-black/90 via-black/50 to-transparent" />
-                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(0,0,0,0.5)_100%)]" />
-                    <div className="absolute inset-x-0 bottom-0 h-full bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
-                    {/* Pattern with lower opacity and no blend mode for performance */}
-                    <div className="absolute inset-0 opacity-[0.02] pointer-events-none ethnic-pattern" />
+                               {/* Cinematic Overlays */}
+                <div className="absolute inset-0 z-10 pointer-events-none">
+                    {/* Sophisticated Editorial Vignette */}
+                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_20%,rgba(0,0,0,0.15)_60%,rgba(0,0,0,0.4)_100%)]" />
+                    <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/40 to-transparent" />
+                    <div className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+                    <div className="absolute inset-0 opacity-[0.01] pointer-events-none ethnic-pattern" />
                 </div>
 
                 {/* Carousel Body */}
@@ -153,54 +152,71 @@ const Hero = () => {
                             animate="center"
                             exit="exit"
                             transition={{
-                                x: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
-                                opacity: { duration: 0.3 }
+                                x: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
+                                opacity: { duration: 0.5 }
                             }}
-                            drag="x"
-                            dragConstraints={{ left: 0, right: 0 }}
-                            dragElastic={0.05}
-                            onDragEnd={(_e, { offset, velocity }) => {
-                                if (offset.x < -100 || velocity.x < -500) goNext();
-                                else if (offset.x > 100 || velocity.x > 500) goPrev();
-                            }}
-                            className="absolute inset-0 w-full h-full will-change-[transform,opacity] cursor-grab active:cursor-grabbing transform-gpu overflow-hidden"
+                            className="absolute inset-0 w-full h-full transform-gpu overflow-hidden"
                         >
-                            {/* Static image container for maximum performance with large files */}
-                            <div className="w-full h-full transform-gpu overflow-hidden">
+                            {/* Product Image with Subtle Zoom */}
+                            <motion.div 
+                                initial={{ scale: 1.1 }}
+                                animate={{ scale: 1 }}
+                                transition={{ duration: 6, ease: "linear" }}
+                                className="w-full h-full relative"
+                            >
                                 <img
                                     src={slides[currentSlide].image}
-                                    className="w-full h-full object-cover transform-gpu"
+                                    className="w-full h-full object-cover transform-gpu brightness-[1.05]"
                                     alt={slides[currentSlide].title}
-                                    loading="eager"
-                                    decoding="async"
                                     draggable="false"
                                 />
-                            </div>
+                                <div className="absolute inset-0 backdrop-blur-[0.5px]" />
+                            </motion.div>
 
-                            {/* Text Content Overlay */}
-                            <div className="absolute inset-0 z-30 flex items-center justify-center pointer-events-none">
-                                <div className="max-width px-6 md:px-12 lg:px-20 text-center">
+                            {/* Text Content Overlay - Editorial Layout */}
+                            <div className="absolute inset-0 z-30 flex items-center justify-center pointer-events-none px-6">
+                                <div className="max-width text-center">
                                     <motion.div
                                         key={`text-${currentSlide}`}
-                                        initial={{ opacity: 0, y: 30 }}
+                                        initial={{ opacity: 0, y: 20 }}
                                         animate={{ opacity: 1, y: 0 }}
-                                        exit={{ opacity: 0, y: -30 }}
-                                        transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-                                        className="mb-10"
+                                        exit={{ opacity: 0, y: -20 }}
+                                        transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
+                                        className="relative"
                                     >
-                                        <span className="text-secondary text-[15px] md:text-xs uppercase tracking-[0.6em] font-bold mb-6 block">
-                                            {slides[currentSlide].subtitle}
-                                        </span>
-                                        <h1 className="text-4xl md:text-6xl text-white font-serif leading-tight tracking-tight mb-12 drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
+                                        {/* Minimalist Header Line */}
+                                        <div className="flex items-center justify-center gap-4 mb-10">
+                                            <div className="w-8 h-[0.5px] bg-secondary/40" />
+                                            <span className="text-secondary text-[12px] md:text-[14px] uppercase tracking-[0.8em] font-medium drop-shadow-sm">
+                                                {slides[currentSlide].subtitle}
+                                            </span>
+                                            <div className="w-8 h-[0.5px] bg-secondary/40" />
+                                        </div>
+
+                                        <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif leading-[1.1] tracking-tight mb-10 text-white drop-shadow-2xl">
                                             {slides[currentSlide].title.split(' ').map((word, i) => (
-                                                <span key={i} className={i === 1 ? 'font-display italic gold-gradient' : ''}>
-                                                    {word}{' '}
-                                                </span>
+                                                <React.Fragment key={i}>
+                                                    {i === 1 ? (
+                                                        <span className="font-display italic gold-gradient brightness-110 px-2">{word}</span>
+                                                    ) : (
+                                                        <span className="font-light">{word}</span>
+                                                    )}
+                                                    {' '}
+                                                </React.Fragment>
                                             ))}
                                         </h1>
-                                        <p className="text-white/90 font-light text-base md:text-xl lg:text-2xl leading-relaxed max-w-3xl mx-auto italic font-serif drop-shadow-md">
+
+                                        <p className="font-serif italic text-white/80 text-sm md:text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto font-light drop-shadow-md">
                                             {slides[currentSlide].description}
                                         </p>
+                                        
+                                        {/* Decorative Element */}
+                                        <motion.div 
+                                            initial={{ scaleX: 0 }}
+                                            animate={{ scaleX: 1 }}
+                                            transition={{ delay: 1, duration: 1.5 }}
+                                            className="w-24 h-[1px] bg-gradient-to-r from-transparent via-secondary/30 to-transparent mx-auto mt-12"
+                                        />
                                     </motion.div>
                                 </div>
                             </div>

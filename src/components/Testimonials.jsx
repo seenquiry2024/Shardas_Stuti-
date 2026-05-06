@@ -46,7 +46,7 @@ const Testimonials = () => {
                             
                             <div className="grid grid-cols-1 lg:grid-cols-5 gap-16 lg:gap-24">
                                 <div className="lg:col-span-3 space-y-10">
-                                    <h3 className="text-3xl md:text-4xl lg:text-5xl font-serif text-primary italic leading-tight border-l-4 border-secondary/20 pl-10">
+                                    <h3 className="text-2xl md:text-3xl lg:text-4xl font-serif text-primary italic leading-tight border-l-4 border-secondary/20 pl-10">
                                         “I still remember the first saree I sold — a rich maroon silk with a gold border. That moment stayed with me. It reminded me that sarees aren’t just fabric — <span className="gold-gradient">they’re part of someone’s story."</span>
                                     </h3>
                                     

@@ -25,7 +25,7 @@ const InstagramGallery = () => {
                     >
                         Social Presence
                     </motion.span>
-                    <h2 className="text-4xl md:text-5xl text-primary font-serif mb-4">
+                    <h2 className="text-2xl md:text-4xl text-primary font-serif mb-4">
                         #SharadaStuti<span className="text-secondary italic">Moments</span>
                     </h2>
                     <p className="text-primary/40 font-light text-sm">Join our journey of weaving heritage into the modern world.</p>

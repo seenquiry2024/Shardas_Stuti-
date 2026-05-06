@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Search, User } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import Magnetic from './Magnetic';
 import { BRAND_LOGO } from '../constants/images';
 
@@ -34,13 +34,8 @@ const Navbar = () => {
             <div className="max-width">
                 <div className={`relative flex items-center justify-between px-10 py-3 transition-all duration-1000 ${scrolled ? 'luxury-glass rounded-full shadow-lg' : 'bg-transparent'}`}>
                     
-                    {/* Left: Search & Menu */}
+                    {/* Left: Menu */}
                     <div className="flex items-center gap-8 flex-1">
-                        <Magnetic>
-                            <button className={`transition-colors p-2 ${overHero ? 'text-white/70 hover:text-white' : 'text-primary/70 hover:text-primary'}`}>
-                                <Search size={16} strokeWidth={1} />
-                            </button>
-                        </Magnetic>
                         <div className="hidden md:flex gap-10">
                             {navLinks.slice(0, 2).map((link) => (
                                 <a 
@@ -87,11 +82,7 @@ const Navbar = () => {
                             ))}
                         </div>
                         <div className="flex items-center gap-6">
-                            <Magnetic>
-                                <button className={`transition-colors hidden sm:block p-2 ${overHero ? 'text-white/90 hover:text-secondary' : 'text-primary hover:text-orange-accent'}`}>
-                                    <User size={18} strokeWidth={1.2} />
-                                </button>
-                            </Magnetic>
+
                             <button className={`md:hidden transition-colors ${overHero ? 'text-white' : 'text-primary'}`} onClick={() => setIsOpen(!isOpen)}>
                                 {isOpen ? <X size={20} /> : <Menu size={20} />}
                             </button>

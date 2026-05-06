@@ -34,7 +34,7 @@ const Footer = () => {
                         </div>
                         
                         <p className="text-ivory/40 font-light text-base leading-relaxed italic max-w-xs font-serif">
-                            “A legacy woven in silk, a tradition whispered in every thread. We curate masterpieces that celebrate the soul of Indian artistry.”
+                            “Trusted by Generations. Woven with Integrity. At Shardas Stuti, we curate masterpieces that celebrate the soul of Indian artistry.”
                         </p>
                         
                         <div className="flex gap-4">
@@ -56,7 +56,7 @@ const Footer = () => {
                             Collections
                         </h4>
                         <ul className="space-y-6 text-sm font-light text-ivory/50">
-                            {['The Bridal Edit', 'Banarasi Heritage', 'Handloom Silks', 'Festive Curations', 'Signature Chiffons'].map((link) => (
+                            {['The Swarnam Collection', 'The Lalitha Collection', 'The Gift of Grace', 'Work Wear Elegance', 'The Event Wear Sarees', 'Heritage Weaves'].map((link) => (
                                 <li key={link}>
                                     <a href="#" className="group flex items-center gap-0 hover:gap-3 transition-all duration-500 hover:text-white">
                                         <div className="w-0 h-[1px] bg-secondary group-hover:w-4 transition-all duration-500" />

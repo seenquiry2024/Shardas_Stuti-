@@ -1,19 +1,20 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React, { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { PLACEHOLDER_IMAGE } from '../constants/images';
-
-const sarees = Array.from({ length: 25 }, (_, i) => ({
-    id: i + 1,
-    name: `Exquisite Saree ${String(i + 1).padStart(2, '0')}`,
-    category: i % 2 === 0 ? "Silk Heritage" : "Artisan Cotton",
-    image: PLACEHOLDER_IMAGE
-}));
+import { SAREE_DATA } from '../constants/sareeData';
 
 const SareeCollectionGrid = ({ limit = 25 }) => {
-    const displayedSarees = sarees.slice(0, limit);
+    const [activeFilter, setActiveFilter] = useState("All");
+    
+    const filteredSarees = activeFilter === "All" 
+        ? SAREE_DATA 
+        : SAREE_DATA.filter(saree => saree.category === activeFilter);
+
+    const displayedSarees = filteredSarees.slice(0, limit);
     const isMainPage = limit < 25;
+
+    const categories = ["All", "The Bridal Edit", "Banarasi Heritage", "Handloom Silks", "Festive Curations", "Signature Chiffons"];
 
     return (
         <section id="curated-masterpieces" className="py-16 lg:py-24 bg-ivory/20 relative overflow-hidden">
@@ -41,78 +42,97 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="text-4xl md:text-6xl text-primary font-serif leading-tight max-w-4xl"
+                            className="text-3xl md:text-5xl text-primary font-serif leading-tight max-w-4xl"
                         >
                             Curated <span className="font-display italic text-secondary border-b-2 border-secondary/20">Masterpieces</span>
                         </motion.h2>
                         
-                        <div className="flex gap-10 border-b border-primary/5 pb-4 mt-4">
-                            {["All", "Silks", "Cottons", "Heritage"].map((f, i) => (
-                                <button key={f} className={`text-[14px] uppercase tracking-[0.3em] font-bold ${i === 0 ? 'text-primary' : 'text-primary/30'}`}>{f}</button>
+                        <div className="flex flex-wrap justify-center gap-4 md:gap-10 border-b border-primary/5 pb-6 mt-4">
+                            {categories.map((f) => (
+                                <button 
+                                    key={f} 
+                                    onClick={() => setActiveFilter(f)}
+                                    className={`text-[11px] md:text-[13px] uppercase tracking-[0.3em] font-bold py-2 transition-all duration-500 relative ${activeFilter === f ? 'text-primary' : 'text-primary/30 hover:text-primary'}`}
+                                >
+                                    {f}
+                                    {activeFilter === f && (
+                                        <motion.div 
+                                            layoutId="activeFilter"
+                                            className="absolute bottom-[-1px] left-0 w-full h-[2px] bg-secondary"
+                                        />
+                                    )}
+                                </button>
                             ))}
                         </div>
                     </div>
                 )}
 
                 {/* Centered 3-Column Masterpiece Grid */}
-                <div className="flex justify-center">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-20 max-w-[1200px] w-full justify-items-center">
-                        {displayedSarees.map((saree, index) => (
-                            <motion.div
-                                key={saree.id}
-                                initial={{ opacity: 0, y: 40 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true, margin: "-100px" }}
-                                transition={{ duration: 1, delay: (index % 4) * 0.1 }}
-                                className="group relative cursor-pointer"
-                            >
-                            <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-2xl group-hover:-translate-y-2">
-                                {/* Main Image with Scale Effect */}
-                                <div className="relative aspect-[3/4] overflow-hidden bg-white">
-                                    <img 
-                                        src={saree.image} 
-                                        alt={saree.name} 
-                                        className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-110" 
-                                    />
-                                    
-                                    {/* Cinematic Overlay: Reveal from Bottom */}
-                                    <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700 flex flex-col justify-end p-10">
-                                        <div className="translate-y-10 group-hover:translate-y-0 transition-all duration-700 delay-100">
-                                            <span className="text-secondary text-[14px] uppercase tracking-[0.5em] font-bold mb-4 block">
-                                                {saree.category}
-                                            </span>
-                                            <h3 className="text-white font-serif text-2xl mb-6 leading-tight">
-                                                {saree.name}
-                                            </h3>
-                                            <div className="flex items-center justify-between pt-6 border-t border-white/10">
-                                                <div className="flex flex-col">
-                                                    <span className="text-white/40 text-[12px] uppercase tracking-widest mb-1">Handcrafted with Love</span>
-                                                </div>
-                                                <div className="w-12 h-12 rounded-full border border-secondary/30 flex items-center justify-center group-hover:bg-secondary transition-all duration-500">
-                                                    <ArrowRight size={18} className="text-secondary group-hover:text-primary transition-colors" />
+                <div className="flex justify-center min-h-[600px]">
+                    <motion.div 
+                        layout
+                        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-20 max-w-[1200px] w-full justify-items-center"
+                    >
+                        <AnimatePresence mode='popLayout'>
+                            {displayedSarees.map((saree, index) => (
+                                <motion.div
+                                    layout
+                                    key={saree.id}
+                                    initial={{ opacity: 0, scale: 0.9 }}
+                                    animate={{ opacity: 1, scale: 1 }}
+                                    exit={{ opacity: 0, scale: 0.9 }}
+                                    transition={{ duration: 0.5 }}
+                                    viewport={{ once: true, margin: "-100px" }}
+                                    className="group relative cursor-pointer w-full max-w-[350px]"
+                                >
+                                    <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-2xl group-hover:-translate-y-2">
+                                        {/* Main Image with Scale Effect */}
+                                        <div className="relative aspect-[3/4] overflow-hidden bg-white">
+                                            <img 
+                                                src={saree.image} 
+                                                alt={saree.name} 
+                                                className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-110" 
+                                            />
+                                            
+                                            {/* Cinematic Overlay: Reveal from Bottom */}
+                                            <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700 flex flex-col justify-end p-10">
+                                                <div className="translate-y-10 group-hover:translate-y-0 transition-all duration-700 delay-100">
+                                                    <span className="text-secondary text-[14px] uppercase tracking-[0.5em] font-bold mb-4 block">
+                                                        {saree.category}
+                                                    </span>
+                                                    <h3 className="text-white font-serif text-2xl mb-6 leading-tight">
+                                                        {saree.name}
+                                                    </h3>
+                                                    <div className="flex items-center justify-between pt-6 border-t border-white/10">
+                                                        <div className="flex flex-col">
+                                                            <span className="text-white/40 text-[12px] uppercase tracking-widest mb-1">Handcrafted with Love</span>
+                                                        </div>
+                                                        <div className="w-12 h-12 rounded-full border border-secondary/30 flex items-center justify-center group-hover:bg-secondary transition-all duration-500">
+                                                            <ArrowRight size={18} className="text-secondary group-hover:text-primary transition-colors" />
+                                                        </div>
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
+                                        
+                                        {/* Floating Frame Detail */}
+                                        <div className="absolute inset-0 border border-white/0 group-hover:border-white/10 transition-colors pointer-events-none" />
                                     </div>
-                                </div>
-                                
-                                {/* Floating Frame Detail */}
-                                <div className="absolute inset-0 border border-white/0 group-hover:border-white/10 transition-colors pointer-events-none" />
-                            </div>
-                            
-                            {/* Sub-label for non-hover state (Minimalist) */}
-                            <div className="mt-6 flex justify-between items-start opacity-100 group-hover:opacity-0 transition-opacity duration-500 px-2">
-                                <div>
-                                    <h4 className="text-primary font-serif text-lg">{saree.name}</h4>
-                                    <p className="text-primary/30 text-[14px] uppercase tracking-[0.3em] mt-1">{saree.category}</p>
-                                </div>
-                            </div>
-                        </motion.div>
-                    ))}
-                    </div>
+                                    
+                                    {/* Sub-label for non-hover state (Minimalist) */}
+                                    <div className="mt-6 flex justify-between items-start opacity-100 group-hover:opacity-0 transition-opacity duration-500 px-2">
+                                        <div>
+                                            <h4 className="text-primary font-serif text-lg">{saree.name}</h4>
+                                            <p className="text-primary/30 text-[14px] uppercase tracking-[0.3em] mt-1">{saree.category}</p>
+                                        </div>
+                                    </div>
+                                </motion.div>
+                            ))}
+                        </AnimatePresence>
+                    </motion.div>
                 </div>
 
-                {isMainPage && (
+                {isMainPage && filteredSarees.length > limit && (
                     <div className="mt-16 text-center">
                         <Link 
                             to="/archive"
@@ -131,3 +151,4 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
 };
 
 export default SareeCollectionGrid;
+

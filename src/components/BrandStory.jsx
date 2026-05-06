@@ -42,10 +42,7 @@ const BrandStory = () => {
 
 
 
-                        {/* Vertical Heritage Tag */}
-                        <div className="absolute -bottom-24 -left-12 text-[14px] uppercase tracking-[1.2em] text-primary/30 font-bold rotate-90 origin-left select-none whitespace-nowrap">
-                            A LEGACY WOVEN IN SAREES
-                        </div>
+
                     </div>
 
                     {/* Right: Narrative & Manifesto */}
@@ -63,7 +60,7 @@ const BrandStory = () => {
                                 </span>
                             </div>
                             
-                            <h2 className="text-4xl md:text-6xl lg:text-7xl text-primary font-serif mb-10 lg:mb-14 leading-[0.9] lg:leading-[0.85] tracking-tight">
+                            <h2 className="text-3xl md:text-4xl lg:text-5xl text-primary font-serif mb-10 lg:mb-14 leading-[0.9] lg:leading-[0.85] tracking-tight">
                                 <span className="block overflow-hidden pb-2 lg:pb-4">
                                     <motion.span 
                                         initial={{ y: "100%" }}
@@ -72,7 +69,7 @@ const BrandStory = () => {
                                         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
                                         className="block"
                                     >
-                                        A Legacy Woven
+                                        Trusted by Generations.
                                     </motion.span>
                                 </span>
                                 <span className="block overflow-hidden">
@@ -83,7 +80,7 @@ const BrandStory = () => {
                                         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
                                         className="font-display italic gold-gradient block"
                                     >
-                                        in Sarees
+                                        Woven with Integrity
                                     </motion.span>
                                 </span>
                             </h2>
@@ -133,7 +130,7 @@ const BrandStory = () => {
                     <div className="flex flex-col md:flex-row items-end justify-between mb-24 gap-10">
                         <div className="max-w-2xl">
                             <span className="text-secondary uppercase tracking-[0.5em] text-[15px] font-bold mb-6 block">Press & Media</span>
-                            <h3 className="text-4xl md:text-6xl text-primary font-serif">Articles that Speak <br /><span className="italic gold-gradient font-display">About Me</span></h3>
+                            <h3 className="text-2xl md:text-4xl text-primary font-serif">Articles that Speak <br /><span className="italic gold-gradient font-display">About Me</span></h3>
                         </div>
                         <p className="text-primary/40 text-[15px] uppercase tracking-[0.3em] font-bold pb-4">Featured Publications</p>
                     </div>

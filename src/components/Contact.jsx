@@ -19,7 +19,7 @@ const Contact = () => {
                             viewport={{ once: true }}
                         >
                             <span className="text-secondary uppercase tracking-[0.8em] text-[15px] font-bold mb-10 block">Visit the Atelier</span>
-                            <h2 className="text-5xl md:text-7xl text-primary font-serif leading-tight mb-8">
+                            <h2 className="text-3xl md:text-5xl text-primary font-serif leading-tight mb-8">
                                 Where Tradition <span className="italic font-display gold-gradient">Meets You</span>
                             </h2>
                             <p className="text-primary/50 font-light text-xl leading-relaxed font-serif italic max-w-lg">

@@ -45,7 +45,7 @@ const Bestsellers = () => {
                             <span className="text-secondary uppercase tracking-[0.5em] text-[15px] font-bold">The Masterpieces</span>
                             <div className="w-12 h-[1px] bg-secondary/20" />
                         </motion.div>
-                        <h2 className="text-6xl md:text-8xl text-primary font-serif leading-[1.1]">
+                        <h2 className="text-4xl md:text-6xl text-primary font-serif leading-[1.1]">
                             <span className="block overflow-hidden pb-2 lg:pb-4">
                                 <motion.span 
                                     initial={{ y: "100%" }}

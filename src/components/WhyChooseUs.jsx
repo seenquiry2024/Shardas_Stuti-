@@ -54,7 +54,7 @@ const WhyChooseUs = () => {
                         className="flex flex-col items-center"
                     >
                         <span className="text-secondary uppercase tracking-[0.8em] text-[15px] font-bold mb-10">Our Philosophy</span>
-                        <h2 className="text-5xl md:text-7xl lg:text-8xl text-primary font-serif leading-tight">
+                        <h2 className="text-3xl md:text-5xl lg:text-6xl text-primary font-serif leading-tight">
                             The Pillars of <span className="italic font-display gold-gradient">Heritage</span>
                         </h2>
                         <div className="w-20 h-[1px] bg-secondary/30 mt-16" />

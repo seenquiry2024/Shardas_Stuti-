@@ -8,8 +8,8 @@ import SareeCollectionGrid from './components/SareeCollectionGrid'
 import WhyChooseUs from './components/WhyChooseUs'
 import BrandStory from './components/BrandStory'
 import Testimonials from './components/Testimonials'
-import InstagramGallery from './components/InstagramGallery'
 import Contact from './components/Contact'
+import PromoBanner from './components/PromoBanner'
 import Footer from './components/Footer'
 import PageLoader from './components/PageLoader'
 import CustomCursor from './components/CustomCursor'
@@ -31,13 +31,13 @@ const HomePage = () => (
   <>
     <Hero />
     <BrandStory />
+    <PromoBanner />
     <Collections />
     <section className="relative z-10">
       <WhyChooseUs />
     </section>
     <SareeCollectionGrid limit={6} />
     <Testimonials />
-    <InstagramGallery />
     <Contact />
   </>
 );
