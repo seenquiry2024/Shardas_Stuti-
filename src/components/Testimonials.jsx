@@ -57,11 +57,11 @@ const Testimonials = () => {
 
                                 <div className="lg:col-span-2 flex flex-col justify-end lg:items-end text-left lg:text-right">
                                     <div className="flex items-center lg:flex-row-reverse gap-8 mb-8">
-                                        <div className="w-20 h-20 rounded-full overflow-hidden border border-secondary/20 p-1">
+                                        <div className="flex-shrink-0 w-24 h-24 rounded-full overflow-hidden border border-secondary/20 p-1 bg-white shadow-sm">
                                             <img 
                                                 src={FOUNDER_IMAGE} 
                                                 alt="Ranjini Venkataraman" 
-                                                className="w-full h-full object-cover rounded-full"
+                                                className="w-full h-full object-cover object-center rounded-full"
                                             />
                                         </div>
                                         <div>
