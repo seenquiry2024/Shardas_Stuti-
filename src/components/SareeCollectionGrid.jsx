@@ -128,16 +128,13 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                 </div>
 
                 {isMainPage && filteredSarees.length > limit && (
-                    <div className="mt-20 text-center">
+                    <div className="mt-16 text-center">
                         <Link 
                             to="/archive"
-                            className="group relative inline-flex items-center justify-center px-16 py-6 border-y border-primary/5 hover:border-primary/20 transition-all duration-1000"
+                            className="group relative inline-flex items-center justify-center px-14 py-4 border border-primary/20 rounded-full transition-all duration-700 hover:border-primary"
                         >
-                            {/* Decorative Side Accents */}
-                            <div className="absolute top-0 left-0 h-full w-[1px] bg-primary/0 group-hover:bg-primary/20 transition-all duration-700 -translate-x-4 group-hover:translate-x-0" />
-                            <div className="absolute top-0 right-0 h-full w-[1px] bg-primary/0 group-hover:bg-primary/20 transition-all duration-700 translate-x-4 group-hover:translate-x-0" />
-                            
-                            <span className="text-primary uppercase tracking-[0.6em] text-[9px] font-bold transition-all duration-1000 group-hover:tracking-[0.8em]">
+                            <div className="absolute inset-0 bg-primary opacity-0 scale-[0.98] group-hover:opacity-100 group-hover:scale-100 transition-all duration-700 rounded-full" />
+                            <span className="relative z-10 text-primary group-hover:text-white uppercase tracking-[0.4em] text-[10px] font-bold transition-all duration-700">
                                 Full Archive
                             </span>
                         </Link>
