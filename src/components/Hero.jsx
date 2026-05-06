@@ -166,11 +166,11 @@ const Hero = () => {
                             >
                                 <img
                                     src={slides[currentSlide].image}
-                                    className="w-full h-full object-cover transform-gpu brightness-[1.05]"
+                                    className="w-full h-full object-cover transform-gpu brightness-[1.05] contrast-[1.05] saturate-[1.05]"
                                     alt={slides[currentSlide].title}
                                     draggable="false"
                                 />
-                                <div className="absolute inset-0 backdrop-blur-[0.5px]" />
+                                <div className="absolute inset-0 bg-black/5" />
                             </motion.div>
 
                             {/* Text Content Overlay - Editorial Layout */}
