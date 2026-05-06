@@ -30,18 +30,18 @@ const Navbar = () => {
     ];
 
     return (
-        <nav className={`fixed top-0 left-0 w-full z-[100] transition-all duration-1000 ${scrolled ? 'py-2' : 'py-5'}`}>
+        <nav className={`fixed top-0 left-0 w-full z-[100] transition-all duration-1000 ${scrolled ? 'py-1' : 'py-3'}`}>
             <div className="max-width">
-                <div className={`relative flex items-center justify-between px-10 py-3 transition-all duration-1000 ${scrolled ? 'luxury-glass rounded-full shadow-lg' : 'bg-transparent'}`}>
+                <div className={`relative flex items-center justify-between px-8 py-2 transition-all duration-1000 ${scrolled ? 'luxury-glass rounded-full shadow-lg' : 'bg-transparent'}`}>
                     
                     {/* Left: Menu */}
-                    <div className="flex items-center gap-8 flex-1">
-                        <div className="hidden md:flex gap-10">
+                    <div className="flex items-center gap-6 flex-1">
+                        <div className="hidden md:flex gap-8">
                             {navLinks.slice(0, 2).map((link) => (
                                 <a 
                                     key={link.name} 
                                     href={link.href} 
-                                    className={`text-[15px] uppercase tracking-[0.4em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
+                                    className={`text-[11px] uppercase tracking-[0.5em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
                                 >
                                     {link.name}
                                 </a>
@@ -56,35 +56,35 @@ const Navbar = () => {
                                 initial={{ opacity: 0, y: -10 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 className="overflow-hidden flex items-center justify-center"
-                                style={{ height: '50px', width: '150px' }}
+                                style={{ height: '40px', width: '120px' }}
                             >
                                 <img 
                                     src={BRAND_LOGO} 
                                     alt="Shardas Stuti" 
                                     className="w-full h-auto transition-all duration-700 group-hover:scale-[1.8]"
-                                    style={{ transform: 'scale(1.5)', marginTop: '0px' }}
+                                    style={{ transform: 'scale(1.4)', marginTop: '0px' }}
                                 />
                             </motion.div>
                         </a>
                     </div>
 
                     {/* Right: Actions */}
-                    <div className="flex items-center justify-end gap-8 flex-1">
-                        <div className="hidden md:flex gap-10">
+                    <div className="flex items-center justify-end gap-6 flex-1">
+                        <div className="hidden md:flex gap-8">
                             {navLinks.slice(2).map((link) => (
                                 <a 
                                     key={link.name} 
                                     href={link.href} 
-                                    className={`text-[15px] uppercase tracking-[0.4em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
+                                    className={`text-[11px] uppercase tracking-[0.5em] font-bold transition-colors ${overHero ? 'text-white/40 hover:text-white' : 'text-primary/60 hover:text-primary'}`}
                                 >
                                     {link.name}
                                 </a>
                             ))}
                         </div>
-                        <div className="flex items-center gap-6">
+                        <div className="flex items-center gap-4">
 
                             <button className={`md:hidden transition-colors ${overHero ? 'text-white' : 'text-primary'}`} onClick={() => setIsOpen(!isOpen)}>
-                                {isOpen ? <X size={20} /> : <Menu size={20} />}
+                                {isOpen ? <X size={18} /> : <Menu size={18} />}
                             </button>
                         </div>
                     </div>

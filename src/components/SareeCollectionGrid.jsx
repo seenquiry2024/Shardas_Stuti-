@@ -17,48 +17,48 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
     const categories = ["All", "The Bridal Edit", "Banarasi Heritage", "Handloom Silks", "Festive Curations", "Signature Chiffons"];
 
     return (
-        <section id="curated-masterpieces" className="py-16 lg:py-20 bg-ivory/20 relative overflow-hidden">
+        <section id="curated-masterpieces" className="py-12 lg:py-16 bg-ivory/20 relative overflow-hidden">
             {/* Artistic Watermark */}
             <div className="absolute top-20 left-1/2 -translate-x-1/2 text-[15vw] font-serif text-primary/[0.03] select-none pointer-events-none z-0 whitespace-nowrap">
                 MASTERPIECE
             </div>
 
-            <div className="max-width px-6 md:px-12 relative z-10">
+            <div className="max-width px-4 md:px-8 relative z-10">
                 {isMainPage && (
-                    <div className="mb-12 flex flex-col items-center text-center gap-6">
+                    <div className="mb-10 flex flex-col items-center text-center gap-4">
                         <motion.div
                             initial={{ opacity: 0, y: 10 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="flex items-center gap-4"
+                            className="flex items-center gap-3"
                         >
-                            <div className="w-12 h-[1px] bg-secondary/30" />
-                            <span className="text-secondary uppercase tracking-[0.5em] text-[13px] font-bold">
+                            <div className="w-8 h-[1px] bg-secondary/30" />
+                            <span className="text-secondary uppercase tracking-[0.4em] text-[11px] font-bold">
                                 The Signature Archive
                             </span>
-                            <div className="w-12 h-[1px] bg-secondary/30" />
+                            <div className="w-8 h-[1px] bg-secondary/30" />
                         </motion.div>
                         <motion.h2
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="text-3xl md:text-4xl text-primary font-serif leading-tight max-w-4xl"
+                            className="text-2xl md:text-3xl text-primary font-serif leading-tight max-w-4xl"
                         >
-                            Curated <span className="font-display italic text-secondary border-b-2 border-secondary/20">Masterpieces</span>
+                            Curated <span className="font-display italic text-secondary border-b border-secondary/20">Masterpieces</span>
                         </motion.h2>
                         
-                        <div className="flex flex-wrap justify-center gap-4 md:gap-8 border-b border-primary/5 pb-4 mt-2">
+                        <div className="flex flex-wrap justify-center gap-3 md:gap-6 border-b border-primary/5 pb-3 mt-1">
                             {categories.map((f) => (
                                 <button 
                                     key={f} 
                                     onClick={() => setActiveFilter(f)}
-                                    className={`text-[10px] md:text-[11px] uppercase tracking-[0.3em] font-bold py-2 transition-all duration-500 relative ${activeFilter === f ? 'text-primary' : 'text-primary/30 hover:text-primary'}`}
+                                    className={`text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-bold py-2 transition-all duration-500 relative ${activeFilter === f ? 'text-primary' : 'text-primary/30 hover:text-primary'}`}
                                 >
                                     {f}
                                     {activeFilter === f && (
                                         <motion.div 
                                             layoutId="activeFilter"
-                                            className="absolute bottom-[-1px] left-0 w-full h-[2px] bg-secondary"
+                                            className="absolute bottom-[-1px] left-0 w-full h-[1.5px] bg-secondary"
                                         />
                                     )}
                                 </button>
@@ -67,25 +67,25 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                     </div>
                 )}
 
-                {/* Centered 4-Column Responsive Grid */}
-                <div className="flex justify-center min-h-[500px]">
+                {/* High Density 5-Column Grid */}
+                <div className="flex justify-center min-h-[400px]">
                     <motion.div 
                         layout
-                        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 lg:gap-10 max-w-[1400px] w-full justify-items-center"
+                        className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 lg:gap-8 max-w-[1600px] w-full justify-items-center"
                     >
                         <AnimatePresence mode='popLayout'>
                             {displayedSarees.map((saree, index) => (
                                 <motion.div
                                     layout
                                     key={saree.id}
-                                    initial={{ opacity: 0, scale: 0.95 }}
+                                    initial={{ opacity: 0, scale: 0.98 }}
                                     animate={{ opacity: 1, scale: 1 }}
-                                    exit={{ opacity: 0, scale: 0.95 }}
-                                    transition={{ duration: 0.4 }}
+                                    exit={{ opacity: 0, scale: 0.98 }}
+                                    transition={{ duration: 0.3 }}
                                     viewport={{ once: true, margin: "-100px" }}
-                                    className="group relative cursor-pointer w-full max-w-[300px]"
+                                    className="group relative cursor-pointer w-full max-w-[240px]"
                                 >
-                                    <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-xl group-hover:-translate-y-1">
+                                    <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-lg group-hover:-translate-y-1">
                                         {/* Main Image with Scale Effect */}
                                         <div className="relative aspect-[4/5] overflow-hidden bg-white">
                                             <img 
@@ -94,19 +94,19 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                                 className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-105" 
                                             />
                                             
-                                            {/* Cinematic Overlay: Reveal from Bottom */}
-                                            <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700 flex flex-col justify-end p-6">
-                                                <div className="translate-y-6 group-hover:translate-y-0 transition-all duration-700 delay-75">
-                                                    <span className="text-secondary text-[12px] uppercase tracking-[0.5em] font-bold mb-2 block">
+                                            {/* Cinematic Overlay: Revealed on Hover */}
+                                            <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-5">
+                                                <div className="translate-y-4 group-hover:translate-y-0 transition-all duration-500 delay-75">
+                                                    <span className="text-secondary text-[10px] uppercase tracking-[0.4em] font-bold mb-1 block">
                                                         {saree.category}
                                                     </span>
-                                                    <h3 className="text-white font-serif text-xl mb-4 leading-tight">
+                                                    <h3 className="text-white font-serif text-lg mb-3 leading-tight">
                                                         {saree.name}
                                                     </h3>
-                                                    <div className="flex items-center justify-between pt-4 border-t border-white/10">
-                                                        <span className="text-white/40 text-[10px] uppercase tracking-widest">Pure Heritage</span>
-                                                        <div className="w-8 h-8 rounded-full border border-secondary/30 flex items-center justify-center group-hover:bg-secondary transition-all duration-500">
-                                                            <ArrowRight size={14} className="text-secondary group-hover:text-primary transition-colors" />
+                                                    <div className="flex items-center justify-between pt-3 border-t border-white/10">
+                                                        <span className="text-white/40 text-[9px] uppercase tracking-widest">Heritage</span>
+                                                        <div className="w-7 h-7 rounded-full border border-secondary/30 flex items-center justify-center group-hover:bg-secondary transition-all duration-500">
+                                                            <ArrowRight size={12} className="text-secondary group-hover:text-primary transition-colors" />
                                                         </div>
                                                     </div>
                                                 </div>
@@ -115,10 +115,10 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                     </div>
                                     
                                     {/* Sub-label for non-hover state */}
-                                    <div className="mt-4 flex justify-between items-start opacity-100 group-hover:opacity-0 transition-opacity duration-500 px-1">
+                                    <div className="mt-3 flex justify-between items-start opacity-100 group-hover:opacity-0 transition-opacity duration-500 px-1">
                                         <div>
-                                            <h4 className="text-primary font-serif text-[15px]">{saree.name}</h4>
-                                            <p className="text-primary/30 text-[11px] uppercase tracking-[0.3em] mt-1">{saree.category}</p>
+                                            <h4 className="text-primary font-serif text-[13px] leading-tight">{saree.name}</h4>
+                                            <p className="text-primary/30 text-[9px] uppercase tracking-[0.2em] mt-1">{saree.category}</p>
                                         </div>
                                     </div>
                                 </motion.div>
@@ -128,14 +128,14 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                 </div>
 
                 {isMainPage && filteredSarees.length > limit && (
-                    <div className="mt-12 text-center">
+                    <div className="mt-10 text-center">
                         <Link 
                             to="/archive"
-                            className="group relative inline-block px-12 py-4 border border-primary/10 overflow-hidden"
+                            className="group relative inline-block px-10 py-3 border border-primary/10 overflow-hidden"
                         >
                             <div className="absolute inset-0 bg-primary translate-y-full group-hover:translate-y-0 transition-transform duration-700" />
-                            <span className="relative text-primary group-hover:text-white uppercase tracking-[0.5em] text-[13px] font-bold transition-colors">
-                                View Full Archive
+                            <span className="relative text-primary group-hover:text-white uppercase tracking-[0.4em] text-[11px] font-bold transition-colors">
+                                Full Archive
                             </span>
                         </Link>
                     </div>
