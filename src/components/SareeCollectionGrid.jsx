@@ -131,13 +131,12 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                     <div className="mt-16 text-center">
                         <Link 
                             to="/archive"
-                            className="group relative inline-flex items-center gap-6 px-12 py-4 border border-primary/20 overflow-hidden transition-all duration-700 hover:border-primary"
+                            className="group relative inline-flex items-center justify-center px-16 py-5 border border-primary/20 overflow-hidden transition-all duration-700 hover:border-primary/50"
                         >
-                            <div className="absolute inset-0 bg-primary origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]" />
-                            <span className="relative z-10 text-primary group-hover:text-white uppercase tracking-[0.4em] text-[10px] font-bold transition-colors duration-500">
-                                View Full Archive
+                            <div className="absolute inset-0 bg-primary translate-y-[101%] group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.19,1,0.22,1)]" />
+                            <span className="relative z-10 text-primary group-hover:text-white uppercase tracking-[0.4em] text-[10px] font-bold transition-colors duration-500 delay-75">
+                                Full Archive
                             </span>
-                            <ArrowRight className="relative z-10 text-primary group-hover:text-white transition-all duration-500 group-hover:translate-x-2" size={14} strokeWidth={1.5} />
                         </Link>
                     </div>
                 )}
