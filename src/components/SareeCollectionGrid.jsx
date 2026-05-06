@@ -114,13 +114,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                         </div>
                                     </div>
                                     
-                                    {/* Sub-label for non-hover state */}
-                                    <div className="mt-2.5 flex justify-between items-start opacity-100 group-hover:opacity-0 transition-opacity duration-500 px-1">
-                                        <div>
-                                            <h4 className="text-primary font-serif text-[12px] leading-tight">{saree.name}</h4>
-                                            <p className="text-primary/30 text-[8px] uppercase tracking-[0.2em] mt-1">{saree.category}</p>
-                                        </div>
-                                    </div>
+
                                 </motion.div>
                             ))}
                         </AnimatePresence>
