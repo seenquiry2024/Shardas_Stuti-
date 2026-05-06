@@ -35,7 +35,7 @@ const pillars = [
 
 const WhyChooseUs = () => {
     return (
-        <section className="py-40 bg-white relative overflow-hidden">
+        <section className="py-20 bg-white relative overflow-hidden">
             {/* Background Architectural Layer */}
             <div className="absolute inset-0 bg-architectural-grid pointer-events-none opacity-[0.03]" />
             
@@ -46,18 +46,18 @@ const WhyChooseUs = () => {
 
             <div className="max-width relative z-10 px-6 md:px-12">
                 {/* Header: Centered & Authoritative */}
-                <div className="text-center mb-32">
+                <div className="text-center mb-20">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         className="flex flex-col items-center"
                     >
-                        <span className="text-secondary uppercase tracking-[0.8em] text-[15px] font-bold mb-10">Our Philosophy</span>
+                        <span className="text-secondary uppercase tracking-[0.8em] text-[13px] font-bold mb-6">Our Philosophy</span>
                         <h2 className="text-3xl md:text-5xl lg:text-6xl text-primary font-serif leading-tight">
                             The Pillars of <span className="italic font-display gold-gradient">Heritage</span>
                         </h2>
-                        <div className="w-20 h-[1px] bg-secondary/30 mt-16" />
+                        <div className="w-12 h-[1px] bg-secondary/30 mt-10" />
                     </motion.div>
                 </div>
 

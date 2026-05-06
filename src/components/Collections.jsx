@@ -62,7 +62,7 @@ const offeringCategories = [
 
 const Collections = () => {
     return (
-        <section id="collections" className="py-20 bg-white relative overflow-hidden">
+        <section id="offerings" className="py-16 lg:py-20 bg-white relative overflow-hidden">
             {/* Background Texture Layers */}
             <div className="absolute inset-0 bg-pattern-dots pointer-events-none" />
             
@@ -71,21 +71,22 @@ const Collections = () => {
                 Offerings
             </div>
 
-            <div className="max-width relative z-10 px-6 md:px-0">
-                <div className="text-center mb-16 lg:mb-20">
+            <div className="max-width px-6 md:px-12 relative z-10">
+                <div className="flex flex-col items-center mb-12 lg:mb-16">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
+                        className="text-center"
                     >
-                        <span className="text-secondary uppercase tracking-[0.6em] text-[15px] font-bold mb-4 lg:mb-6 block">
+                        <span className="text-secondary uppercase tracking-[0.6em] text-[13px] font-bold mb-4 block">
                             Curated Masterpieces
                         </span>
-                        <h2 className="text-3xl md:text-4xl lg:text-5xl text-primary font-serif mb-6 lg:mb-8">
+                        <h2 className="text-3xl md:text-4xl lg:text-5xl text-primary font-serif mb-6">
                             The <span className="italic font-display gold-gradient">Offerings</span>
                         </h2>
-                        <div className="w-12 lg:w-16 h-[1px] bg-primary/10 mx-auto mb-16" />
-                        <p className="text-primary/60 font-light text-lg lg:text-2xl leading-relaxed max-w-3xl mx-auto font-serif italic">
+                        <div className="w-12 h-[1px] bg-primary/10 mx-auto mb-10" />
+                        <p className="text-primary/60 font-light text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto font-serif italic">
                             "From timeless classics to contemporary favourites, our drapes are crafted to honour tradition while embracing modern sensibilities."
                         </p>
                     </motion.div>
