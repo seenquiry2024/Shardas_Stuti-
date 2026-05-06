@@ -22,13 +22,13 @@
     @apply font-serif tracking-tight;
   }
 
-  /* Global Image Clarity Enhancements (4K Effect) */
+  /* Global Image Clarity Enhancements (4K DSLR Effect) */
   img {
     image-rendering: high-quality;
     image-rendering: -webkit-optimize-contrast;
     transform: translateZ(0);
     backface-visibility: hidden;
-    @apply contrast-[1.02] saturate-[1.05];
+    @apply contrast-[1.08] saturate-[1.12] brightness-[1.02];
   }
 }
 
