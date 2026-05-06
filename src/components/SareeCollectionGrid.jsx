@@ -93,7 +93,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                 </div>
 
                 {isMainPage && filteredSarees.length > limit && (
-                    <div className="mt-16 text-center">
+                    <div className="mt-6 text-center">
                         <Link 
                             to="/archive"
                             className="group relative inline-flex items-center justify-center px-14 py-4 border border-primary/20 rounded-full transition-all duration-700 hover:border-primary"
