@@ -95,19 +95,10 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                             />
                                             
                                             {/* Cinematic Overlay: Revealed on Hover */}
-                                            <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-4">
-                                                <div className="translate-y-3 group-hover:translate-y-0 transition-all duration-500 delay-75">
-                                                    <span className="text-secondary text-[9px] uppercase tracking-[0.4em] font-bold mb-1 block">
-                                                        {saree.category}
-                                                    </span>
-                                                    <h3 className="text-white font-serif text-base mb-2 leading-tight">
-                                                        {saree.name}
-                                                    </h3>
-                                                    <div className="flex items-center justify-between pt-2 border-t border-white/10">
-                                                        <span className="text-white/40 text-[8px] uppercase tracking-widest">Legacy</span>
-                                                        <div className="w-6 h-6 rounded-full border border-secondary/30 flex items-center justify-center group-hover:bg-secondary transition-all duration-500">
-                                                            <ArrowRight size={10} className="text-secondary group-hover:text-primary transition-colors" />
-                                                        </div>
+                                            <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-4">
+                                                <div className="flex justify-end pt-2">
+                                                    <div className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center group-hover:bg-white/10 backdrop-blur-sm transition-all duration-500">
+                                                        <ArrowRight size={14} className="text-white transition-colors" />
                                                     </div>
                                                 </div>
                                             </div>
