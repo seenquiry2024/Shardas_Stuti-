@@ -6,7 +6,7 @@ const slides = [
     { 
         id: 1, 
         image: HERO_IMAGE_1,
-        title: "The Legacy Archive",
+        title: "The Timeless Archive",
         subtitle: "Every Woman’s Dream Woven to Perfection",
         description: "Step into a world woven with tradition, artistry, and timeless grace. We celebrate the soul of India through its most iconic attire."
     },
