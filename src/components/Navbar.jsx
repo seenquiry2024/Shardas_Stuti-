@@ -30,18 +30,18 @@ const Navbar = () => {
     ];
 
     return (
-        <nav className={`fixed top-0 left-0 w-full z-[100] transition-all duration-1000 border-b ${scrolled ? 'bg-ivory/90 backdrop-blur-2xl border-primary/5 py-4 shadow-sm' : 'bg-gradient-to-b from-black/40 to-transparent border-transparent py-6'}`}>
-            <div className="max-width">
-                <div className="relative flex items-center justify-between">
+        <nav className={`fixed left-0 w-full z-[100] transition-all duration-700 px-4 ${scrolled ? 'top-4' : 'top-6'}`}>
+            <div className="max-w-4xl mx-auto">
+                <div className={`relative flex items-center justify-between px-8 py-2.5 transition-all duration-700 rounded-full backdrop-blur-lg ${scrolled ? 'bg-ivory/90 shadow-xl border border-primary/10' : 'bg-black/10 border border-white/20'}`}>
                     
                     {/* Left: Menu */}
-                    <div className="flex items-center gap-8 flex-1">
-                        <div className="hidden md:flex gap-10">
+                    <div className="flex items-center gap-6 flex-1">
+                        <div className="hidden md:flex gap-8">
                             {navLinks.slice(0, 2).map((link) => (
                                 <a 
                                     key={link.name} 
                                     href={link.href} 
-                                    className={`relative text-[10px] uppercase tracking-[0.3em] font-semibold transition-all duration-500 hover:tracking-[0.4em] ${!scrolled && overHero ? 'text-white/80 hover:text-white' : 'text-primary/70 hover:text-primary'}`}
+                                    className={`relative text-[9px] uppercase tracking-[0.2em] font-semibold transition-all duration-500 hover:tracking-[0.3em] ${!scrolled && overHero ? 'text-white/80 hover:text-white' : 'text-primary/70 hover:text-primary'}`}
                                 >
                                     {link.name}
                                 </a>
@@ -56,7 +56,7 @@ const Navbar = () => {
                                 initial={{ opacity: 0, y: -10 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 className="overflow-hidden flex items-center justify-center"
-                                style={{ height: '40px', width: '120px' }}
+                                style={{ height: '28px', width: '90px' }}
                             >
                                 <img 
                                     src={BRAND_LOGO} 
@@ -69,13 +69,13 @@ const Navbar = () => {
                     </div>
 
                     {/* Right: Actions */}
-                    <div className="flex items-center justify-end gap-8 flex-1">
-                        <div className="hidden md:flex gap-10">
+                    <div className="flex items-center justify-end gap-6 flex-1">
+                        <div className="hidden md:flex gap-8">
                             {navLinks.slice(2).map((link) => (
                                 <a 
                                     key={link.name} 
                                     href={link.href} 
-                                    className={`relative text-[10px] uppercase tracking-[0.3em] font-semibold transition-all duration-500 hover:tracking-[0.4em] ${!scrolled && overHero ? 'text-white/80 hover:text-white' : 'text-primary/70 hover:text-primary'}`}
+                                    className={`relative text-[9px] uppercase tracking-[0.2em] font-semibold transition-all duration-500 hover:tracking-[0.3em] ${!scrolled && overHero ? 'text-white/80 hover:text-white' : 'text-primary/70 hover:text-primary'}`}
                                 >
                                     {link.name}
                                 </a>
@@ -84,7 +84,7 @@ const Navbar = () => {
                         <div className="flex items-center gap-4">
 
                             <button className={`md:hidden transition-colors ${!scrolled && overHero ? 'text-white' : 'text-primary'}`} onClick={() => setIsOpen(!isOpen)}>
-                                {isOpen ? <X size={20} /> : <Menu size={20} />}
+                                {isOpen ? <X size={16} /> : <Menu size={16} />}
                             </button>
                         </div>
                     </div>
