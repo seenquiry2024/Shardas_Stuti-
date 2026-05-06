@@ -1,18 +1,18 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { HERO_IMAGE_1, HERO_IMAGE_2, HERO_IMAGE_3, HERO_IMAGE_4, HERO_IMAGE_5, COL_PURPLE_ORANGE, COL_ORANGE_PINK } from '../constants/images';
+import { HERO_IMAGE_1, HERO_IMAGE_2, HERO_IMAGE_3, HERO_IMAGE_4, HERO_IMAGE_5, COL_BLACK_PINK, HERO_ORANGE_PINK } from '../constants/images';
 
 const slides = [
     { 
         id: 1, 
-        image: COL_ORANGE_PINK,
+        image: HERO_IMAGE_1,
         title: "The Heritage Archive",
         subtitle: "Every Woman’s Dream Woven to Perfection",
         description: "Step into a world woven with heritage, artistry, and timeless grace. We celebrate the soul of India through its most iconic attire."
     },
     { 
         id: 2, 
-        image: COL_PURPLE_ORANGE,
+        image: HERO_ORANGE_PINK,
         title: "The Poetry of the Loom",
         subtitle: "Bridal Masterpieces",
         description: "From festive celebrations to everyday elegance, our sarees are curated to make you feel radiant and empowered."
@@ -166,8 +166,7 @@ const Hero = () => {
                             >
                                 <img
                                     src={slides[currentSlide].image}
-                                    className="w-full h-full object-cover transform-gpu brightness-[1.1] contrast-[1.1] saturate-[1.1]"
-                                    style={{ imageRendering: 'auto', backfaceVisibility: 'hidden' }}
+                                    className="w-full h-full object-cover transform-gpu brightness-[1.05] contrast-[1.05] saturate-[1.05]"
                                     alt={slides[currentSlide].title}
                                     draggable="false"
                                 />
