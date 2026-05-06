@@ -71,7 +71,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                 <div className="flex justify-center min-h-[350px]">
                     <motion.div 
                         layout
-                        className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 lg:gap-6 max-w-[1400px] w-full justify-items-center"
+                        className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 lg:gap-6 max-w-[1600px] w-full justify-items-center"
                     >
                         <AnimatePresence mode='popLayout'>
                             {displayedSarees.map((saree, index) => (
