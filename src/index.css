@@ -21,6 +21,15 @@
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif tracking-tight;
   }
+
+  /* Global Image Clarity Enhancements (4K Effect) */
+  img {
+    image-rendering: high-quality;
+    image-rendering: -webkit-optimize-contrast;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    @apply contrast-[1.02] saturate-[1.05];
+  }
 }
 
 /* Luxury Grain Overlay */
