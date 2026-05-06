@@ -77,7 +77,7 @@ export const SAREE_DATA = [
         name: "Village Cotton Checks",
         category: "Handloom Silks",
         image: COL_MAROON_CHECKS,
-        description: "Honest and earthy — this maroon village cotton with its bright checks carries the soul of the handloom."
+        description: "Honest and earthy - this maroon village cotton with its bright checks carries the soul of the handloom."
     },
     {
         id: 11,
@@ -98,14 +98,14 @@ export const SAREE_DATA = [
         name: "Ikat Temple Grey",
         category: "Banarasi Legacy",
         image: COL_GREY_MAROON,
-        description: "A sophisticated grey silk with ikat-inspired temple motifs and a deep maroon zari border — elegance in restraint."
+        description: "A sophisticated grey silk with ikat-inspired temple motifs and a deep maroon zari border - elegance in restraint."
     },
     {
         id: 14,
         name: "Kalamkari Legacy",
         category: "Signature Chiffons",
         image: COL_KALAMKARI,
-        description: "Mythic motifs come alive on this richly woven kalamkari drape — a storytelling tradition folded in silk."
+        description: "Mythic motifs come alive on this richly woven kalamkari drape - a storytelling tradition folded in silk."
     },
     {
         id: 15,
@@ -119,21 +119,21 @@ export const SAREE_DATA = [
         name: "Sunglow Silk",
         category: "Festive Curations",
         image: COL_ORANGE_MAGENTA,
-        description: "Radiant orange silk with a bold magenta and gold pallu — crafted to command every celebration."
+        description: "Radiant orange silk with a bold magenta and gold pallu - crafted to command every celebration."
     },
     {
         id: 17,
         name: "Harvest Orange",
         category: "Handloom Silks",
         image: COL_ORANGE_PINK,
-        description: "A vivid orange silk with a deep pink and gold border — warm, festive, and unmistakably handloom."
+        description: "A vivid orange silk with a deep pink and gold border - warm, festive, and unmistakably handloom."
     },
     {
         id: 18,
         name: "Forest & Slate Zari",
         category: "The Bridal Edit",
         image: COL_GREEN_BLUE_ZARI,
-        description: "Two timeless silks — deep forest green and slate blue — layered with resplendent gold zari workmanship."
+        description: "Two timeless silks - deep forest green and slate blue - layered with resplendent gold zari workmanship."
     },
     {
         id: 19,
@@ -168,7 +168,7 @@ export const SAREE_DATA = [
         name: "Leaf Green Magenta",
         category: "Handloom Silks",
         image: COL_GREEN_MAGENTA,
-        description: "Fresh leaf green silk paired with a bold magenta border — a classic handloom combination."
+        description: "Fresh leaf green silk paired with a bold magenta border - a classic handloom combination."
     },
     {
         id: 24,
@@ -196,7 +196,7 @@ export const SAREE_DATA = [
         name: "Ivory Maroon Zari",
         category: "The Bridal Edit",
         image: COL_CREAM_MAROON_ZARI,
-        description: "Pure ivory elegance contrasted by a deep maroon and gold zari border — a timeless bridal choice."
+        description: "Pure ivory elegance contrasted by a deep maroon and gold zari border - a timeless bridal choice."
     }
 ];
 

@@ -17,7 +17,7 @@ const offeringCategories = [
         title: "Gifting Saree",
         tagline: "The Gift of Grace",
         quote: "Wrap your love in tradition",
-        desc: "A saree given is a memory made. Our Gift Collection brings together pieces that feel considered and personal — each one a gesture of care, wrapped in the warmth of handloom tradition. Thoughtfully curated to the same standard of quality.",
+        desc: "A saree given is a memory made. Our Gift Collection brings together pieces that feel considered and personal - each one a gesture of care, wrapped in the warmth of handloom tradition. Thoughtfully curated to the same standard of quality.",
         image: GIFTING_IMAGE,
         icon: Gift,
         boldQuote: true
