@@ -166,9 +166,10 @@ const Hero = () => {
                             >
                                 <img
                                     src={slides[currentSlide].image}
-                                    className="w-full h-full object-cover transform-gpu image-rendering-crisp"
+                                    className="w-full h-full object-cover transform-gpu image-rendering-crisp premium-image-gloss"
                                     alt={slides[currentSlide].title}
                                     draggable="false"
+                                    loading="eager"
                                 />
                                 <div className="absolute inset-0 bg-black/5" />
                             </motion.div>

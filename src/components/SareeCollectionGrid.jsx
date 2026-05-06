@@ -75,7 +75,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                             <img 
                                                 src={saree.image} 
                                                 alt={saree.name} 
-                                                className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-105" 
+                                                className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-105 premium-image-gloss" 
                                             />
                                             
                                             {/* Cinematic Overlay: Revealed on Hover */}
