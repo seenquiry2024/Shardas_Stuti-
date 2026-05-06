@@ -52,7 +52,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                 )}
 
                 {/* High Density 5-Column Grid */}
-                <div className="flex justify-center min-h-[350px]">
+                <div className="flex justify-center min-h-[250px]">
                     <motion.div 
                         layout
                         className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 lg:gap-6 max-w-[1600px] w-full justify-items-center"
@@ -93,7 +93,7 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                 </div>
 
                 {isMainPage && filteredSarees.length > limit && (
-                    <div className="mt-6 text-center">
+                    <div className="mt-2 text-center">
                         <Link 
                             to="/archive"
                             className="group relative inline-flex items-center justify-center px-14 py-4 border border-primary/20 rounded-full transition-all duration-700 hover:border-primary"
