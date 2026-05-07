@@ -78,7 +78,7 @@ const Footer = () => {
                     <div className="lg:col-span-3">
                         <h4 className="text-secondary text-[12px] tracking-[0.2em] font-bold mb-10 flex items-center gap-3">
                             <div className="w-4 h-[1px] bg-secondary/30" />
-                            The Sharadas Stuti appointment Desk
+                            The Shardas Stuti appointment Desk
                         </h4>
                         <ul className="space-y-8 text-[14px] font-light text-ivory/50">
                             <li className="flex items-start gap-5 group">
