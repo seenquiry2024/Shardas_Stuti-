@@ -19,6 +19,10 @@ export default {
         serif: ['"Playfair Display"', 'serif'],
         sans: ['"Outfit"', 'sans-serif'],
         display: ['"Cormorant Garamond"', 'serif'],
+        hero: ['"Cinzel Decorative"', 'serif'],
+        accent: ['"Pinyon Script"', 'cursive'],
+        body: ['"Marcellus"', 'serif'],
+        modern: ['"Outfit"', 'sans-serif'],
       },
       letterSpacing: {
         'ultra-wide': '0.3em',

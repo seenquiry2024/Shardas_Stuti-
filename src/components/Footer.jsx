@@ -29,7 +29,7 @@ const Footer = () => {
                                         style={{ transform: 'scale(1.4)', transformOrigin: 'left center' }}
                                     />
                                 </div>
-                                <span className="text-[10px] uppercase tracking-[0.6em] text-secondary font-bold mt-6 block">Legacy Atelier</span>
+                                <span className="text-[10px] uppercase tracking-[0.6em] text-secondary font-bold mt-6 block">Legacy Studio</span>
                             </a>
                         </div>
                         
@@ -120,7 +120,7 @@ const Footer = () => {
                             Newsletter
                         </h4>
                         <p className="text-ivory/40 font-light text-sm mb-8 leading-relaxed font-serif italic">
-                            Join our inner circle for exclusive previews of new arrivals and artisan stories from the atelier.
+                            Join our inner circle for exclusive previews of new arrivals and artisan stories from the studio.
                         </p>
                         <form className="relative group">
                             <input 
