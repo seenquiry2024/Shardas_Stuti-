@@ -21,12 +21,12 @@ const Footer = () => {
                     <div className="lg:col-span-4 space-y-10 lg:pr-12">
                         <div className="relative group inline-block">
                             <a href="/" className="flex flex-col group">
-                                <div className="overflow-hidden flex items-center justify-start" style={{ height: '70px', width: '160px' }}>
+                                <div className="overflow-hidden flex items-center justify-start" style={{ height: '80px', width: '240px' }}>
                                     <img 
                                         src={BRAND_LOGO} 
                                         alt="Shardas Stuti" 
-                                        className="w-full h-auto transition-all duration-700 group-hover:scale-[1.7] brightness-110"
-                                        style={{ transform: 'scale(1.4)', transformOrigin: 'left center' }}
+                                        className="w-full h-auto transition-all duration-700 group-hover:scale-[1.4] brightness-110"
+                                        style={{ transform: 'scale(1.2)', transformOrigin: 'left center' }}
                                     />
                                 </div>
                                 <span className="text-[10px] uppercase tracking-[0.6em] text-secondary font-bold mt-6 block">Legacy Studio</span>
