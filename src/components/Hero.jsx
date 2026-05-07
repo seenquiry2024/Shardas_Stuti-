@@ -47,21 +47,22 @@ const Hero = () => {
     const [isTransitioning, setIsTransitioning] = useState(false);
     const timerRef = useRef(null);
 
-    // Preload ALL images immediately
+    // Optimized Preloading: Load first image urgently, then others lazily
     useEffect(() => {
-        const preloadImages = async () => {
-            const promises = slides.map((slide) => {
-                return new Promise((resolve) => {
-                    const img = new Image();
-                    img.src = slide.image;
-                    img.onload = resolve;
-                    img.onerror = resolve; // Continue even on error
+        const preloadFirstImage = () => {
+            const img = new Image();
+            img.src = slides[0].image;
+            img.onload = () => {
+                setIsLoaded(true);
+                // After first image, preload the rest in background
+                slides.slice(1).forEach(slide => {
+                    const nextImg = new Image();
+                    nextImg.src = slide.image;
                 });
-            });
-            await Promise.all(promises);
-            setIsLoaded(true);
+            };
+            img.onerror = () => setIsLoaded(true); // Fail gracefully
         };
-        preloadImages();
+        preloadFirstImage();
     }, []);
 
     const startTimer = () => {
