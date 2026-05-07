@@ -5,6 +5,10 @@ import { ArrowLeft } from 'lucide-react';
 import SareeCollectionGrid from '../components/SareeCollectionGrid';
 
 const Archive = () => {
+    React.useEffect(() => {
+        window.scrollTo(0, 0);
+    }, []);
+
     return (
         <div className="pt-32 min-h-screen">
             <div className="max-width px-6 md:px-12 mb-20">
