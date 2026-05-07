@@ -5,8 +5,8 @@ import { ArrowLeft } from 'lucide-react';
 import SareeCollectionGrid from '../components/SareeCollectionGrid';
 
 const Archive = () => {
-    React.useEffect(() => {
-        window.scrollTo(0, 0);
+    React.useLayoutEffect(() => {
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
     }, []);
 
     return (

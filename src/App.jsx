@@ -22,7 +22,15 @@ import './App.css'
 const ScrollToTop = () => {
   const { pathname } = useLocation();
   useEffect(() => {
-    window.scrollTo(0, 0);
+    // Immediate reset
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    
+    // Delayed reset to ensure layout shifts are accounted for
+    const timeout = setTimeout(() => {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    }, 10);
+    
+    return () => clearTimeout(timeout);
   }, [pathname]);
   return null;
 };
