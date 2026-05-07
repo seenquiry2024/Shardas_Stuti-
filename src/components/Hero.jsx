@@ -183,7 +183,7 @@ const Hero = () => {
                                         animate={{ opacity: 1, y: 0 }}
                                         exit={{ opacity: 0, y: -20 }}
                                         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-                                        className="relative py-12 md:py-20 px-8 md:px-24 rounded-[3rem] overflow-hidden"
+                                        className="relative py-8 md:py-12 px-6 md:px-16 rounded-[2rem] overflow-hidden"
                                     >
                                         {/* Luxury Glass Backing */}
                                         <div className="absolute inset-0 bg-black/40 backdrop-blur-md border border-white/10 shadow-[0_0_100px_rgba(0,0,0,0.3)] -z-10" />
@@ -200,11 +200,11 @@ const Hero = () => {
                                             <div className="w-6 md:w-8 h-[0.5px] bg-secondary/40" />
                                         </div>
 
-                                        <h1 className="text-3xl md:text-6xl lg:text-7xl font-hero leading-[1.2] md:leading-[1.1] tracking-widest mb-8 md:mb-10 text-white drop-shadow-2xl uppercase">
+                                        <h1 className="text-2xl md:text-4xl lg:text-5xl font-hero leading-[1.2] md:leading-[1.1] tracking-[0.2em] mb-6 md:mb-8 text-white drop-shadow-2xl uppercase">
                                             {slides[currentSlide].title.split(' ').map((word, i) => (
                                                 <React.Fragment key={i}>
                                                     {i === 1 ? (
-                                                        <span className="font-accent italic gold-gradient brightness-110 px-1 md:px-2 text-5xl md:text-7xl lg:text-9xl normal-case">{word}</span>
+                                                        <span className="font-accent italic gold-gradient brightness-110 px-1 md:px-2 text-4xl md:text-6xl lg:text-7xl normal-case">{word}</span>
                                                     ) : (
                                                         <span className="font-light">{word}</span>
                                                     )}
@@ -213,7 +213,7 @@ const Hero = () => {
                                             ))}
                                         </h1>
 
-                                        <p className="font-body text-white/90 text-sm md:text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto font-light drop-shadow-md px-4 tracking-wider">
+                                        <p className="font-body text-white/90 text-[12px] md:text-base lg:text-lg leading-relaxed max-w-xl mx-auto font-light drop-shadow-md px-4 tracking-wide">
                                             {slides[currentSlide].description}
                                         </p>
                                         
