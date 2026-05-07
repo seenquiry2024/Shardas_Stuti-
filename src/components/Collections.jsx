@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles, Briefcase, Heart, Gift } from 'lucide-react';
-import { PLACEHOLDER_IMAGE, SWARNAM_IMAGE, LALITHA_IMAGE, GIFTING_IMAGE, SIGNATURE_IMAGE, MILESTONES_IMAGE, POWERDRAPE_IMAGE } from '../constants/images';
+import { PLACEHOLDER_IMAGE, SWARNAM_IMAGE, LALITHA_IMAGE, GIFTING_IMAGE, SIGNATURE_IMAGE, MILESTONES_IMAGE, POWERDRAPE_IMAGE, BRAND_LOGO } from '../constants/images';
 
 const offeringCategories = [
     {
