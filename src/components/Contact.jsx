@@ -58,8 +58,7 @@ const Contact = () => {
                                 </div>
                                 <div className="flex-1">
                                     <h4 className="text-secondary uppercase tracking-widest text-[13px] font-bold mb-3">Hours</h4>
-                                    <p className="text-primary font-serif text-xl">Mon–Sat: 10:30 AM – 9:00 PM</p>
-                                    <p className="text-primary/40 font-serif text-lg italic mt-1">Sunday Closed</p>
+                                    <p className="text-primary font-serif text-xl">Mon–Sun: 10:30 AM – 9:00 PM</p>
                                 </div>
                             </div>
                         </div>
