@@ -92,24 +92,51 @@ const Navbar = () => {
             <AnimatePresence>
                 {isOpen && (
                     <motion.div
-                        initial={{ opacity: 0, y: -20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: -20 }}
-                        className="fixed inset-0 z-[90] bg-ivory/95 backdrop-blur-xl flex flex-col items-center justify-center gap-12"
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={{ opacity: 0 }}
+                        className="fixed inset-0 z-[110] bg-ivory/98 backdrop-blur-2xl flex flex-col items-center justify-center gap-10"
                     >
-                        {navLinks.map((link, i) => (
-                            <motion.a
+                        {/* Close Button */}
+                        <motion.button 
+                            initial={{ opacity: 0, scale: 0.8 }}
+                            animate={{ opacity: 1, scale: 1 }}
+                            className="absolute top-10 right-10 w-12 h-12 rounded-full border border-primary/10 flex items-center justify-center text-primary hover:bg-primary/5 transition-all"
+                            onClick={() => setIsOpen(false)}
+                        >
+                            <X size={24} strokeWidth={1} />
+                        </motion.button>
+
+                        <div className="flex flex-col items-center gap-10">
+                            {navLinks.map((link, i) => (
+                                <motion.a
+                                    initial={{ opacity: 0, y: 20 }}
+                                    animate={{ opacity: 1, y: 0 }}
+                                    transition={{ delay: i * 0.1 }}
+                                    key={link.name}
+                                    href={link.href}
+                                    onClick={() => setIsOpen(false)}
+                                    className="text-4xl font-serif text-primary hover:text-secondary transition-colors italic"
+                                >
+                                    {link.name}
+                                </motion.a>
+                            ))}
+                            
+                            <motion.div
                                 initial={{ opacity: 0, y: 20 }}
                                 animate={{ opacity: 1, y: 0 }}
-                                transition={{ delay: i * 0.1 }}
-                                key={link.name}
-                                href={link.href}
-                                onClick={() => setIsOpen(false)}
-                                className="text-4xl font-serif text-primary hover:text-orange-accent transition-colors italic"
+                                transition={{ delay: 0.5 }}
+                                className="mt-8 pt-8 border-t border-primary/5 w-48 flex justify-center"
                             >
-                                {link.name}
-                            </motion.a>
-                        ))}
+                                <a 
+                                    href="/" 
+                                    onClick={() => setIsOpen(false)}
+                                    className="text-[11px] uppercase tracking-[0.4em] font-bold text-secondary hover:text-primary transition-colors"
+                                >
+                                    Back to Home
+                                </a>
+                            </motion.div>
+                        </div>
                     </motion.div>
                 )}
             </AnimatePresence>
