@@ -22,13 +22,19 @@ import './App.css'
 const ScrollToTop = () => {
   const { pathname } = useLocation();
   useEffect(() => {
-    // Immediate reset
-    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    // Immediate native reset
+    window.scrollTo(0, 0);
     
-    // Delayed reset to ensure layout shifts are accounted for
+    // Force Lenis reset if available
+    if (window.lenis) {
+      window.lenis.scrollTo(0, { immediate: true });
+    }
+
+    // Delayed fallback for complex layout shifts
     const timeout = setTimeout(() => {
-      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-    }, 10);
+      window.scrollTo(0, 0);
+      if (window.lenis) window.lenis.scrollTo(0, { immediate: true });
+    }, 100);
     
     return () => clearTimeout(timeout);
   }, [pathname]);
@@ -64,6 +70,9 @@ function App() {
       infinite: false,
     })
 
+    // Expose lenis instance for global access (ScrollToTop)
+    window.lenis = lenis;
+
     function raf(time) {
       lenis.raf(time)
       requestAnimationFrame(raf)
@@ -72,7 +81,8 @@ function App() {
     requestAnimationFrame(raf)
 
     return () => {
-      lenis.destroy()
+      lenis.destroy();
+      window.lenis = null;
     }
   }, [])
 

@@ -97,6 +97,10 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                     <div className="mt-2 text-center">
                         <Link 
                             to="/archive"
+                            onClick={() => {
+                                window.scrollTo(0, 0);
+                                if (window.lenis) window.lenis.scrollTo(0, { immediate: true });
+                            }}
                             className="group relative inline-flex items-center justify-center px-14 py-4 border border-primary/20 rounded-full transition-all duration-700 hover:border-primary"
                         >
                             <div className="absolute inset-0 bg-primary opacity-0 scale-[0.98] group-hover:opacity-100 group-hover:scale-100 transition-all duration-700 rounded-full" />
