@@ -19,9 +19,9 @@ export default {
         serif: ['"Playfair Display"', 'serif'],
         sans: ['"Outfit"', 'sans-serif'],
         display: ['"Cormorant Garamond"', 'serif'],
-        hero: ['"Cinzel Decorative"', 'serif'],
-        accent: ['"Pinyon Script"', 'cursive'],
-        body: ['"Marcellus"', 'serif'],
+        hero: ['"Gilda Display"', 'serif'],
+        accent: ['"Gilda Display"', 'serif'],
+        body: ['"Tenor Sans"', 'sans-serif'],
         modern: ['"Outfit"', 'sans-serif'],
       },
       letterSpacing: {

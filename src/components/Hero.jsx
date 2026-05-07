@@ -200,11 +200,11 @@ const Hero = () => {
                                             <div className="w-6 md:w-8 h-[0.5px] bg-secondary/40" />
                                         </div>
 
-                                        <h1 className="text-2xl md:text-4xl lg:text-5xl font-hero leading-[1.2] md:leading-[1.1] tracking-[0.2em] mb-6 md:mb-8 text-white drop-shadow-2xl uppercase">
+                                        <h1 className="text-2xl md:text-5xl lg:text-6xl font-hero leading-[1.2] md:leading-[1.1] tracking-wide mb-6 md:mb-8 text-white drop-shadow-2xl">
                                             {slides[currentSlide].title.split(' ').map((word, i) => (
                                                 <React.Fragment key={i}>
                                                     {i === 1 ? (
-                                                        <span className="font-accent italic gold-gradient brightness-110 px-1 md:px-2 text-4xl md:text-6xl lg:text-7xl normal-case">{word}</span>
+                                                        <span className="font-accent italic gold-gradient brightness-110 px-1 md:px-2 text-3xl md:text-5xl lg:text-7xl">{word}</span>
                                                     ) : (
                                                         <span className="font-light">{word}</span>
                                                     )}
