@@ -66,9 +66,9 @@ const Collections = () => {
             {/* Background Texture Layers */}
             <div className="absolute inset-0 bg-pattern-dots pointer-events-none" />
             
-            {/* Background Watermark */}
-            <div className="absolute top-1/2 right-0 -translate-y-1/2 text-[15vw] font-serif text-primary/[0.01] pointer-events-none select-none uppercase tracking-tighter origin-right -rotate-90">
-                Offerings
+            {/* Background Logo Watermark */}
+            <div className="absolute top-1/2 right-0 -translate-y-1/2 w-[80vw] opacity-[0.02] pointer-events-none select-none -rotate-12 origin-right">
+                <img src={BRAND_LOGO} alt="" className="w-full h-auto" />
             </div>
 
             <div className="max-width px-6 md:px-12 relative z-10">

@@ -1,12 +1,18 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Phone, Mail, MapPin, Clock, Instagram, ArrowUpRight } from 'lucide-react';
+import { BRAND_LOGO } from '../constants/images';
 
 const Contact = () => {
     return (
         <section id="contact" className="py-32 bg-white relative overflow-hidden">
             {/* Background Architectural Grid */}
             <div className="absolute inset-0 bg-architectural-grid opacity-[0.03] pointer-events-none" />
+            
+            {/* Artistic Watermark */}
+            <div className="absolute -top-20 -left-20 w-[60vw] opacity-[0.015] pointer-events-none select-none rotate-12">
+                <img src={BRAND_LOGO} alt="" className="w-full h-auto" />
+            </div>
             
             <div className="max-width relative z-10 px-6 md:px-12">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-20 items-stretch">

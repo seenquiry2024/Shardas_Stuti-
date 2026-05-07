@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Instagram, ArrowUpRight } from 'lucide-react';
-import { PLACEHOLDER_IMAGE } from '../constants/images';
+import { PLACEHOLDER_IMAGE, BRAND_LOGO } from '../constants/images';
 
 const images = [
     PLACEHOLDER_IMAGE,
@@ -14,7 +14,12 @@ const images = [
 
 const InstagramGallery = () => {
     return (
-        <section id="gallery" className="py-16 bg-white overflow-hidden">
+        <section id="gallery" className="py-16 bg-white overflow-hidden relative">
+            {/* Background Logo Watermark */}
+            <div className="absolute top-0 right-0 w-[40vw] opacity-[0.015] pointer-events-none select-none">
+                <img src={BRAND_LOGO} alt="" className="w-full h-auto" />
+            </div>
+            
             <div className="max-width px-6 md:px-12 mb-12 flex flex-col md:flex-row items-center justify-between gap-8">
                 <div className="text-center md:text-left">
                     <motion.span 
