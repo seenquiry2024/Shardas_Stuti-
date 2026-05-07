@@ -25,18 +25,18 @@ const BrandStory = () => {
                 <div className="flex flex-col lg:flex-row gap-12 lg:gap-10 items-center">
                     
                     {/* Left: Multilayered Image Composition */}
-                    <div className="lg:w-[35%] relative w-full px-6 lg:px-0 flex lg:justify-end">
+                    <div className="lg:w-[40%] relative w-full px-4 lg:px-0 flex lg:justify-end mb-12 lg:mb-0">
                         <motion.div 
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-                            className="relative z-10 aspect-[2/3] max-w-[320px] mx-auto lg:mx-0 rounded-sm overflow-hidden shadow-[0_30px_60px_-10px_rgba(74,4,4,0.1)] bg-white p-4"
+                            className="relative z-10 aspect-[4/5] md:aspect-[2/3] max-w-[320px] mx-auto lg:mx-0 rounded-sm overflow-hidden shadow-[0_30px_60px_-10px_rgba(74,4,4,0.1)] bg-white p-3 md:p-4"
                         >
                             <img 
                                 src={FOUNDER_IMAGE} 
                                 alt="Founder Ranjini Venkataraman" 
-                                className="w-full h-full object-cover transition-all duration-[2s]"
+                                className="w-full h-full object-cover object-top transition-all duration-[2s]"
                             />
                         </motion.div>
                     </div>
