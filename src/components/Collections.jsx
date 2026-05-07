@@ -103,8 +103,7 @@ const Collections = () => {
                             className="flex flex-col lg:flex-row gap-12 lg:gap-20 items-center"
                         >
                             <div className="lg:w-[32%] relative group">
-                                <div className="absolute -inset-3 border border-secondary/10 group-hover:border-secondary/20 transition-colors duration-700" />
-                                <div className="relative aspect-[4/5] max-w-[300px] mx-auto lg:mx-0 overflow-hidden rounded-sm">
+                                <div className="relative aspect-[4/5] max-w-[300px] mx-auto lg:mx-0 overflow-hidden rounded-sm bg-white p-3 border border-primary/5 shadow-md group-hover:shadow-xl transition-all duration-700">
                                     <img 
                                         src={offering.image} 
                                         alt={offering.title}

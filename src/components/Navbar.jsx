@@ -31,22 +31,20 @@ const Navbar = () => {
 
     return (
         <nav className={`fixed left-0 w-full z-[100] transition-all duration-700 px-4 ${scrolled ? 'top-4' : 'top-6'}`}>
-            <div className="max-w-4xl mx-auto">
-                <div className={`relative flex items-center justify-between px-8 py-2.5 transition-all duration-700 rounded-full backdrop-blur-lg ${scrolled ? 'bg-ivory/90 shadow-xl border border-primary/10' : 'bg-black/10 border border-white/20'}`}>
+            <div className="max-w-3xl mx-auto">
+                <div className={`relative flex items-center justify-center gap-4 md:gap-10 px-6 md:px-10 py-3 transition-all duration-700 rounded-full backdrop-blur-lg ${scrolled ? 'bg-ivory/90 shadow-xl border border-primary/10' : 'bg-black/10 border border-white/20'}`}>
                     
                     {/* Left: Menu */}
-                    <div className="flex items-center gap-6 flex-1">
-                        <div className="hidden md:flex gap-8">
-                            {navLinks.slice(0, 2).map((link) => (
-                                <a 
-                                    key={link.name} 
-                                    href={link.href} 
-                                    className={`relative text-[9px] uppercase tracking-[0.2em] font-semibold transition-all duration-500 hover:tracking-[0.3em] ${!scrolled && overHero ? 'text-white/80 hover:text-white' : 'text-primary/70 hover:text-primary'}`}
-                                >
-                                    {link.name}
-                                </a>
-                            ))}
-                        </div>
+                    <div className="hidden md:flex items-center gap-8 lg:gap-10">
+                        {navLinks.slice(0, 2).map((link) => (
+                            <a 
+                                key={link.name} 
+                                href={link.href} 
+                                className={`relative text-[9px] uppercase tracking-[0.2em] font-semibold transition-all duration-500 hover:tracking-[0.3em] ${!scrolled && overHero ? 'text-white/80 hover:text-white' : 'text-primary/70 hover:text-primary'}`}
+                            >
+                                {link.name}
+                            </a>
+                        ))}
                     </div>
 
                     {/* Center: Brand Logo */}
@@ -56,21 +54,24 @@ const Navbar = () => {
                                 initial={{ opacity: 0, y: -10 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 className="overflow-hidden flex items-center justify-center"
-                                style={{ height: '48px', width: '160px' }}
+                                style={{ height: '54px', width: '200px' }}
                             >
-                                <img 
+                                <motion.img 
                                     src={BRAND_LOGO} 
                                     alt="Shardas Stuti" 
-                                    className={`w-full h-auto transition-all duration-700 group-hover:scale-[1.8] ${!scrolled && overHero ? 'brightness-0 invert opacity-90' : 'opacity-100'}`}
-                                    style={{ transform: 'scale(1.6)', marginTop: '0px' }}
+                                    className={`w-full h-auto transition-all duration-700 ${!scrolled && overHero ? 'brightness-0 invert opacity-90' : 'opacity-100'}`}
+                                    initial={{ scale: 1.2 }}
+                                    whileHover={{ scale: 1.3 }}
+                                    transition={{ duration: 0.7 }}
+                                    style={{ marginTop: '0px' }}
                                 />
                             </motion.div>
                         </a>
                     </div>
 
                     {/* Right: Actions */}
-                    <div className="flex items-center justify-end gap-6 flex-1">
-                        <div className="hidden md:flex gap-8">
+                    <div className="flex items-center gap-4 md:gap-10">
+                        <div className="hidden md:flex items-center gap-8 lg:gap-10">
                             {navLinks.slice(2).map((link) => (
                                 <a 
                                     key={link.name} 
@@ -81,12 +82,9 @@ const Navbar = () => {
                                 </a>
                             ))}
                         </div>
-                        <div className="flex items-center gap-4">
-
-                            <button className={`md:hidden transition-colors ${!scrolled && overHero ? 'text-white' : 'text-primary'}`} onClick={() => setIsOpen(!isOpen)}>
-                                {isOpen ? <X size={16} /> : <Menu size={16} />}
-                            </button>
-                        </div>
+                        <button className={`md:hidden transition-colors ${!scrolled && overHero ? 'text-white' : 'text-primary'}`} onClick={() => setIsOpen(!isOpen)}>
+                            {isOpen ? <X size={16} /> : <Menu size={16} />}
+                        </button>
                     </div>
                 </div>
             </div>

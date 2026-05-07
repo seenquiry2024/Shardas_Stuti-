@@ -12,7 +12,7 @@ import Contact from './components/Contact'
 import PromoBanner from './components/PromoBanner'
 import Footer from './components/Footer'
 import PageLoader from './components/PageLoader'
-import CustomCursor from './components/CustomCursor'
+
 import GlobalBackground from './components/GlobalBackground'
 import Archive from './pages/Archive'
 import 'lenis/dist/lenis.css'
@@ -73,7 +73,7 @@ function App() {
       <div className="relative min-h-screen grainy-overlay">
         <ScrollToTop />
         <PageLoader />
-        <CustomCursor />
+
         <Navbar />
         <GlobalBackground />
         

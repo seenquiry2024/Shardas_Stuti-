@@ -69,9 +69,9 @@ const SareeCollectionGrid = ({ limit = 25 }) => {
                                     viewport={{ once: true, margin: "-100px" }}
                                     className="group relative cursor-pointer w-full max-w-[160px] md:max-w-[200px]"
                                 >
-                                    <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-lg group-hover:-translate-y-1">
+                                    <div className="relative overflow-hidden rounded-sm shadow-sm transition-all duration-700 group-hover:shadow-xl group-hover:-translate-y-2">
                                         {/* Main Image with Scale Effect */}
-                                        <div className="relative aspect-square overflow-hidden bg-white border border-primary/5">
+                                        <div className="relative aspect-square overflow-hidden bg-white p-3 border border-primary/10">
                                             <img 
                                                 src={saree.image} 
                                                 alt={saree.name} 

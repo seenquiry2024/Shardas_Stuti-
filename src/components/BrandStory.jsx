@@ -22,10 +22,10 @@ const BrandStory = () => {
             </div>
 
             <div className="max-width relative z-10 px-4 md:px-8">
-                <div className="flex flex-col lg:flex-row gap-12 lg:gap-20 items-center">
+                <div className="flex flex-col lg:flex-row gap-12 lg:gap-10 items-center">
                     
                     {/* Left: Multilayered Image Composition */}
-                    <div className="lg:w-[40%] relative w-full px-6 lg:px-0">
+                    <div className="lg:w-[35%] relative w-full px-6 lg:px-0 flex lg:justify-end">
                         <motion.div 
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
@@ -42,7 +42,7 @@ const BrandStory = () => {
                     </div>
 
                     {/* Right: Narrative & Manifesto */}
-                    <div className="lg:w-[60%] px-4 lg:px-0">
+                    <div className="lg:w-[65%] px-4 lg:px-0">
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}

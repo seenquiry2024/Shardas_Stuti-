@@ -70,11 +70,11 @@ const WhyChooseUs = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 1.2, delay: index * 0.15, ease: [0.16, 1, 0.3, 1] }}
-                            className={`group relative py-20 px-12 lg:px-16 border-b lg:border-b-0 border-primary/5 hover:bg-ivory transition-colors duration-1000 cursor-default
+                            className={`group relative py-14 px-12 lg:px-14 border-b lg:border-b-0 border-primary/5 hover:bg-ivory transition-colors duration-1000 cursor-default
                                 ${index < 3 ? 'lg:border-r' : ''}`}
                         >
                             {/* Pillar Number - Vertical */}
-                            <div className="absolute top-20 right-8 overflow-hidden">
+                            <div className="absolute top-12 right-8 overflow-hidden">
                                 <motion.span 
                                     className="block text-6xl font-serif text-primary/5 group-hover:text-secondary/20 transition-colors duration-700 select-none"
                                 >
@@ -83,7 +83,7 @@ const WhyChooseUs = () => {
                             </div>
 
                             {/* Content Composition */}
-                            <div className="relative z-10 space-y-10 h-full flex flex-col">
+                            <div className="relative z-10 space-y-8 h-full flex flex-col">
                                 <div className="space-y-6">
                                     <div className="flex items-center gap-4">
                                         <div className="p-3 bg-secondary/5 rounded-full group-hover:bg-secondary/10 transition-colors">
@@ -92,18 +92,18 @@ const WhyChooseUs = () => {
                                         <span className="text-secondary uppercase tracking-[0.4em] text-[13px] font-bold">{pillar.title}</span>
                                     </div>
                                     
-                                    <h3 className="text-3xl font-serif text-primary leading-tight group-hover:text-secondary transition-colors duration-700">
+                                    <h3 className="text-2xl md:text-3xl font-serif text-primary leading-tight group-hover:text-secondary transition-colors duration-700">
                                         {pillar.subtitle}
                                     </h3>
                                 </div>
 
                                 <div className="flex-grow">
-                                    <p className="text-primary/50 font-light text-lg leading-relaxed font-serif italic">
+                                    <p className="text-primary/50 font-light text-base leading-relaxed font-serif italic">
                                         {pillar.desc}
                                     </p>
                                 </div>
 
-                                <div className="pt-10">
+                                <div className="pt-8">
                                     <div className="w-8 h-[1px] bg-primary/20 group-hover:w-full group-hover:bg-secondary transition-all duration-1000" />
                                 </div>
                             </div>

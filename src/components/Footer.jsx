@@ -5,7 +5,7 @@ import { BRAND_LOGO } from '../constants/images';
 
 const Footer = () => {
     return (
-        <footer className="bg-[#1a0101] pt-24 lg:pt-32 pb-12 lg:pb-16 text-ivory overflow-hidden relative border-t border-secondary/10">
+        <footer className="bg-[#1a0101] pt-16 lg:pt-20 pb-8 lg:pb-10 text-ivory overflow-hidden relative border-t border-secondary/10">
             {/* Artistic Watermark Background */}
             <div className="absolute -bottom-10 -right-20 text-[20vw] font-serif text-white/[0.02] select-none pointer-events-none whitespace-nowrap leading-none italic origin-bottom-right rotate-[-5deg]">
                 Shardas Stuti
@@ -16,7 +16,7 @@ const Footer = () => {
             <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-secondary/30 to-transparent" />
             
             <div className="max-width px-6 md:px-12 relative z-10">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-16 lg:gap-8 mb-24 lg:mb-32">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-16 lg:gap-8 mb-12 lg:mb-16">
                     {/* Brand Identity */}
                     <div className="lg:col-span-4 space-y-10 lg:pr-12">
                         <div className="relative group inline-block">
@@ -136,7 +136,7 @@ const Footer = () => {
                 </div>
 
                 {/* Bottom Bar */}
-                <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
                     <div className="flex flex-col items-center md:items-start gap-2">
                         <p className="text-ivory/20 text-[11px] uppercase tracking-[0.4em] font-bold">
                             © 2026 SHARDAS’ STUTI. ALL RIGHTS RESERVED.
