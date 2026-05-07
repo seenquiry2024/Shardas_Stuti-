@@ -130,7 +130,7 @@ const Contact = () => {
                             >
                                 <div className="text-right">
                                     <p className="text-[10px] uppercase tracking-[0.5em] text-white/40 mb-2 font-bold">Directions to</p>
-                                    <p className="text-white font-serif text-2xl lg:text-3xl italic">The Studio</p>
+                                    <p className="text-white font-serif text-2xl lg:text-3xl italic">Shardas Stuti</p>
                                 </div>
                                 <div className="w-14 h-14 rounded-full bg-secondary flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-lg shadow-secondary/20">
                                     <ArrowUpRight size={24} className="text-primary" strokeWidth={1.5} />
