@@ -24,7 +24,7 @@ const Navbar = () => {
 
     const navLinks = [
         { name: 'Our Story', href: '#story' },
-        { name: 'Offerings', href: '#collections' },
+        { name: 'Offerings', href: '#offerings' },
         { name: 'Gallery', href: '#curated-masterpieces' },
         { name: 'Contact', href: '#contact' },
     ];
