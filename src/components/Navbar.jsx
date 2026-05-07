@@ -54,16 +54,15 @@ const Navbar = () => {
                                 initial={{ opacity: 0, y: -10 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 className="overflow-hidden flex items-center justify-center"
-                                style={{ height: '54px', width: '200px' }}
+                                style={{ height: '64px', width: '240px' }}
                             >
                                 <motion.img 
                                     src={BRAND_LOGO} 
                                     alt="Shardas Stuti" 
                                     className={`w-full h-auto transition-all duration-700 ${!scrolled && overHero ? 'brightness-0 invert opacity-90' : 'opacity-100'}`}
-                                    initial={{ scale: 1.2 }}
-                                    whileHover={{ scale: 1.3 }}
+                                    initial={{ scale: 1.3 }}
+                                    whileHover={{ scale: 1.4 }}
                                     transition={{ duration: 0.7 }}
-                                    style={{ marginTop: '0px' }}
                                 />
                             </motion.div>
                         </a>

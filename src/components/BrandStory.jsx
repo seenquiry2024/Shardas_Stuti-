@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Quote } from 'lucide-react';
-import { PLACEHOLDER_IMAGE, FOUNDER_IMAGE } from '../constants/images';
+import { PLACEHOLDER_IMAGE, FOUNDER_IMAGE, BRAND_LOGO } from '../constants/images';
 
 const BrandStory = () => {
     return (
@@ -95,6 +95,24 @@ const BrandStory = () => {
                                     <Quote className="absolute top-6 right-6 text-orange-accent/5 group-hover:text-orange-accent/10 transition-colors" size={48} strokeWidth={1} />
                                     <p className="text-xl font-serif italic text-primary leading-relaxed relative z-10">
                                         "A Mother's instinct. Two Daughters' ambition. One unstoppable brand."
+                                    </p>
+                                </div>
+                                <div className="pt-10 border-t border-primary/5 flex flex-col sm:flex-row items-center gap-10">
+                                    <div className="flex flex-col">
+                                        <p className="text-secondary uppercase tracking-[0.4em] text-[10px] font-bold mb-4">Official Signature</p>
+                                        <div className="overflow-hidden" style={{ height: '50px', width: '200px' }}>
+                                            <img 
+                                                src={BRAND_LOGO} 
+                                                alt="Shardas Stuti Logo" 
+                                                className="w-full h-auto"
+                                                style={{ transform: 'scale(1.2)', transformOrigin: 'left center' }}
+                                            />
+                                        </div>
+                                    </div>
+                                    <div className="hidden sm:block w-[1px] h-12 bg-primary/10" />
+                                    <p className="text-primary/40 font-serif italic text-sm">
+                                        Generations of grace, <br />
+                                        woven for you.
                                     </p>
                                 </div>
                             </div>

@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Gem, ShieldCheck, Heart, Scroll } from 'lucide-react';
+import { BRAND_LOGO } from '../constants/images';
 
 const pillars = [
     { 
@@ -53,6 +54,9 @@ const WhyChooseUs = () => {
                         viewport={{ once: true }}
                         className="flex flex-col items-center"
                     >
+                        <div className="mb-8 overflow-hidden" style={{ height: '40px', width: '160px' }}>
+                            <img src={BRAND_LOGO} alt="Shardas Stuti Logo" className="w-full h-auto opacity-40" style={{ transform: 'scale(1.2)' }} />
+                        </div>
                         <span className="text-secondary uppercase tracking-[0.8em] text-[13px] font-bold mb-6">Our Philosophy</span>
                         <h2 className="text-3xl md:text-5xl lg:text-6xl text-primary font-serif leading-tight">
                             The Pillars of <span className="italic font-display gold-gradient">Legacy</span>
