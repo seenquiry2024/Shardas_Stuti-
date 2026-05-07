@@ -86,7 +86,7 @@ const Collections = () => {
                             The <span className="italic font-display gold-gradient">Offerings</span>
                         </h2>
                         <div className="w-12 h-[1px] bg-primary/10 mx-auto mb-10" />
-                        <p className="text-primary/60 font-light text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto font-serif italic">
+                        <p className="text-primary/80 font-light text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto font-serif italic">
                             "From timeless classics to contemporary favourites, our drapes are crafted to honour tradition while embracing modern sensibilities."
                         </p>
                     </motion.div>
@@ -130,7 +130,7 @@ const Collections = () => {
                                      <p className={`text-secondary/80 font-serif italic text-lg lg:text-2xl leading-relaxed mb-4 ${offering.boldQuote ? 'font-bold' : 'font-light'}`}>
                                          "{offering.quote}"
                                      </p>
-                                     <p className="text-primary/60 font-light text-sm lg:text-lg leading-relaxed font-serif max-w-2xl">
+                                     <p className="text-primary/80 font-light text-sm lg:text-lg leading-relaxed font-serif max-w-2xl">
                                          {offering.desc}
                                      </p>
                                  </div>

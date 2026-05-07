@@ -102,7 +102,7 @@ const WhyChooseUs = () => {
                                 </div>
 
                                 <div className="flex-grow">
-                                    <p className="text-primary/50 font-light text-base leading-relaxed font-serif italic">
+                                    <p className="text-primary/80 font-light text-base leading-relaxed font-serif italic">
                                         {pillar.desc}
                                     </p>
                                 </div>

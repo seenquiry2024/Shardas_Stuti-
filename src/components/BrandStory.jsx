@@ -81,7 +81,7 @@ const BrandStory = () => {
                                 </span>
                             </h2>
                             
-                            <div className="space-y-8 text-primary/60 font-light leading-[1.8] text-base font-sans mb-12">
+                            <div className="space-y-8 text-primary/80 font-light leading-[1.8] text-base font-sans mb-12">
                                 <p className="text-xl text-primary font-serif italic mb-6">The Poetry of the Loom</p>
                                 <p>
                                     At Shardas Stuti, sarees are not just garments - they are memories, milestones, and masterpieces. For over <span className="text-primary font-medium">35 years</span>, our journey has been woven from a single thread of passion into a rich tapestry of tradition, craftsmanship, and community.

@@ -28,7 +28,7 @@ const InstagramGallery = () => {
                     <h2 className="text-2xl md:text-4xl text-primary font-serif mb-4">
                         #ShardasStuti<span className="text-secondary italic">Moments</span>
                     </h2>
-                    <p className="text-primary/40 font-light text-sm">Join our journey of weaving tradition into the modern world.</p>
+                    <p className="text-primary/80 font-light text-sm">Join our journey of weaving tradition into the modern world.</p>
                 </div>
                 
                 <motion.a 

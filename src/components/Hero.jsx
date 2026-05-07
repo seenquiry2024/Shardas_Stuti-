@@ -213,7 +213,7 @@ const Hero = () => {
                                             ))}
                                         </h1>
 
-                                        <p className="font-body text-white/90 text-[12px] md:text-base lg:text-lg leading-relaxed max-w-xl mx-auto font-light drop-shadow-md px-4 tracking-wide">
+                                        <p className="font-body text-white text-[12px] md:text-base lg:text-lg leading-relaxed max-w-xl mx-auto font-light drop-shadow-md px-4 tracking-wide">
                                             {slides[currentSlide].description}
                                         </p>
                                         
